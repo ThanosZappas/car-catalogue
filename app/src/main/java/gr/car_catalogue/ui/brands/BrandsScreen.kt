@@ -31,7 +31,7 @@ import gr.car_catalogue.ui.components.BrandMark
 import gr.car_catalogue.ui.explore.ExploreViewModel
 
 @Composable
-fun BrandsScreen() {
+fun BrandsScreen(onOpenBrand: (String) -> Unit) {
     val container = LocalAppContainer.current
     val vm: ExploreViewModel = viewModel { ExploreViewModel(container.catalogue) }
     val brands by vm.brands.collectAsStateWithLifecycle()
@@ -49,12 +49,15 @@ fun BrandsScreen() {
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             items(brands, key = { it.id }) { brand ->
-                Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
+                Card(
+                    onClick = { onOpenBrand(brand.id) },
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
+                ) {
                     Column(
                         Modifier.fillMaxWidth().padding(vertical = 16.dp, horizontal = 8.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
-                        BrandMark(brand.name, size = 56.dp)
+                        BrandMark(brand.name, size = 56.dp, logoAsset = brand.logoAsset)
                         Spacer(Modifier.height(8.dp))
                         Text(brand.name, style = MaterialTheme.typography.labelLarge, textAlign = TextAlign.Center)
                     }

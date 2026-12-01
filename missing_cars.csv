@@ -1,0 +1,906 @@
+brand,model,year,missing_fields,sources_tried,registered_cars,source_descriptions
+Toyota,Auris,2009,transmission,RDW register; RDW EU type approvals,5,TOYOTA AURIS
+Toyota,Auris,2010,transmission,RDW register; RDW EU type approvals,6,TOYOTA AURIS
+Toyota,C-HR,2026,transmission,RDW register; RDW EU type approvals,58,TOYOTA C-HR
+Toyota,Camry,1990,cc,RDW register; RDW EU type approvals,1,CAMRY 2.5 V6 ATM. US
+Toyota,Camry,1991,transmission,RDW register; RDW EU type approvals,2,CAMRY 2.0 GL TURBO-D; CAMRY 2.2I XL E2
+Toyota,Camry,1993,"cc, transmission",RDW register; RDW EU type approvals,1,CAMRY V6 LE
+Toyota,Camry,1993,transmission,RDW register; RDW EU type approvals,1,CAMRY 3.0I GX-U9
+Toyota,Camry,1994,"cc, transmission",RDW register; RDW EU type approvals,2,CAMRY
+Toyota,Camry,1995,transmission,RDW register; RDW EU type approvals,12,CAMRY 2.2I GL; CAMRY 2.2I GL CUSTOMWAGON; CAMRY 2.2I XL E2; CAMRY 2.2I XL CUSTOMWAGON
+Toyota,Camry,1996,"cc, transmission",RDW register; RDW EU type approvals,6,TOYOTA CAMRY; CAMRY 2.2 AUTOMAT; CAMRY LE
+Toyota,Camry,1997,"cc, transmission",RDW register; RDW EU type approvals,35,TOYOTA CAMRY; CAMRY
+Toyota,Camry,1998,"cc, transmission",RDW register; RDW EU type approvals,6,TOYOTA CAMRY
+Toyota,Camry,1998,transmission,RDW register; RDW EU type approvals,2,TOYOTA CAMRY
+Toyota,Camry,1999,"cc, transmission",RDW register; RDW EU type approvals,1,TOYOTA CAMRY
+Toyota,Carina E,1992,transmission,RDW register; RDW EU type approvals,1,CARINA E 2.0 XL D
+Toyota,Carina E,1993,transmission,RDW register; RDW EU type approvals,1,CARINA E
+Toyota,Carina E,1994,transmission,RDW register; RDW EU type approvals,3,CARINA E 2.0 XL D
+Toyota,Carina E,1995,transmission,RDW register; RDW EU type approvals,16,CARINA E 1.8 SEDAN; CARINA E 2.0 LB GLI; CARINA E 2.0 LB GTS-I; CARINA E 2.0 XL D
+Toyota,Carina E,1996,"cc, transmission",RDW register; RDW EU type approvals,39,TOYOTA CARINA E
+Toyota,Carina E,1996,transmission,RDW register; RDW EU type approvals,22,CARINA E 1.6 XLI E2; CARINA E 1.6 LIFTBACK; CARINA E 1.6 SEDAN; CARINA E 1.8 LIFTBACK
+Toyota,Carina E,1997,"cc, transmission",RDW register; RDW EU type approvals,78,TOYOTA CARINA E
+Toyota,Carina E,1997,transmission,RDW register; RDW EU type approvals,4,CARINA E; TOYOTA CARINA E
+Toyota,Carina E,1998,"cc, transmission",RDW register; RDW EU type approvals,38,TOYOTA CARINA E
+Toyota,Carina E,1999,"cc, transmission",RDW register; RDW EU type approvals,1,TOYOTA CARINA E
+Toyota,Carina II,1990,transmission,RDW register; RDW EU type approvals,2,CARINA II 2.0 DSI
+Toyota,Carina II,1991,transmission,RDW register; RDW EU type approvals,3,CARINA II 2.0 DSI; CARINA
+Toyota,Carina II,1992,transmission,RDW register; RDW EU type approvals,4,CARINA II 2.0 GLI U9; CARINA II 2.0 LB GLI U9; CARINA II 2.0 L.B.XL DSL.; TOYOTA CARINA II
+Toyota,Celica,1990,"cc, transmission",RDW register; RDW EU type approvals,3,CELICA; CELICA 2.0 GT1 16 V; TOYOTA CELICA
+Toyota,Celica,1990,transmission,RDW register; RDW EU type approvals,142,CELICA 1.6 LIFTBACK STI-U9; CELICA 2.0 LIFTBACK GTI-16-U9; CELICA 2.0 TURBO 4WD-U9; CELICA
+Toyota,Celica,1991,"cc, transmission",RDW register; RDW EU type approvals,8,CELICA; CELICA 1.6 LIFTBACK ST; CELICA 1.6 STILIFTBACK; CELICA 2.2 GT U9 CABRIOLET
+Toyota,Celica,1991,transmission,RDW register; RDW EU type approvals,99,CELICA 1.6 LIFTBACK STI-U9; CELICA 2.0 LIFTB. GTI-16 WB U9; CELICA 2.0 TURBO 4WD-U9; CELICA 2.0 CONVERTIBLE GT U9
+Toyota,Celica,1992,"cc, transmission",RDW register; RDW EU type approvals,7,CELICA 2.0 LIFTBACK GTI-U9; CELICA; CELICA T.6 LIFTBACK STI
+Toyota,Celica,1992,transmission,RDW register; RDW EU type approvals,93,CELICA 1.6 LIFTBACK STI-U9; CELICA 2.0 CONVERTIBLE GT-U9; CELICA 2.0 TURBO 4WD GTI E2; CELICA 2.0 TURBO 4WD GTI-U9
+Toyota,Celica,1993,"cc, transmission",RDW register; RDW EU type approvals,2,CELICA 2.0 CONVERTIBLE GT E2; CELICA CONVERTIBLE
+Toyota,Celica,1993,transmission,RDW register; RDW EU type approvals,44,CELICA 1.6 LIFTBACK STI E2; CELICA 2.0 CONVERTIBLE GT E2; CELICA 2.0 LIFTBACK GTI E2; CELICA
+Toyota,Celica,1994,"cc, transmission",RDW register; RDW EU type approvals,3,CELICA; CELICA 2.0 GTI LIFTBACK; CELICA GT
+Toyota,Celica,1994,transmission,RDW register; RDW EU type approvals,207,CELICA 1.8 STI LIFTBACK; CELICA 2.0 GTI LIFTBACK; CELICA; CELICA 1.6 LIFTBACK STI E2
+Toyota,Celica,1995,"cc, transmission",RDW register; RDW EU type approvals,7,TOYOTA CELICA; CELICA
+Toyota,Celica,1995,transmission,RDW register; RDW EU type approvals,95,CELICA 1.8 STI LIFTBACK; CELICA; CELICA 2.0I GT TURBO 4WD; CELICA 2.0 GTI LIFTBACK
+Toyota,Celica,1996,"cc, transmission",RDW register; RDW EU type approvals,39,TOYOTA CELICA; CELICA; CELICA 1.8 LIFTBACK; CELICA GT
+Toyota,Celica,1996,transmission,RDW register; RDW EU type approvals,36,CELICA 1.8 STI LIFTBACK; TOYOTA CELICA; CELICA; CELICA 2.0I GT TURBO 4WD
+Toyota,Celica,1997,"cc, transmission",RDW register; RDW EU type approvals,17,TOYOTA CELICA
+Toyota,Celica,1997,transmission,RDW register; RDW EU type approvals,12,TOYOTA CELICA; CELICA GT; CELICA; CELICA 1.8 STI LIFTBACK
+Toyota,Celica,1998,"cc, transmission",RDW register; RDW EU type approvals,1,TOYOTA CELICA
+Toyota,Celica,1998,transmission,RDW register; RDW EU type approvals,1,TOYOTA CELICA
+Toyota,Corolla,1990,"cc, transmission",RDW register; RDW EU type approvals,3,COROLLA; COROLLA 1.8 HB XLD; COROLLA HATCHBACK 1.6 SI-U9
+Toyota,Corolla,1990,transmission,RDW register; RDW EU type approvals,12,COROLLA 1.8 HATCHBACK XL DSL; COROLLA 1.3 H.B.-U9; COROLLA 1.3 H.B; COROLLA 1.8 ST.WAGON DSL
+Toyota,Corolla,1991,"cc, transmission",RDW register; RDW EU type approvals,1,COROLLA
+Toyota,Corolla,1991,transmission,RDW register; RDW EU type approvals,10,COROLLA 1.8 HATCHBACK XL DSL; COROLLA 1.8 ST.WAGON DSL; COROLLA 1.3; COROLLA 1.3 H.B
+Toyota,Corolla,1992,"cc, transmission",RDW register; RDW EU type approvals,2,COROLLA 1.3 HB XLI; COROLLA 2.0 HB D.
+Toyota,Corolla,1992,transmission,RDW register; RDW EU type approvals,8,COROLLA 1.8 ST.WAGON DSL; COROLLA 2.0 XL DSL; COROLLA 1.3 SEDAN-U9; COROLLA 2.0 SEDAN XL D.
+Toyota,Corolla,1993,transmission,RDW register; RDW EU type approvals,10,TOYOTA COROLLA; COROLLA 2.0 SEDAN XL D.; COROLLA 2.0 STAT.W. XL D.; COROLLA 2.0 GTS-I
+Toyota,Corolla,1994,cc,RDW register; RDW EU type approvals,3,COROLLA 1.3 3D HB XLI AUT E2; COROLLA 1.3 3D HB XLI AUT-E2
+Toyota,Corolla,1994,transmission,RDW register; RDW EU type approvals,7,COROLLA 2.0 XL DSL; COROLLA 2.0 LIFTB. XL D.; COROLLA 2.0 XL HB.5D.DSL.
+Toyota,Corolla,1995,cc,RDW register; RDW EU type approvals,3,COROLLA 1.3 3D HB XLI AUT E2; COROLLA 1.3 STAT.W. XLI-E2; COROLLA 1.8 SEDAN AUT
+Toyota,Corolla,1995,transmission,RDW register; RDW EU type approvals,4,COROLLA 2.0 XL DSL; COROLLA 2.0 HB.3DRS. DSL.; COROLLA 2.0 SEDAN DSL.
+Toyota,Corolla,1996,"cc, transmission",RDW register; RDW EU type approvals,59,COROLLA; TOYOTA COROLLA
+Toyota,Corolla,1996,transmission,RDW register; RDW EU type approvals,7,COROLLA 2.0 HB.3DRS. DSL.; COROLLA 2.0 SEDAN DSL.; COROLLA 2.0 STAT.W. DSL.; COROLLA LEVIN
+Toyota,Corolla,1997,"cc, transmission",RDW register; RDW EU type approvals,516,TOYOTA COROLLA; COROLLA; COROLLA SEDAN
+Toyota,Corolla,1997,transmission,RDW register; RDW EU type approvals,8,COROLLA; COROLLA 1.6 HB. 3DRS.; COROLLA LEVIN; TOYOTA COROLLA
+Toyota,Corolla,1998,"cc, transmission",RDW register; RDW EU type approvals,862,TOYOTA COROLLA
+Toyota,Corolla,1998,transmission,RDW register; RDW EU type approvals,14,TOYOTA COROLLA
+Toyota,Corolla,1999,"cc, transmission",RDW register; RDW EU type approvals,38,TOYOTA COROLLA
+Toyota,Corolla,2000,"cc, transmission",RDW register; RDW EU type approvals,1,COROLLA
+Toyota,Corolla,2001,"cc, transmission",RDW register; RDW EU type approvals,1,TOYOTA COROLLA
+Toyota,Corolla,2021,transmission,RDW register; RDW EU type approvals,7,TOYOTA COROLLA
+Toyota,Corolla,2022,transmission,RDW register; RDW EU type approvals,1,TOYOTA COROLLA
+Toyota,Corolla,2026,transmission,RDW register; RDW EU type approvals,236,TOYOTA COROLLA
+Toyota,GR Yaris,2026,transmission,RDW register; RDW EU type approvals,1,TOYOTA GR YARIS
+Toyota,HiAce,1996,"cc, transmission",RDW register; RDW EU type approvals,1,TOYOTA HIACE
+Toyota,HiAce,1998,"cc, transmission",RDW register; RDW EU type approvals,1,TOYOTA HIACE
+Toyota,Hilux,2022,transmission,RDW register; RDW EU type approvals,1,HILUX
+Toyota,Hilux,2023,transmission,RDW register; RDW EU type approvals,3,HILUX; TOYOTA HILUX
+Toyota,Hilux,2024,transmission,RDW register; RDW EU type approvals,1,TOYOTA HILUX
+Toyota,Land Cruiser,1990,transmission,RDW register; RDW EU type approvals,9,LAND CRUISER; LANDCRUISER; LANDCRUISER 2.4 HARDTOP; TOYOTA LANDCRUISER
+Toyota,Land Cruiser,1991,"cc, transmission",RDW register; RDW EU type approvals,1,LANDCRUISER 4 WD
+Toyota,Land Cruiser,1991,transmission,RDW register; RDW EU type approvals,13,LAND CRUISER; LANDCRUISER; LAND-CRUISER; LANDCRUISER 2.4
+Toyota,Land Cruiser,1992,"cc, transmission",RDW register; RDW EU type approvals,3,LANDCRUISER CUST.TD COM; LANDCRUISER RJ 70; LANDCRUISER TD
+Toyota,Land Cruiser,1992,transmission,RDW register; RDW EU type approvals,12,LAND CRUISER; LANDCRUISER; LAND-CRUISER; LANDCRUISER 2.4 HARDTOP
+Toyota,Land Cruiser,1993,"cc, transmission",RDW register; RDW EU type approvals,1,LANDCRUISER 4WD
+Toyota,Land Cruiser,1993,transmission,RDW register; RDW EU type approvals,6,LAND CRUISER; TOYOTA LAND CRUISER; LANDCRUISER 2.4 FRP TD
+Toyota,Land Cruiser,1994,"cc, transmission",RDW register; RDW EU type approvals,2,LANDCRUISER; LANDCRUISER 4.2 CW.COM.
+Toyota,Land Cruiser,1994,transmission,RDW register; RDW EU type approvals,4,LAND CRUISER; LAND-CRUISER
+Toyota,Land Cruiser,1995,transmission,RDW register; RDW EU type approvals,6,LANDCRUISER; LAND CRUISER; LAND-CRUISER; TOYOTA LAND-CRUISER
+Toyota,Land Cruiser,1996,"cc, transmission",RDW register; RDW EU type approvals,4,TOYOTA LANDCRUISER 90 SERIES; LANDCRUISER 4.2 CW COMM; LANDCRUISER PRADO GX
+Toyota,Land Cruiser,1996,transmission,RDW register; RDW EU type approvals,18,LAND CRUISER; LANDCR. 4.2 FRP-TOP DSL.; LANDCR. C.W. 4.2 TD.; LANDCRUISER
+Toyota,Land Cruiser,1997,cc,RDW register; RDW EU type approvals,14,TOYOTA LANDCRUISER 90 SERIES; TOYOTA LANDCRUISER 80 SERIES; LANDCRUISER 4 WD; LANDCRUISER 90 3.4 V6 AUT. 3D
+Toyota,Land Cruiser,1997,transmission,RDW register; RDW EU type approvals,31,TOYOTA LANDCRUISER 90 SERIES; TOYOTA LANDCRUISER 80 SERIES; LANDCRUISER; LAND CRUISER
+Toyota,Land Cruiser,1998,"cc, transmission",RDW register; RDW EU type approvals,6,TOYOTA LANDCRUISER 90 SERIES
+Toyota,Land Cruiser,1998,transmission,RDW register; RDW EU type approvals,3,TOYOTA LANDCRUISER 90 SERIES
+Toyota,MR2,1990,"cc, transmission",RDW register; RDW EU type approvals,3,MR2; MR-2 2.2 TWIN CAM T-BAR U9; MR2 TURBO
+Toyota,MR2,1990,transmission,RDW register; RDW EU type approvals,90,MR2 2.0 TWIN CAM T-BAR U9; MR2 2.0 TWIN CAM U9; MR2; MR2 2.0 TURBO TWIN CAM T-BAR U9
+Toyota,MR2,1991,"cc, transmission",RDW register; RDW EU type approvals,16,MR 2 2.2 TWIN CAM T-BAR U9; MR 2; MR; MR 2.0 GTI 16
+Toyota,MR2,1991,transmission,RDW register; RDW EU type approvals,209,MR2 2.0 TWIN CAM T-BAR U9; MR2 2.0 TURBO TWIN CAM T-BAR U9; MR2 2.0 TWIN CAM U9; MR2
+Toyota,MR2,1992,"cc, transmission",RDW register; RDW EU type approvals,5,MR; MR2 2.0 TWIN CAM; MR 2 2.0 TWIN CAM T BAR; MR 2 T-BAC
+Toyota,MR2,1992,transmission,RDW register; RDW EU type approvals,128,MR2 2.0 TWIN CAM T-BAR-E2; MR2 2.0 TWIN CAM T-BAR U9; MR2; MR2 2.0 TWIN CAM E2
+Toyota,MR2,1993,"cc, transmission",RDW register; RDW EU type approvals,3,MR2 2.0 TWIN CAM T-BAR; MR2 2.0 TWIN CAM T-BAR-E2; MR2 U9
+Toyota,MR2,1993,transmission,RDW register; RDW EU type approvals,64,MR2 2.0 TWIN CAM T-BAR-E2; MR2; MR2 2.0 TWIN CAM E2; MR2 2.0 TWIN CAM T-BAR U9
+Toyota,MR2,1994,transmission,RDW register; RDW EU type approvals,32,MR2 2.0 TWIN CAM T-BAR; MR2 2.0 TWIN CAM; MR2 2.0 TWIN CAM T-BAR-E2; MR2
+Toyota,MR2,1995,"cc, transmission",RDW register; RDW EU type approvals,1,MR-2
+Toyota,MR2,1995,transmission,RDW register; RDW EU type approvals,20,MR2 2.0 TWIN CAM T-BAR; MR2; MR2 2.0 TWIN CAM T-BAR-E2; MR2 GT
+Toyota,MR2,1996,"cc, transmission",RDW register; RDW EU type approvals,2,TOYOTA MR2
+Toyota,MR2,1996,transmission,RDW register; RDW EU type approvals,8,MR2; MR2 2.0 TWIN CAM T-BAR; TOYOTA MR2; MR2 2.0 TWIN CAM T-BAR-E2
+Toyota,MR2,1997,"cc, transmission",RDW register; RDW EU type approvals,5,TOYOTA MR2
+Toyota,MR2,1997,transmission,RDW register; RDW EU type approvals,7,MR2 2.0 TWIN CAM T-BAR; TOYOTA MR2; MR2 2.0 TWIN CAM T-BAR-E2
+Toyota,MR2,1998,"cc, transmission",RDW register; RDW EU type approvals,3,TOYOTA MR2
+Toyota,Paseo,1992,"cc, transmission",RDW register; RDW EU type approvals,1,PASEO U9
+Toyota,Paseo,1992,transmission,RDW register; RDW EU type approvals,2,PASEO U9
+Toyota,Paseo,1996,"cc, transmission",RDW register; RDW EU type approvals,88,TOYOTA PASEO
+Toyota,Paseo,1996,transmission,RDW register; RDW EU type approvals,9,TOYOTA PASEO
+Toyota,Paseo,1997,"cc, transmission",RDW register; RDW EU type approvals,74,TOYOTA PASEO; PASEO 1.5I
+Toyota,Paseo,1997,transmission,RDW register; RDW EU type approvals,24,TOYOTA PASEO; PASEO; PASEO 1.5; PASEO 1.5I
+Toyota,Paseo,1998,"cc, transmission",RDW register; RDW EU type approvals,36,TOYOTA PASEO
+Toyota,Paseo,1998,transmission,RDW register; RDW EU type approvals,6,TOYOTA PASEO
+Toyota,Paseo,1999,"cc, transmission",RDW register; RDW EU type approvals,5,TOYOTA PASEO
+Toyota,Picnic,1997,"cc, transmission",RDW register; RDW EU type approvals,47,TOYOTA PICNIC
+Toyota,Picnic,1997,transmission,RDW register; RDW EU type approvals,2,TOYOTA PICNIC
+Toyota,Picnic,1998,"cc, transmission",RDW register; RDW EU type approvals,15,TOYOTA PICNIC
+Toyota,Picnic,1998,transmission,RDW register; RDW EU type approvals,1,TOYOTA PICNIC
+Toyota,Picnic,1999,"cc, transmission",RDW register; RDW EU type approvals,2,TOYOTA PICNIC
+Toyota,Previa,1990,transmission,RDW register; RDW EU type approvals,2,PREVIA; TOYOTA PREVIA
+Toyota,Previa,1992,"cc, transmission",RDW register; RDW EU type approvals,1,PREVIA 2.4 LE 4 WD
+Toyota,Previa,1994,"cc, transmission",RDW register; RDW EU type approvals,1,PREVIA 2.4 XLI
+Toyota,Previa,1995,transmission,RDW register; RDW EU type approvals,4,PREVIA 2.4 XLI U9; PREVIA 2.4; TOYOTA PREVIA
+Toyota,Previa,1996,transmission,RDW register; RDW EU type approvals,2,PREVIA 2.4
+Toyota,Previa,1997,transmission,RDW register; RDW EU type approvals,2,TOYOTA PREVIA
+Toyota,Proace City Verso,2021,transmission,RDW register; RDW EU type approvals,1,PROACE CITY VERSO
+Toyota,Proace Verso,2021,transmission,RDW register; RDW EU type approvals,1,PROACE
+Toyota,Proace Verso,2026,transmission,RDW register; RDW EU type approvals,4,PROACE
+Toyota,RAV4,1994,cc,RDW register; RDW EU type approvals,2,RAV 4 FUNCRUISER; RAV 4 FUN CRUISER AUT.
+Toyota,RAV4,1995,"cc, transmission",RDW register; RDW EU type approvals,3,RAV4 FUNCRUISER; RAV4 FUN CRUISER; TOYOTA RAV4
+Toyota,RAV4,1996,"cc, transmission",RDW register; RDW EU type approvals,27,TOYOTA RAV4
+Toyota,RAV4,1997,"cc, transmission",RDW register; RDW EU type approvals,51,TOYOTA RAV4
+Toyota,RAV4,1997,transmission,RDW register; RDW EU type approvals,15,TOYOTA RAV4; RAV4 FUNCRUISER
+Toyota,RAV4,1998,"cc, transmission",RDW register; RDW EU type approvals,3,TOYOTA RAV4
+Toyota,RAV4,2026,transmission,RDW register; RDW EU type approvals,50,TOYOTA RAV4
+Toyota,Starlet,1990,"cc, transmission",RDW register; RDW EU type approvals,2,STARLET; STARLET 1.3 U9
+Toyota,Starlet,1990,transmission,RDW register; RDW EU type approvals,10,STARLET 1.3 XL-U9; STARLET; STARLET 1.0 DL S6; STARLET 1.3 U9
+Toyota,Starlet,1991,"cc, transmission",RDW register; RDW EU type approvals,1,STARLET 1.3 U9
+Toyota,Starlet,1991,transmission,RDW register; RDW EU type approvals,7,STARLET; STARLET 1.0 DL S6; STARLET 1.3 SI U9; STARLET 1.3 U9
+Toyota,Starlet,1992,"cc, transmission",RDW register; RDW EU type approvals,1,STARLET 1.3 U9
+Toyota,Starlet,1992,transmission,RDW register; RDW EU type approvals,6,STARLET 1.0; TOYOTA STARLET; STARLET 1.5 D. XL.; STARLET GT-TURBO
+Toyota,Starlet,1993,cc,RDW register; RDW EU type approvals,9,STARLET 1.3I AUT. E2; STARLET 1.3 E2; STARLET 1.3-U9
+Toyota,Starlet,1993,transmission,RDW register; RDW EU type approvals,3,STARLET; STARLET 1.5 D. XL.
+Toyota,Starlet,1994,cc,RDW register; RDW EU type approvals,15,STARLET 1.3I AUT. E2; STARLET 1.3 E2
+Toyota,Starlet,1994,transmission,RDW register; RDW EU type approvals,7,STARLET; STARLET 1.3; STARLET 1.5 D. XL.; STARLET GT TURBO
+Toyota,Starlet,1995,cc,RDW register; RDW EU type approvals,17,STARLET 1.3I AUT. E2
+Toyota,Starlet,1995,transmission,RDW register; RDW EU type approvals,4,STARLET; STARLET 1.5 D. XL.
+Toyota,Starlet,1996,"cc, transmission",RDW register; RDW EU type approvals,1766,STARLET
+Toyota,Starlet,1996,transmission,RDW register; RDW EU type approvals,66,STARLET; TOYOTA STARLET; STARLET 1.3 16V; STARLET 1.3
+Toyota,Starlet,1997,cc,RDW register; RDW EU type approvals,2010,"STARLET; STARLET 1.3 16 V; STARLET 1,3 3 DRS AUTOMAAT; STARLET XL"
+Toyota,Starlet,1997,transmission,RDW register; RDW EU type approvals,130,STARLET; TOYOTA STARLET; STARLET 1.3 16V; STARLET GLANZA V
+Toyota,Starlet,1998,"cc, transmission",RDW register; RDW EU type approvals,802,STARLET
+Toyota,Starlet,1998,transmission,RDW register; RDW EU type approvals,22,STARLET
+Toyota,Starlet,1999,"cc, transmission",RDW register; RDW EU type approvals,12,STARLET
+Toyota,Supra,1992,transmission,RDW register; RDW EU type approvals,1,SUPRA
+Toyota,Supra,1993,transmission,RDW register; RDW EU type approvals,30,SUPRA
+Toyota,Supra,1994,transmission,RDW register; RDW EU type approvals,20,SUPRA; SUPRA 3.0I; SUPRA 3.0 I; TOYOTA SUPRA TWIN TURBO
+Toyota,Supra,1995,"cc, transmission",RDW register; RDW EU type approvals,1,SUPRA 3.0 I TWIN TURBO E2
+Toyota,Supra,1995,transmission,RDW register; RDW EU type approvals,14,SUPRA
+Toyota,Supra,1996,transmission,RDW register; RDW EU type approvals,9,SUPRA
+Toyota,Supra,1997,transmission,RDW register; RDW EU type approvals,4,SUPRA
+Toyota,Supra,2021,transmission,RDW register; RDW EU type approvals,1,TOYOTA SUPRA
+Toyota,Yaris,2018,transmission,RDW register; RDW EU type approvals,2,TOYOTA YARIS
+Toyota,Corolla Cross,,all (model not found in sources),RDW register; RDW EU type approvals,0,
+Lexus,ES,2026,transmission,RDW register; RDW EU type approvals,2,LEXUS ES300H
+Lexus,GS,1996,"cc, transmission",RDW register; RDW EU type approvals,2,LEXUS GS300
+Lexus,GS,1997,"cc, transmission",RDW register; RDW EU type approvals,9,LEXUS GS300
+Lexus,GS,1997,transmission,RDW register; RDW EU type approvals,4,LEXUS GS300
+Lexus,GS,1999,"cc, transmission",RDW register; RDW EU type approvals,1,LEXUS GS300
+Lexus,LC,2021,transmission,RDW register; RDW EU type approvals,3,LEXUS LC500
+Lexus,LC,2024,transmission,RDW register; RDW EU type approvals,1,LEXUS LC500H
+Lexus,LS,1990,"cc, transmission",RDW register; RDW EU type approvals,1,LS 400
+Lexus,LS,1990,transmission,RDW register; RDW EU type approvals,3,LS 400 U9
+Lexus,LS,1991,transmission,RDW register; RDW EU type approvals,7,LS 400 U9; LS 400
+Lexus,LS,1992,transmission,RDW register; RDW EU type approvals,13,LS 400 U9; LS 400 E2; LEXUS LS 400
+Lexus,LS,1993,transmission,RDW register; RDW EU type approvals,9,LS 400 E2; LS 400 U9
+Lexus,LS,1994,transmission,RDW register; RDW EU type approvals,3,LS 400 E2; LS 400
+Lexus,LS,1995,"cc, transmission",RDW register; RDW EU type approvals,2,LEXUS LS400; LS 400 4DOOR SALOON
+Lexus,LS,1995,transmission,RDW register; RDW EU type approvals,19,LS 400; LS400; LS 400 E2
+Lexus,LS,1996,"cc, transmission",RDW register; RDW EU type approvals,11,LEXUS LS400; LS 400
+Lexus,LS,1996,transmission,RDW register; RDW EU type approvals,7,LEXUS LS400; LS 400; LS 400 E2
+Lexus,LS,1997,"cc, transmission",RDW register; RDW EU type approvals,11,LEXUS LS400
+Lexus,LS,1997,transmission,RDW register; RDW EU type approvals,6,LEXUS LS400; LS 400
+Lexus,LS,1998,transmission,RDW register; RDW EU type approvals,1,LEXUS LS400
+Lexus,NX,2026,transmission,RDW register; RDW EU type approvals,5,LEXUS NX450H+
+Lexus,RX,2026,transmission,RDW register; RDW EU type approvals,4,LEXUS RX450H+; LEXUS RX500H
+Lexus,SC,1991,transmission,RDW register; RDW EU type approvals,1,LEXUS SC400
+Lexus,SC,1992,"cc, transmission",RDW register; RDW EU type approvals,1,SC 400
+Lexus,SC,1992,transmission,RDW register; RDW EU type approvals,7,SC 400; SC 400 U9; SC400
+Lexus,SC,1993,transmission,RDW register; RDW EU type approvals,3,SC400; SC 400; SC 400 U9
+Lexus,SC,1994,transmission,RDW register; RDW EU type approvals,3,LEXUS SC400; SC400; SC 400
+Lexus,SC,1995,transmission,RDW register; RDW EU type approvals,4,SC 300; LEXUS SC300; SC 400
+Lexus,SC,1996,transmission,RDW register; RDW EU type approvals,3,SC 400; LEXUS SC300
+Lexus,SC,1997,"cc, transmission",RDW register; RDW EU type approvals,1,SC 400
+Lexus,SC,1997,transmission,RDW register; RDW EU type approvals,3,SC400; SC 400 U9
+Honda,Accord,1990,transmission,RDW register; RDW EU type approvals,1,ACCORD 2.2
+Honda,Accord,1991,transmission,RDW register; RDW EU type approvals,14,ACCORD AERODECK 2.2I U9; ACCORD SEDAN 2.0 EX U9; ACCORD SEDAN 2.0 IEX SR U9; ACCORD SEDAN 2.0 U9
+Honda,Accord,1992,transmission,RDW register; RDW EU type approvals,6,"ACCORD SEDAN 2.2 I EX U9; ACCORD 2200, AERODECK; ACCORD AERODECK 2.2I U9"
+Honda,Accord,1993,"cc, transmission",RDW register; RDW EU type approvals,1,ACCORD AERODECK 2.2 I ABS
+Honda,Accord,1993,transmission,RDW register; RDW EU type approvals,18,ACCORD; ACCORD 2.0 SE SEDAN AT U9; ACCORD 2.0 SE SEDAN GM U9; ACCORD 2.0I E2
+Honda,Accord,1994,"cc, transmission",RDW register; RDW EU type approvals,1,ACCORD EX
+Honda,Accord,1994,transmission,RDW register; RDW EU type approvals,28,ACCORD 2.0I; ACCORD 2.0I E2; ACCORD 2.0I S; ACCORD 2.0I S AT SR ABS
+Honda,Accord,1995,transmission,RDW register; RDW EU type approvals,17,ACCORD 2.0I; ACCORD 2.0I LS; ACCORD COUPE (2.2); ACCORD 2.0I LS 115 PK
+Honda,Accord,1996,transmission,RDW register; RDW EU type approvals,6,ACCORD 2.0I; ACCORD COUPE 2.0I LS; ACCORD 2.0I LS AT SR; ACCORD COUPE 2.0I ES
+Honda,Accord,1997,"cc, transmission",RDW register; RDW EU type approvals,2,ACCORD; ACCORD EX
+Honda,Accord,1997,transmission,RDW register; RDW EU type approvals,6,ACCORD; ACCORD AERODECK 2.2I ES AT; ACCORD COUPE (2.2); ACCORD SEDAN
+Honda,Accord,2003,transmission,RDW register; RDW EU type approvals,1,ACCORD SEDAN
+Honda,CR-V,1997,"cc, transmission",RDW register; RDW EU type approvals,21,HONDA CR-V
+Honda,CR-V,1997,transmission,RDW register; RDW EU type approvals,2,HONDA CR-V
+Honda,CR-V,1998,"cc, transmission",RDW register; RDW EU type approvals,92,HONDA CR-V
+Honda,CR-V,1998,transmission,RDW register; RDW EU type approvals,5,HONDA CR-V
+Honda,CR-V,1999,"cc, transmission",RDW register; RDW EU type approvals,32,HONDA CR-V
+Honda,CR-V,1999,transmission,RDW register; RDW EU type approvals,4,HONDA CR-V
+Honda,CR-X,1990,"cc, transmission",RDW register; RDW EU type approvals,1,CRX
+Honda,CR-X,1990,transmission,RDW register; RDW EU type approvals,7,CRX; HONDA CRX
+Honda,CR-X,1991,"cc, transmission",RDW register; RDW EU type approvals,1,CRX DL
+Honda,CR-X,1991,transmission,RDW register; RDW EU type approvals,15,CRX; HONDA CRX; CRX 1.6 16V V-TEC; CRX V-TECH
+Honda,CR-X,1992,"cc, transmission",RDW register; RDW EU type approvals,2,CRX ES 1; CRX VTI ABS U9
+Honda,CR-X,1992,transmission,RDW register; RDW EU type approvals,124,CRX ESI U9; CRX VTI-E ABS U9; CRX VTI ABS U9; CRX ESI AT U9
+Honda,CR-X,1993,"cc, transmission",RDW register; RDW EU type approvals,3,CRX; CRX ESI
+Honda,CR-X,1993,transmission,RDW register; RDW EU type approvals,121,CRX ESI U9; CRX ESI AT U9; CRX VTI-E ABS U9; CRX VTI ABS U9
+Honda,CR-X,1994,transmission,RDW register; RDW EU type approvals,83,CRX ESI E2; CRX ESI U9; CRX VTI-E ABS E2; CRX ESI AT E2
+Honda,CR-X,1995,"cc, transmission",RDW register; RDW EU type approvals,1,CRX VTI-E ABS E2
+Honda,CR-X,1995,transmission,RDW register; RDW EU type approvals,59,CRX ESI; CRX ESI-E; CRX ESI-E AT; CRX ESI E2
+Honda,CR-X,1996,"cc, transmission",RDW register; RDW EU type approvals,11,CRX
+Honda,CR-X,1996,transmission,RDW register; RDW EU type approvals,54,CRX; CRX ESI; CRX ESI E2; CRX DEL SOL
+Honda,CR-X,1997,"cc, transmission",RDW register; RDW EU type approvals,10,CRX
+Honda,CR-X,1997,transmission,RDW register; RDW EU type approvals,49,CRX; CRX ESI; CRX ESI E2; CRX DEL SOL
+Honda,CR-X,1998,"cc, transmission",RDW register; RDW EU type approvals,3,CRX
+Honda,CR-X,1998,transmission,RDW register; RDW EU type approvals,11,CRX
+Honda,CR-X,1999,transmission,RDW register; RDW EU type approvals,1,CRX
+Honda,Civic,1990,cc,RDW register; RDW EU type approvals,5,CIVIC CRX; CIVIC 1.5I GL U9; CIVIC COUPE CRX 1.5I AUT U9; CIVIC COUPE CRX 1.6I VTEC U9
+Honda,Civic,1990,transmission,RDW register; RDW EU type approvals,187,CIVIC COUPE CRX 1.6I DOHCU9; CIVIC COUPE CRX 1.6I VTEC U9; CIVIC 3D. 1.6I VTEC U9; CIVIC 3D 1.3 LUXE U9
+Honda,Civic,1991,cc,RDW register; RDW EU type approvals,13,"CIVIC; CIVIC 1,6I-16 4WD; CIVIC 3D 1.5I GL PS AUT. U9; CIVIC COUPE CRX 1.5 I AUT U9"
+Honda,Civic,1991,transmission,RDW register; RDW EU type approvals,290,CIVIC COUPE CRX 1.6I DOHCU9; CIVIC COUPE CRX 1.6I VTEC U9; CIVIC 3D. 1.6I VTEC U9; CIVIC
+Honda,Civic,1992,cc,RDW register; RDW EU type approvals,5,CIVIC 3D 1.5 DXI AT U9; CIVIC 3D 1.5 LSI AT U9; CIVIC 3D EX; CIVIC COUPE CRX 1.5I AUT U9
+Honda,Civic,1992,transmission,RDW register; RDW EU type approvals,173,CIVIC COUPE CRX 1.6I DOHCU9; CIVIC 3D; CIVIC 3D 1.3 DX U9; CIVIC 3D 1.6 VTI U9
+Honda,Civic,1993,cc,RDW register; RDW EU type approvals,6,CIVIC CARGO CRX AUTOMAAT; CIVIC COUPE; CIVIC COUPE 1.6 EX; CIVIC CRX
+Honda,Civic,1993,transmission,RDW register; RDW EU type approvals,241,CIVIC 3D 1.5 DXI U9; CIVIC 3D 1.5 DXI AT U9; CIVIC COUPE CRX 1.6I DOHCU9; CIVIC 1.5I SILVERSTONE U9
+Honda,Civic,1994,"cc, transmission",RDW register; RDW EU type approvals,6,CIVIC; CIVIC 3D 1.5 DX; CIVIC 3D 1.5 DXI E2; CIVIC CX
+Honda,Civic,1994,transmission,RDW register; RDW EU type approvals,229,CIVIC COUPE 1.5 DXI E2; CIVIC COUPE 1.5 LSI E2; CIVIC 3D 1.5 DXI AT E2; CIVIC 3D MIAMI
+Honda,Civic,1995,"cc, transmission",RDW register; RDW EU type approvals,44,CIVIC 3DR; CIVIC EX; CIVIC; CIVIC 1.6 CRX
+Honda,Civic,1995,transmission,RDW register; RDW EU type approvals,330,CIVIC 3D 1.5 DXI E2; CIVIC COUPE 1.5 DXI E2; CIVIC 1.5I SILVERSTONE; CIVIC COUPE 1.5 LSI
+Honda,Civic,1996,"cc, transmission",RDW register; RDW EU type approvals,445,CIVIC 3DR; CIVIC COUPE; CIVIC SEDAN; CIVIC 5 DOOR
+Honda,Civic,1996,transmission,RDW register; RDW EU type approvals,160,CIVIC 3DR; CIVIC COUPE 1.5I DAYTONA; CIVIC COUPE; CIVIC COUPE 1.5 LSI
+Honda,Civic,1997,cc,RDW register; RDW EU type approvals,9,CIVIC 5 DR
+Honda,Civic,1997,"cc, transmission",RDW register; RDW EU type approvals,535,CIVIC 3DR; CIVIC COUPE; CIVIC SEDAN; CIVIC 5 DOOR
+Honda,Civic,1997,transmission,RDW register; RDW EU type approvals,106,CIVIC 3DR; CIVIC; CIVIC COUPE; CIVIC 3 DR
+Honda,Civic,1998,cc,RDW register; RDW EU type approvals,4,CIVIC 5 DR
+Honda,Civic,1998,"cc, transmission",RDW register; RDW EU type approvals,208,CIVIC 3DR; CIVIC SEDAN; CIVIC COUPE; CIVIC 5 DR
+Honda,Civic,1998,transmission,RDW register; RDW EU type approvals,20,CIVIC 3DR; CIVIC 5 DR; CIVIC SEDAN
+Honda,Civic,1999,"cc, transmission",RDW register; RDW EU type approvals,21,CIVIC 3DR; CIVIC SEDAN
+Honda,Civic,1999,transmission,RDW register; RDW EU type approvals,3,CIVIC 3DR; CIVIC SEDAN
+Honda,Civic,2000,"cc, transmission",RDW register; RDW EU type approvals,2,CIVIC 3DR; CIVIC SEDAN
+Honda,Civic,2020,transmission,RDW register; RDW EU type approvals,2,CIVIC 5DR
+Honda,Civic,2021,transmission,RDW register; RDW EU type approvals,1,CIVIC 5DR
+Honda,Concerto,1990,transmission,RDW register; RDW EU type approvals,1,CONCERTO
+Honda,Concerto,1992,"cc, transmission",RDW register; RDW EU type approvals,2,CONCERTO; CONCERTO 1.6I 16
+Honda,Concerto,1992,transmission,RDW register; RDW EU type approvals,7,CONCERTO 1.6I PS U9; CONCERTO 1.6I PS SR U9; HONDA CONCERTO
+Honda,Concerto,1994,transmission,RDW register; RDW EU type approvals,13,CONCERTO 1.5I U9; CONCERTO NIGHTFIRE; CONCERTO 1600; CONCERTO 1.6I PS U9
+Honda,Concerto,1995,transmission,RDW register; RDW EU type approvals,1,CONCERTO NIGHTFIRE
+Honda,FR-V,2007,transmission,RDW register; RDW EU type approvals,17,FR-V
+Honda,FR-V,2008,transmission,RDW register; RDW EU type approvals,1,FR-V
+Honda,FR-V,2009,transmission,RDW register; RDW EU type approvals,1,FR-V
+Honda,Integra,1990,"cc, transmission",RDW register; RDW EU type approvals,1,INTEGRA 1800 LS
+Honda,Integra,1991,"cc, transmission",RDW register; RDW EU type approvals,2,INTEGRA AT SALOON; INTEGRA LS
+Honda,Integra,1992,transmission,RDW register; RDW EU type approvals,2,INTEGRA; INTEGRA AT
+Honda,Integra,1993,transmission,RDW register; RDW EU type approvals,1,INTEGRA AT
+Honda,Integra,1994,transmission,RDW register; RDW EU type approvals,1,INTEGRA
+Honda,Integra,1995,"cc, transmission",RDW register; RDW EU type approvals,1,INTEGRA LS
+Honda,Integra,1995,transmission,RDW register; RDW EU type approvals,1,INTEGRA TYPE R
+Honda,Integra,1996,transmission,RDW register; RDW EU type approvals,12,INTEGRA; INTEGRA R; INTEGRA TYPE R
+Honda,Integra,1997,transmission,RDW register; RDW EU type approvals,8,INTEGRA; INTEGRA R; INTEGRA TYPE R
+Honda,Legend,1991,transmission,RDW register; RDW EU type approvals,8,LEGEND COUPE AT U9; LEGEND 3200 COUPE2-TUERIG; LEGEND COUPE U9; LEGEND U9
+Honda,Legend,1992,transmission,RDW register; RDW EU type approvals,5,LEGEND COUPE AT U9; LEGEND AT U9
+Honda,Legend,1993,transmission,RDW register; RDW EU type approvals,6,LEGEND COUPE AT U9; LEGEND
+Honda,Legend,1994,transmission,RDW register; RDW EU type approvals,7,LEGEND; LEGEND AT E2; LEGEND COUPE; LEGEND COUPE AT E2
+Honda,Legend,1995,transmission,RDW register; RDW EU type approvals,7,LEGEND AT E2; LEGEND; LEGEND COUPE AT E2; LEGEND COUPE AT U9
+Honda,Legend,1996,"cc, transmission",RDW register; RDW EU type approvals,1,LEGEND
+Honda,Legend,1996,transmission,RDW register; RDW EU type approvals,3,LEGEND
+Honda,Legend,1997,"cc, transmission",RDW register; RDW EU type approvals,2,LEGEND
+Honda,Legend,1997,transmission,RDW register; RDW EU type approvals,2,LEGEND
+Honda,Legend,1998,"cc, transmission",RDW register; RDW EU type approvals,1,LEGEND
+Honda,Legend,1998,transmission,RDW register; RDW EU type approvals,2,LEGEND
+Honda,NSX,1991,transmission,RDW register; RDW EU type approvals,1,NSX
+Honda,NSX,1992,transmission,RDW register; RDW EU type approvals,1,HONDA NSX
+Honda,NSX,1993,transmission,RDW register; RDW EU type approvals,2,NSX E2; NSX U9
+Honda,NSX,1994,transmission,RDW register; RDW EU type approvals,1,NSX E2
+Honda,NSX,1995,"cc, transmission",RDW register; RDW EU type approvals,1,NSX
+Honda,NSX,1995,transmission,RDW register; RDW EU type approvals,2,NSX; NSX E2
+Honda,NSX,1996,transmission,RDW register; RDW EU type approvals,1,HONDA NSX
+Honda,NSX,1997,transmission,RDW register; RDW EU type approvals,3,NSX; NSX E2
+Honda,NSX,1998,"cc, transmission",RDW register; RDW EU type approvals,1,NSX
+Honda,Prelude,1992,cc,RDW register; RDW EU type approvals,5,PRELUDE 2.3 I 4WS ABS U9; PRELUDE; PRELUDE 2.3 I ABS; PRELUDE 2.3 I AUT. ABS U9
+Honda,Prelude,1992,transmission,RDW register; RDW EU type approvals,7,"PRELUDE 2.0 EX U9; HONDA PRELUDE 2,0; PRELUDE 2.0 I 16 4WS; PRELUDE 2.0I 16 U9"
+Honda,Prelude,1993,transmission,RDW register; RDW EU type approvals,13,PRELUDE 2.2 VTEC E2; HONDA PRELUDE; PRELUDE
+Honda,Prelude,1994,transmission,RDW register; RDW EU type approvals,19,PRELUDE 2.2 VTEC E2; PRELUDE 2.3 I 4WS ABS U9; PRELUDE
+Honda,Prelude,1995,transmission,RDW register; RDW EU type approvals,6,PRELUDE 2.2 VTEC E2; PRELUDE
+Honda,Prelude,1996,transmission,RDW register; RDW EU type approvals,11,PRELUDE 2.0I; PRELUDE; PRELUDE 2.2 VTEC E2; PRELUDE 2.0I ABS E2
+Honda,Prelude,1997,"cc, transmission",RDW register; RDW EU type approvals,97,PRELUDE
+Honda,Prelude,1997,transmission,RDW register; RDW EU type approvals,46,PRELUDE; PRELUDE 2.0I; PRELUDE 2.0; PRELUDE 2.0I ABS E2
+Honda,Prelude,1998,"cc, transmission",RDW register; RDW EU type approvals,28,PRELUDE
+Honda,Prelude,1998,transmission,RDW register; RDW EU type approvals,5,PRELUDE
+Honda,Prelude,1999,"cc, transmission",RDW register; RDW EU type approvals,17,PRELUDE
+Honda,Prelude,1999,transmission,RDW register; RDW EU type approvals,2,PRELUDE
+Honda,Shuttle,1997,"cc, transmission",RDW register; RDW EU type approvals,4,SHUTTLE
+Nissan,100NX,1990,transmission,RDW register; RDW EU type approvals,1,100NX 1.6 U9
+Nissan,100NX,1991,"cc, transmission",RDW register; RDW EU type approvals,2,100 NX 2.0 E; 100NX 2.0E U9
+Nissan,100NX,1991,transmission,RDW register; RDW EU type approvals,13,100NX 2.0E U9; 100NX
+Nissan,100NX,1992,transmission,RDW register; RDW EU type approvals,7,100NX 2.0E U9; 100 NX; 100 NX 2.0E; NISSAN 100NX
+Nissan,100NX,1993,"cc, transmission",RDW register; RDW EU type approvals,2,100NX 1.6E E2; 100 NX 2.0 E
+Nissan,100NX,1993,transmission,RDW register; RDW EU type approvals,3,100NX 2.0E U9
+Nissan,100NX,1994,transmission,RDW register; RDW EU type approvals,4,100NX 2.0E U9; 100NX
+Nissan,100NX,1995,transmission,RDW register; RDW EU type approvals,41,100NX 1.6E E2; 100NX
+Nissan,100NX,1996,transmission,RDW register; RDW EU type approvals,31,100NX 1.6E E2
+Nissan,100NX,1997,transmission,RDW register; RDW EU type approvals,1,100NX 1.6E E2
+Nissan,200SX,1990,"cc, transmission",RDW register; RDW EU type approvals,1,200SX TURBO U9
+Nissan,200SX,1990,transmission,RDW register; RDW EU type approvals,4,200SX TURBO U9; 200SX; 200SX TURBO K6
+Nissan,200SX,1991,transmission,RDW register; RDW EU type approvals,4,200SX TURBO; 200SX; 200SX TURBO U9
+Nissan,200SX,1992,transmission,RDW register; RDW EU type approvals,5,200SX TURBO U9; 200SX TURBO
+Nissan,200SX,1993,"fuel, transmission",RDW register; RDW EU type approvals,1,200SX
+Nissan,200SX,1993,transmission,RDW register; RDW EU type approvals,4,200 SX; 200SX TURBO; 200SX TURBO U9; NISSAN 200SX
+Nissan,200SX,1994,"cc, transmission",RDW register; RDW EU type approvals,5,NISSAN 200SX; 200SX TURBO U9
+Nissan,200SX,1994,transmission,RDW register; RDW EU type approvals,9,200SX 2.0 TURBO; NISSAN 200SX; 200SX TURBO
+Nissan,200SX,1995,"cc, transmission",RDW register; RDW EU type approvals,1,NISSAN 200SX
+Nissan,200SX,1995,transmission,RDW register; RDW EU type approvals,3,200SX; 200SX TURBO U9
+Nissan,200SX,1996,"cc, transmission",RDW register; RDW EU type approvals,1,NISSAN 200SX
+Nissan,200SX,1996,transmission,RDW register; RDW EU type approvals,15,200SX 2.0 TURBO; NISSAN 200SX; 200SX; 200 SX
+Nissan,200SX,1997,"cc, transmission",RDW register; RDW EU type approvals,3,NISSAN 200SX
+Nissan,200SX,1997,transmission,RDW register; RDW EU type approvals,7,NISSAN 200SX; 200SX; 200 SX TOURING AUTO
+Nissan,200SX,1998,"cc, transmission",RDW register; RDW EU type approvals,1,NISSAN 200SX
+Nissan,300ZX,1990,cc,RDW register; RDW EU type approvals,7,300 ZX; 300 ZX AUT. U9; 300 ZX TURBO AUTOMAAT U9; 300 ZX TWIN TURBO
+Nissan,300ZX,1990,transmission,RDW register; RDW EU type approvals,2,300ZX; 300 ZX COUPE
+Nissan,300ZX,1991,cc,RDW register; RDW EU type approvals,3,300 ZX AUT U9; 300ZX TWIN TURBO AUT U9; 300 ZX U9
+Nissan,300ZX,1991,transmission,RDW register; RDW EU type approvals,1,300 ZX 2+2
+Nissan,300ZX,1992,"cc, transmission",RDW register; RDW EU type approvals,1,300 ZX TWIN TURBO
+Nissan,300ZX,1993,cc,RDW register; RDW EU type approvals,3,300ZX; 300 ZX; 300 ZX AUT. U9
+Nissan,300ZX,1993,transmission,RDW register; RDW EU type approvals,1,300 ZX
+Nissan,300ZX,1994,"cc, transmission",RDW register; RDW EU type approvals,1,300 ZX CABRIOLET
+Nissan,300ZX,1995,"cc, transmission",RDW register; RDW EU type approvals,1,300ZX
+Nissan,300ZX,1997,"cc, transmission",RDW register; RDW EU type approvals,1,300ZX
+Nissan,300ZX,1997,transmission,RDW register; RDW EU type approvals,3,300ZX; 300 ZX; NISSAN 300ZX
+Nissan,Almera,1995,"cc, transmission",RDW register; RDW EU type approvals,17,NISSAN ALMERA
+Nissan,Almera,1996,"cc, transmission",RDW register; RDW EU type approvals,92,NISSAN ALMERA
+Nissan,Almera,1996,transmission,RDW register; RDW EU type approvals,5,NISSAN ALMERA; ALMERA
+Nissan,Almera,1997,"cc, transmission",RDW register; RDW EU type approvals,102,NISSAN ALMERA
+Nissan,Almera,1998,"cc, transmission",RDW register; RDW EU type approvals,17,NISSAN ALMERA
+Nissan,Bluebird,1990,transmission,RDW register; RDW EU type approvals,15,BLUEBIRD 1.6 K6; BLUEBIRD 2.0D; BLUEBIRD 1.6 HB; BLUEBIRD 2.0D WAGON
+Nissan,Bluebird,1991,transmission,RDW register; RDW EU type approvals,1,BLUEBIRD 2.0E U9
+Nissan,Juke,2026,transmission,RDW register; RDW EU type approvals,13,NISSAN JUKE
+Nissan,Maxima,1993,transmission,RDW register; RDW EU type approvals,1,NISSAN MAXIMA
+Nissan,Maxima,1995,"cc, transmission",RDW register; RDW EU type approvals,14,NISSAN MAXIMA QX
+Nissan,Maxima,1995,transmission,RDW register; RDW EU type approvals,2,NISSAN MAXIMA QX
+Nissan,Maxima,1996,"cc, transmission",RDW register; RDW EU type approvals,14,NISSAN MAXIMA QX; MAXIMA
+Nissan,Maxima,1996,transmission,RDW register; RDW EU type approvals,3,NISSAN MAXIMA QX
+Nissan,Maxima,1997,"cc, transmission",RDW register; RDW EU type approvals,4,NISSAN MAXIMA QX
+Nissan,Maxima,1997,transmission,RDW register; RDW EU type approvals,1,NISSAN MAXIMA QX
+Nissan,Maxima,1999,"cc, transmission",RDW register; RDW EU type approvals,1,NISSAN MAXIMA QX
+Nissan,Micra,1990,"cc, transmission",RDW register; RDW EU type approvals,1,MICRA 1.0
+Nissan,Micra,1991,cc,RDW register; RDW EU type approvals,3,MICRA 1.2 AUT U9; MICRA 1.0 S6
+Nissan,Micra,1991,transmission,RDW register; RDW EU type approvals,1,MICRA 1.0
+Nissan,Micra,1992,cc,RDW register; RDW EU type approvals,1,MICRA 1.2 AUT U9
+Nissan,Micra,1992,transmission,RDW register; RDW EU type approvals,7,MICRA 1.3E 3HB E2; MICRA; MICRA 1.0; MICRA 1.0 4SP S6
+Nissan,Micra,1993,"cc, transmission",RDW register; RDW EU type approvals,1,MICRA
+Nissan,Micra,1993,transmission,RDW register; RDW EU type approvals,4,MICRA; MICRA 1.2 U9; MICRA 2.0 3HB; NISSAN MICRA
+Nissan,Micra,1994,transmission,RDW register; RDW EU type approvals,1,MICRA 1.2 U9
+Nissan,Micra,1995,cc,RDW register; RDW EU type approvals,1,MICRA 1.3E 3HB AUT E2
+Nissan,Micra,1997,"cc, transmission",RDW register; RDW EU type approvals,140,NISSAN MICRA
+Nissan,Micra,1997,fuel,RDW register; RDW EU type approvals,42,MICRA 1.0E 3HB E2
+Nissan,Micra,1997,transmission,RDW register; RDW EU type approvals,3,MICRA; MICRA CABRIO; NISSAN MICRA
+Nissan,Micra,1998,"cc, transmission",RDW register; RDW EU type approvals,23,NISSAN MICRA
+Nissan,Micra,1998,transmission,RDW register; RDW EU type approvals,1,NISSAN MICRA
+Nissan,Micra,2002,transmission,RDW register; RDW EU type approvals,1,NISSAN MICRA
+Nissan,Patrol,1990,"cc, transmission",RDW register; RDW EU type approvals,1,PATROL GR 2.8DT HTP
+Nissan,Patrol,1990,transmission,RDW register; RDW EU type approvals,3,PATROL GR 2.8DT HARDTOP; PATROL GR 2.8DT WAGON; PATROL R 2.8D WAGON
+Nissan,Patrol,1991,"cc, transmission",RDW register; RDW EU type approvals,1,PATROL GL
+Nissan,Patrol,1991,transmission,RDW register; RDW EU type approvals,3,NISSAN PATROL GR; PATROL; PATROL GR 2.8DT HARDTOP
+Nissan,Patrol,1992,"cc, transmission",RDW register; RDW EU type approvals,1,PATROL GR 2.8DT HTP
+Nissan,Patrol,1992,transmission,RDW register; RDW EU type approvals,5,PATROL GR 2.8DT WAGON; NISSAN PATROL; PATROL GR 2.8DT HARDTOP; PATROL R 2.8D HARDTOP
+Nissan,Patrol,1993,transmission,RDW register; RDW EU type approvals,1,PATROL GR
+Nissan,Patrol,1994,transmission,RDW register; RDW EU type approvals,2,PATROL; PATROL GR 2.8DT WAGON
+Nissan,Patrol,1996,transmission,RDW register; RDW EU type approvals,2,PATROL GR 2.8DT HARDTOP; PATROL GR 2.8DT WAGON
+Nissan,Patrol,1997,transmission,RDW register; RDW EU type approvals,3,PATROL GR 2.8DT WAGON; PATROL
+Nissan,Prairie,1990,transmission,RDW register; RDW EU type approvals,5,PRAIRIE 2.0E U9
+Nissan,Prairie,1991,cc,RDW register; RDW EU type approvals,1,PRAIRIE 2.0E AUT
+Nissan,Prairie,1992,transmission,RDW register; RDW EU type approvals,3,PRAIRIE 2.0 E U9
+Nissan,Prairie,1993,cc,RDW register; RDW EU type approvals,1,PRAIRIE 2.4E 7ST AUT U9
+Nissan,Prairie,1993,transmission,RDW register; RDW EU type approvals,3,PRAIRIE 2.4E 5ST U9; PRAIRIE 2.4E 7ST U9
+Nissan,Prairie,1994,transmission,RDW register; RDW EU type approvals,1,PRAIRIE 2.4E 5ST U9
+Nissan,Prairie,1996,transmission,RDW register; RDW EU type approvals,1,PRAIRIE 2.4E 5ST U9
+Nissan,Primastar,2022,transmission,RDW register; RDW EU type approvals,1,PRIMASTAR
+Nissan,Primera,1990,transmission,RDW register; RDW EU type approvals,23,PRIMERA 2.0I U9; PRIMERA 2.0I HB U9; PRIMERA 1.6 U9; NISSAN PRIMERA
+Nissan,Primera,1991,transmission,RDW register; RDW EU type approvals,42,PRIMERA 1.6 U9; PRIMERA 1.6 HB U9; PRIMERA 2.0D; PRIMERA 2.0D WAGON
+Nissan,Primera,1992,"cc, transmission",RDW register; RDW EU type approvals,1,PRIMERA 2.0I U9
+Nissan,Primera,1992,transmission,RDW register; RDW EU type approvals,40,PRIMERA 1.6 U9; PRIMERA 1.6 HB U9; PRIMERA 2.0D; PRIMERA 2.0D HB
+Nissan,Primera,1993,"cc, transmission",RDW register; RDW EU type approvals,2,PRIMERA 1.6 HB; PRIMERA SLX 5 DOOR SALOON
+Nissan,Primera,1993,transmission,RDW register; RDW EU type approvals,25,PRIMERA 1.6 U9; PRIMERA 1.6 HB U9; PRIMERA 2.0D; PRIMERA 1.6E E2
+Nissan,Primera,1994,transmission,RDW register; RDW EU type approvals,27,PRIMERA 1.6E E2; PRIMERA 1.6E HB E2; PRIMERA 2.0D; PRIMERA 1.6E WAGON E2
+Nissan,Primera,1995,transmission,RDW register; RDW EU type approvals,18,PRIMERA 1.6E HB E2; PRIMERA 1.6E E2; NISSAN PRIMERA
+Nissan,Primera,1996,"cc, transmission",RDW register; RDW EU type approvals,2,NISSAN PRIMERA
+Nissan,Primera,1996,transmission,RDW register; RDW EU type approvals,10,PRIMERA 1.6E E2; PRIMERA 1.6E HB E2; PRIMERA 1.6 WAGON
+Nissan,Primera,1997,"cc, transmission",RDW register; RDW EU type approvals,3,NISSAN PRIMERA
+Nissan,Primera,1997,transmission,RDW register; RDW EU type approvals,7,PRIMERA 2.0TD; NISSAN PRIMERA; PRIMERA 1.6E E2; PRIMERA 2.0E E2
+Nissan,Primera,1998,"cc, transmission",RDW register; RDW EU type approvals,1,NISSAN PRIMERA
+Nissan,Qashqai,2022,transmission,RDW register; RDW EU type approvals,165,NISSAN QASHQAI
+Nissan,Qashqai,2023,transmission,RDW register; RDW EU type approvals,1563,NISSAN QASHQAI
+Nissan,Qashqai,2024,transmission,RDW register; RDW EU type approvals,1560,NISSAN QASHQAI
+Nissan,Qashqai,2025,transmission,RDW register; RDW EU type approvals,1706,NISSAN QASHQAI; QASHQAI
+Nissan,Qashqai,2026,transmission,RDW register; RDW EU type approvals,1456,NISSAN QASHQAI
+Nissan,Serena,1997,"cc, transmission",RDW register; RDW EU type approvals,1,NISSAN SERENA
+Nissan,Serena,1998,"cc, transmission",RDW register; RDW EU type approvals,1,NISSAN SERENA
+Nissan,Sunny,1990,"cc, transmission",RDW register; RDW EU type approvals,1,SUNNY 2.0E GTI HB
+Nissan,Sunny,1990,transmission,RDW register; RDW EU type approvals,15,SUNNY FLORIDA 1.7D; SUNNY 1.7D HB; SUNNY 1.3 HB S6; SUNNY 1.7D
+Nissan,Sunny,1991,cc,RDW register; RDW EU type approvals,3,SUNNY 1.4 HB AUT; SUNNY 20; SUNNY 2.0D HB
+Nissan,Sunny,1991,transmission,RDW register; RDW EU type approvals,30,SUNNY 2.0D; SUNNY 2.0D HB; SUNNY 2.0D WAGON; SUNNY 2.0 GTI-R
+Nissan,Sunny,1992,"cc, transmission",RDW register; RDW EU type approvals,5,SUNNY 2.0 GTI-R; SUNNY 1.4 HB; SUNNY 2.0D HB
+Nissan,Sunny,1992,transmission,RDW register; RDW EU type approvals,44,SUNNY 2.0D HB; SUNNY 2.0 GTI-R; SUNNY 2.0D; SUNNY 2.0 GTI U9
+Nissan,Sunny,1993,cc,RDW register; RDW EU type approvals,1,SUNNY 1.6E 5HB AUT E2
+Nissan,Sunny,1993,transmission,RDW register; RDW EU type approvals,28,SUNNY 1.6E 3HB E2; SUNNY 1.6E 5HB E2; SUNNY 2.0D 5HB; SUNNY 2.0E 3HB GTI U9
+Nissan,Sunny,1994,transmission,RDW register; RDW EU type approvals,12,SUNNY 2.0D; SUNNY 2.0D 3HB; SUNNY 2.0E 3HB GTI U9; SUNNY PULSAR
+Nissan,Sunny,1996,"cc, transmission",RDW register; RDW EU type approvals,2,NISSAN SUNNY
+Nissan,Sunny,1996,transmission,RDW register; RDW EU type approvals,9,SUNNY 1.4E 3HB E2; SUNNY 1.6E WAGON E2; SUNNY 1.4E E2; SUNNY 1.6E 3HB E2
+Nissan,Terrano,1990,"cc, transmission",RDW register; RDW EU type approvals,1,TERRANO
+Nissan,Terrano,1990,transmission,RDW register; RDW EU type approvals,4,TERRANO 2.4E 4WD K6; TERRANO 2.4E 4WD; TERRANO 2.4E 4WD U9
+Nissan,Terrano,1991,"cc, transmission",RDW register; RDW EU type approvals,2,"TERRANO 2.7 DT 4WD; TERRANO 3,0E 4WD"
+Nissan,Terrano,1991,transmission,RDW register; RDW EU type approvals,3,TERRANO 3.0E 4WD U9
+Nissan,Terrano,1992,transmission,RDW register; RDW EU type approvals,1,TERRANO 2.7DT 4WD
+Nissan,Terrano,1993,transmission,RDW register; RDW EU type approvals,1,TERRANO II 2.4E 3DR E2
+Nissan,Terrano,1994,transmission,RDW register; RDW EU type approvals,7,TERRANO II 2.4E 3DR E2; TERRANO II 2.4E 5DR E2; NISSAN TERRANO II
+Nissan,Terrano,1995,"cc, transmission",RDW register; RDW EU type approvals,1,TERRANO 30 E 4WD
+Nissan,Terrano,1995,transmission,RDW register; RDW EU type approvals,3,TERRANO II 2.4E 3DR E2; TERRANO II 2.7DT 5DR
+Nissan,Terrano,1996,transmission,RDW register; RDW EU type approvals,3,TERRANO II 2.4E 3DR E2
+Nissan,Terrano,1997,"cc, transmission",RDW register; RDW EU type approvals,3,NISSAN TERRANO II; NISSAN TERRANO 11 2.7 TD 5DRS
+Nissan,Terrano,1997,transmission,RDW register; RDW EU type approvals,1,TERRANO REGULUS
+Nissan,Terrano,1998,"cc, transmission",RDW register; RDW EU type approvals,3,NISSAN TERRANO II
+Nissan,X-Trail,2022,transmission,RDW register; RDW EU type approvals,96,NISSAN X-TRAIL
+Nissan,X-Trail,2023,transmission,RDW register; RDW EU type approvals,406,NISSAN X-TRAIL
+Nissan,X-Trail,2024,transmission,RDW register; RDW EU type approvals,352,NISSAN X-TRAIL
+Nissan,X-Trail,2025,transmission,RDW register; RDW EU type approvals,267,NISSAN X-TRAIL
+Nissan,X-Trail,2026,transmission,RDW register; RDW EU type approvals,113,NISSAN X-TRAIL
+Mazda,121,1990,transmission,RDW register; RDW EU type approvals,11,121 1.3 CABRIO TOP K9; 121 1.1 DX K9
+Mazda,121,1991,transmission,RDW register; RDW EU type approvals,28,121 1.3I-16V GLX U9; 121 1.3I-16V CABRIO TOP U9; 121 1.3I-16V LX U9; MAZDA 121
+Mazda,121,1992,transmission,RDW register; RDW EU type approvals,24,121 1.3I-16V GLX U9; 121 1.3I-16V CABRIO TOP U9; 121 1.3I-16V LX U9; MAZDA 121
+Mazda,121,1993,transmission,RDW register; RDW EU type approvals,17,121 1.3I-16V LX E2; 121 1.3I-16V CABRIO TOP E2; 121 CABRIYOOH! TOP E2; 121 YOOH! E2
+Mazda,121,1994,transmission,RDW register; RDW EU type approvals,27,121 YOOH! E2; 121 1.3I-16V GLX E2; 121 1.3I-16V LX E2; 121 1.3I YES!
+Mazda,121,1995,transmission,RDW register; RDW EU type approvals,12,121 1.3I YES!; 121 1.3I CABRIYES! TOP; 121 1.3I-16V CABRIO TOP U9; 121 1.3I-16V GLX E2
+Mazda,121,1996,transmission,RDW register; RDW EU type approvals,26,121 1.25I CTX GLX; 121 1.3I GLX; 121 1.3I LX; 121 1.25I GLX
+Mazda,121,1997,transmission,RDW register; RDW EU type approvals,20,121 1.3I GLX; 121 1.25I CTX GLX; 121 1.25I GLX; 121 1.3I LX
+Mazda,121,1998,"cc, transmission",RDW register; RDW EU type approvals,16,MAZDA 121
+Mazda,323,1990,"cc, transmission",RDW register; RDW EU type approvals,2,323F; 323 F
+Mazda,323,1990,transmission,RDW register; RDW EU type approvals,18,323 F 1.8I-16V GT U9; 323 ESTATE 1.7D LX; 323 HATCHBACK 1.6I GLX U9; 323 HATCHBACK 1.8I TURBO FORMULE 4 U9
+Mazda,323,1991,cc,RDW register; RDW EU type approvals,3,323; 323 F GLX AUT; 323 HB 1.3I-16V GLX
+Mazda,323,1991,transmission,RDW register; RDW EU type approvals,16,323 ESTATE 1.6I LX U9; 323 ESTATE 1.6I GLX U9; 323 SEDAN 1.7D GLX; 323 ESTATE 1.7D GLX
+Mazda,323,1992,"cc, transmission",RDW register; RDW EU type approvals,1,323 HB 1.7D LX
+Mazda,323,1992,transmission,RDW register; RDW EU type approvals,75,323 F 1.8I-16V GLX U9; 323 HATCHBACK 1.3I-16V LXU9; 323 ESTATE 1.6I LX U9; 323 SEDAN 1.3I-16V GLX U9
+Mazda,323,1993,"cc, transmission",RDW register; RDW EU type approvals,1,323
+Mazda,323,1993,transmission,RDW register; RDW EU type approvals,31,323 ESTATE 1.6I LX U9; 323 HATCHB. 1.3I-16V LX E2; 323 HB 1.3I SOLID E2; 323 HB 1.3I-16V ALTIS E2
+Mazda,323,1994,cc,RDW register; RDW EU type approvals,2,323 HB 1.3I MILLIONAIRE; 323 HB 1.6I-16V LX AUT. U9
+Mazda,323,1994,transmission,RDW register; RDW EU type approvals,45,323 HB 1.3I MILLIONAIRE; 323 HB 1.3I SOLID E2; 323SEDAN 1.3I MILLIONAIRE; 323 ESTATE 1.6I GLX U9
+Mazda,323,1995,transmission,RDW register; RDW EU type approvals,72,323 HB 1.3I MILLIONAIRE; 323 HATCHBACK 1.3I SPORT; 323 F 1.6I MILLIONAIRE; 323 F 1.6I-16V GLX U9
+Mazda,323,1996,transmission,RDW register; RDW EU type approvals,9,323 COUPE 1.3I LX; 323 SEDAN 1.3I LX; 323 F 2.0I V6 GLX; 323 F 2.0I V6 GT
+Mazda,323,1997,"cc, transmission",RDW register; RDW EU type approvals,72,MAZDA 323; MAZDA 323F; 323
+Mazda,323,1997,transmission,RDW register; RDW EU type approvals,22,323 P 1.3 LX; 323 P 1.3 GLX; 323 SEDAN 1.3I LX; 323 F GLX
+Mazda,323,1998,"cc, transmission",RDW register; RDW EU type approvals,37,MAZDA 323; MAZDA 323F
+Mazda,323,1998,transmission,RDW register; RDW EU type approvals,5,MAZDA 323F; MAZDA 323
+Mazda,323,1999,"cc, transmission",RDW register; RDW EU type approvals,6,MAZDA 323; MAZDA 323F
+Mazda,323,1999,transmission,RDW register; RDW EU type approvals,1,MAZDA 323
+Mazda,626,1990,transmission,RDW register; RDW EU type approvals,80,626 HATCHBACK 2.0I GLX U9; 626 HATCHBACK 1.8 GLX K6; 626 SEDAN 1.8 GLX K6; 626 COUPE 2.0-12V GLX K6
+Mazda,626,1991,transmission,RDW register; RDW EU type approvals,36,626 WAGON 1.8-12V GLX K6; 626 HATCHBACK 1.8 GLX K6; 626 HATCHB. 1.8 MILLIONAIRE K6; 626 SEDAN 1.8 MILLIONAIRE K6
+Mazda,626,1992,transmission,RDW register; RDW EU type approvals,19,626 WAGON 2.0I GLX U9; 626 SEDAN 1.8 MILLIONAIRE K6; 626 SEDAN 1.8 GLX K6; 626 WAGON 1.8-12V LX K6
+Mazda,626,1993,transmission,RDW register; RDW EU type approvals,29,626HATCHB. 2.0I-16V GLX U9; 626 SEDAN 2.0I-16V GLX U9; 626 WAGON 2.0I GLX U9; 626 HATCHBACK 2.0D-CX GLX
+Mazda,626,1994,transmission,RDW register; RDW EU type approvals,16,626HATCHB. 2.0I-16V GLX U9; 626 SEDAN 2.0D COMPREX; 626HATCHB. 2.0I-16V LX U9; 626 HATCHB. 1.8I-16V GLX E2
+Mazda,626,1995,transmission,RDW register; RDW EU type approvals,28,626 HATCHBACK 1.8I GLX; 626 HATCHBACK 1.8I CRONOS; 626 SEDAN 1.8I CAPELLA; 626 SEDAN 1.8I LX
+Mazda,626,1996,transmission,RDW register; RDW EU type approvals,51,626 HATCHBACK 1.8I LX; 626 HATCHBACK 1.8I GLX; 626 SEDAN 1.8I LX; 626 SEDAN 1.8I GLX
+Mazda,626,1997,"cc, transmission",RDW register; RDW EU type approvals,54,MAZDA 626
+Mazda,626,1997,transmission,RDW register; RDW EU type approvals,38,626 HATCHBACK 1.8I LX; 626 SEDAN 1.8I LX; 626 WAGON 2.0I LX; 626 HATCHBACK 1.8I GLX
+Mazda,626,1998,"cc, transmission",RDW register; RDW EU type approvals,17,MAZDA 626
+Mazda,626,1998,transmission,RDW register; RDW EU type approvals,1,MAZDA 626
+Mazda,626,1999,"cc, transmission",RDW register; RDW EU type approvals,8,MAZDA 626
+Mazda,626,2000,"cc, transmission",RDW register; RDW EU type approvals,1,MAZDA 626
+Mazda,CX-30,2021,transmission,RDW register; RDW EU type approvals,1,MAZDA CX-30
+Mazda,CX-30,2022,transmission,RDW register; RDW EU type approvals,5,MAZDA CX-30
+Mazda,CX-30,2023,transmission,RDW register; RDW EU type approvals,1,MAZDA CX-30
+Mazda,CX-30,2025,transmission,RDW register; RDW EU type approvals,1,MAZDA CX-30
+Mazda,CX-30,2026,transmission,RDW register; RDW EU type approvals,22,MAZDA CX-30
+Mazda,CX-5,2021,transmission,RDW register; RDW EU type approvals,5,MAZDA CX-5
+Mazda,CX-5,2023,transmission,RDW register; RDW EU type approvals,2,MAZDA CX-5
+Mazda,CX-5,2024,transmission,RDW register; RDW EU type approvals,1,MAZDA CX-5
+Mazda,CX-60,2023,transmission,RDW register; RDW EU type approvals,2,MAZDA CX-60
+Mazda,CX-60,2024,transmission,RDW register; RDW EU type approvals,1,MAZDA CX-60
+Mazda,CX-80,2024,transmission,RDW register; RDW EU type approvals,1,MAZDA CX-80
+Mazda,MX-3,1991,transmission,RDW register; RDW EU type approvals,14,MX-3 1.8I-24V U9; MX-3 1.6I-16V U9; MX-3
+Mazda,MX-3,1992,"cc, transmission",RDW register; RDW EU type approvals,1,MX-3 1.6I-16V UG
+Mazda,MX-3,1992,transmission,RDW register; RDW EU type approvals,37,MX-3 1.8I-24V U9; MX-3 1.6I-16V U9
+Mazda,MX-3,1993,transmission,RDW register; RDW EU type approvals,13,MX-3 1.8I-24V U9; MX-3 1.6I-16V U9; MX-3
+Mazda,MX-3,1994,"cc, transmission",RDW register; RDW EU type approvals,1,MX3
+Mazda,MX-3,1994,transmission,RDW register; RDW EU type approvals,18,MX-3 1.8I-24V; MX-3 1.8I-24V U9; MX-3 1.6I-16V U9; MAZDA MX-3
+Mazda,MX-3,1995,transmission,RDW register; RDW EU type approvals,9,MX-3 1.8I-24V; MX-3 1.8I-24V U9; MAZDA MX3; MAZDA MX-3
+Mazda,MX-3,1996,transmission,RDW register; RDW EU type approvals,12,MX-3 1.8I-24V; MX-3 1.6I-16V; MX-3 1.8I-24V U9
+Mazda,MX-3,1997,transmission,RDW register; RDW EU type approvals,17,MX-3 1.8I-24V; MX-3 1.6I-16V; MAZDA MX-3
+Mazda,MX-30,2023,transmission,RDW register; RDW EU type approvals,69,MAZDA MX-30
+Mazda,MX-30,2024,transmission,RDW register; RDW EU type approvals,279,MAZDA MX-30
+Mazda,MX-30,2025,transmission,RDW register; RDW EU type approvals,129,MAZDA MX-30
+Mazda,MX-30,2026,transmission,RDW register; RDW EU type approvals,2,MAZDA MX-30
+Mazda,MX-5,1990,"cc, transmission",RDW register; RDW EU type approvals,31,MIATA MX-5 U9; MIATA MX5 U9; MX-5 U9; MX5
+Mazda,MX-5,1990,transmission,RDW register; RDW EU type approvals,601,MIATA MX-5 U9; MX-5 U9; MX-5 LIMITED EDITION U9; MAZDA MX-5
+Mazda,MX-5,1991,"cc, transmission",RDW register; RDW EU type approvals,21,MIATA MX5 U9; MIATA MX-5 U9; MX 5; MX-5 U9
+Mazda,MX-5,1991,transmission,RDW register; RDW EU type approvals,761,MX-5 U9; MIATA MX-5 U9; MX-5 LIMITED EDITION U9; MAZDA MX-5
+Mazda,MX-5,1992,cc,RDW register; RDW EU type approvals,19,MIATA MX-5 U9; MIATA MX5 U9; MX-5 U9; MIATA MX5 AUTOM. U9
+Mazda,MX-5,1992,transmission,RDW register; RDW EU type approvals,440,MX-5 U9; MIATA MX-5 U9; MX-5 LIMITED EDITION U9; MX-5
+Mazda,MX-5,1993,cc,RDW register; RDW EU type approvals,12,MIATA MX5; MIATA MX-5 U9; MX5; MX-5
+Mazda,MX-5,1993,transmission,RDW register; RDW EU type approvals,308,MX-5 U9; MIATA MX-5 U9; MX-5 LIMITED EDITION U9; MX-5
+Mazda,MX-5,1994,cc,RDW register; RDW EU type approvals,7,MIATA MX5 1.8 AUTOMAAT; MX5; MX 5; MX-5 1.8 E2
+Mazda,MX-5,1994,transmission,RDW register; RDW EU type approvals,257,MX-5 1.8 E2; MX-5 U9; MX-5 MIATA 1.8; MIATA MX-5 U9
+Mazda,MX-5,1995,"cc, transmission",RDW register; RDW EU type approvals,9,MX-5 MIATA 1.8; MIATA MX5 1.8; MX-5 1.6I; MIATA MX5 U9
+Mazda,MX-5,1995,transmission,RDW register; RDW EU type approvals,242,MX-5 1.6I; MX-5 1.8 E2; MX-5 MIATA 1.8; MAZDA MX-5
+Mazda,MX-5,1996,"cc, transmission",RDW register; RDW EU type approvals,8,MX5; MX 5; MX-5; MX-5 1.6I
+Mazda,MX-5,1996,transmission,RDW register; RDW EU type approvals,231,MX-5 1.6I; MX-5 1.8I; MX-5 1.8 E2; MAZDA MX-5
+Mazda,MX-5,1997,"cc, transmission",RDW register; RDW EU type approvals,3,MAZDA MX-5
+Mazda,MX-5,1997,transmission,RDW register; RDW EU type approvals,210,MX-5 1.6I; MAZDA MX-5; MX-5 1.8I; MX-5
+Mazda,MX-5,1998,"cc, transmission",RDW register; RDW EU type approvals,8,MAZDA MX-5
+Mazda,MX-5,1998,transmission,RDW register; RDW EU type approvals,12,MAZDA MX-5
+Mazda,MX-5,1999,cc,RDW register; RDW EU type approvals,1,MAZDA MX-5
+Mazda,MX-5,2026,transmission,RDW register; RDW EU type approvals,4,MAZDA MX-5
+Mazda,MX-6,1991,"cc, transmission",RDW register; RDW EU type approvals,1,MX6
+Mazda,MX-6,1991,transmission,RDW register; RDW EU type approvals,2,MX-6 2.5I-24V U9
+Mazda,MX-6,1992,"cc, transmission",RDW register; RDW EU type approvals,1,MX 6 2.5I-V6
+Mazda,MX-6,1992,transmission,RDW register; RDW EU type approvals,6,MX-6 2.0I; MX-6 2.0I-16V U9; MX6; MX-6
+Mazda,MX-6,1993,transmission,RDW register; RDW EU type approvals,5,MX-6 2.0I-16V U9
+Mazda,MX-6,1994,transmission,RDW register; RDW EU type approvals,1,MX-6 2.0I-16V U9
+Mazda,MX-6,1995,"cc, transmission",RDW register; RDW EU type approvals,2,MX6; MX-6 2.5I 24V MYSTERIE
+Mazda,Mazda2,2022,transmission,RDW register; RDW EU type approvals,1,MAZDA2
+Mazda,Mazda2,2023,transmission,RDW register; RDW EU type approvals,1,MAZDA2
+Mazda,Mazda3,2021,transmission,RDW register; RDW EU type approvals,20,MAZDA3
+Mazda,Mazda3,2022,transmission,RDW register; RDW EU type approvals,14,MAZDA3
+Mazda,Mazda3,2023,transmission,RDW register; RDW EU type approvals,25,MAZDA3
+Mazda,Mazda3,2024,transmission,RDW register; RDW EU type approvals,44,MAZDA3
+Mazda,Mazda3,2025,transmission,RDW register; RDW EU type approvals,1,MAZDA3
+Mazda,Mazda3,2026,transmission,RDW register; RDW EU type approvals,20,MAZDA3
+Mazda,Mazda6,2021,transmission,RDW register; RDW EU type approvals,2,MAZDA6
+Mazda,Mazda6,2022,transmission,RDW register; RDW EU type approvals,1,MAZDA6
+Mazda,Mazda6,2023,transmission,RDW register; RDW EU type approvals,2,MAZDA6
+Mazda,RX-7,1990,"cc, transmission",RDW register; RDW EU type approvals,5,RX7; MAZDA RX-7 TURBO; RX-7 CABRIO U9; RX7 CABRIO U9
+Mazda,RX-7,1990,transmission,RDW register; RDW EU type approvals,12,RX-7 CABRIOLET TURBO 2 U9; MAZDA RX-7 TURBO; RX 7; RX-7 B6
+Mazda,RX-7,1991,"cc, transmission",RDW register; RDW EU type approvals,2,RX-7 CABRIO; RX7 GT-X
+Mazda,RX-7,1991,transmission,RDW register; RDW EU type approvals,14,RX-7 TURBO II U9; RX-7 CABRIOLET TURBO 2 U9; MAZDA RX-7 TURBO; RX-7 GLS B6
+Mazda,RX-7,1992,"cc, transmission",RDW register; RDW EU type approvals,2,RX-7 TURBO II U9; RX-7 TWIN TURBO U9
+Mazda,RX-7,1992,transmission,RDW register; RDW EU type approvals,31,RX-7 TWIN TURBO U9; RX7; RX-7; RX 7
+Mazda,RX-7,1993,"cc, transmission",RDW register; RDW EU type approvals,2,RX7; RX7 TURBO
+Mazda,RX-7,1993,transmission,RDW register; RDW EU type approvals,18,RX-7 TWIN TURBO U9; RX-7; RX7; RX 7
+Mazda,RX-7,1994,transmission,RDW register; RDW EU type approvals,13,RX-7 TWIN TURBO U9; RX 7; RX-7; MAZDA RX-7
+Mazda,RX-7,1995,transmission,RDW register; RDW EU type approvals,12,RX7; RX-7 TWIN TURBO U9; RX-7; RX 7
+Mazda,RX-7,1996,transmission,RDW register; RDW EU type approvals,3,RX7; RX 7; RX-7
+Mazda,RX-7,1997,transmission,RDW register; RDW EU type approvals,3,RX-7; RX7
+Mazda,Xedos 6,1993,transmission,RDW register; RDW EU type approvals,1,XEDOS 6 1.6 U9
+Mazda,Xedos 6,1994,transmission,RDW register; RDW EU type approvals,2,XEDOS 6 1.6 U9
+Mazda,Xedos 6,1997,transmission,RDW register; RDW EU type approvals,2,XEDOS-6 1.6
+Mitsubishi,3000 GT,1991,cc,RDW register; RDW EU type approvals,2,3000 GT SL-AUTOMAAT; 3000 GT VR4
+Mitsubishi,3000 GT,1991,transmission,RDW register; RDW EU type approvals,13,3000 GT; 3000 GT SL; 3000 GT SL U9; 3000 GT 6V
+Mitsubishi,3000 GT,1992,"cc, transmission",RDW register; RDW EU type approvals,3,3000 GT; 3000 GT U9; 3000 GT VR-4 U9
+Mitsubishi,3000 GT,1992,transmission,RDW register; RDW EU type approvals,18,3000 GT E2; 3000 GT SL U9; 3000 GT; MITSUBISHI 3000 GT
+Mitsubishi,3000 GT,1993,"cc, transmission",RDW register; RDW EU type approvals,3,3000 GT; 3000GT VR-4; 3000 GT VR-4 U9
+Mitsubishi,3000 GT,1993,transmission,RDW register; RDW EU type approvals,10,3000 GT E2; 3000GT; 3000 GT
+Mitsubishi,3000 GT,1994,transmission,RDW register; RDW EU type approvals,9,3000 GT E2; 3000 GT SL; 3000GT; 3000 GT
+Mitsubishi,3000 GT,1995,"cc, transmission",RDW register; RDW EU type approvals,3,3000 GT; 3000 GT CABRIO SL; 3000 GT SL
+Mitsubishi,3000 GT,1995,transmission,RDW register; RDW EU type approvals,1,3000GT
+Mitsubishi,3000 GT,1996,"cc, transmission",RDW register; RDW EU type approvals,1,3000 GT VR 4
+Mitsubishi,3000 GT,1996,transmission,RDW register; RDW EU type approvals,6,3000 GT 6V; 3000 GT; 3000 GT E2; 3000 GT SL U9
+Mitsubishi,3000 GT,1997,transmission,RDW register; RDW EU type approvals,3,3000GT; 3000 GT; 3000 GT SL
+Mitsubishi,3000 GT,1999,"cc, transmission",RDW register; RDW EU type approvals,1,3000GT
+Mitsubishi,3000 GT,1999,transmission,RDW register; RDW EU type approvals,1,3000GT
+Mitsubishi,ASX,2026,transmission,RDW register; RDW EU type approvals,3,ASX
+Mitsubishi,Carisma,1996,"cc, transmission",RDW register; RDW EU type approvals,48,CARISMA
+Mitsubishi,Carisma,1996,transmission,RDW register; RDW EU type approvals,1,CARISMA HB
+Mitsubishi,Carisma,1997,"cc, transmission",RDW register; RDW EU type approvals,197,CARISMA
+Mitsubishi,Carisma,1998,"cc, transmission",RDW register; RDW EU type approvals,79,CARISMA
+Mitsubishi,Colt,1990,"cc, transmission",RDW register; RDW EU type approvals,1,COLT 1.3
+Mitsubishi,Colt,1990,transmission,RDW register; RDW EU type approvals,16,COLT 1.3 GL U9; COLT 1.3 EL U9; COLT MV 1.3 GL U9
+Mitsubishi,Colt,1991,transmission,RDW register; RDW EU type approvals,41,COLT MV 1.3 GL U9; COLT 1.3 EL U9; COLT MV 1.3 EL U9; COLT MV 1.5 GLXI U9
+Mitsubishi,Colt,1992,"cc, transmission",RDW register; RDW EU type approvals,2,COLT 1.3 ELI; COLT 1.3 GLI
+Mitsubishi,Colt,1992,transmission,RDW register; RDW EU type approvals,22,COLT MV 1.3 GL U9; COLT 1.3 GLI U9; COLT 1.3 ELI U9; COLT 1.8 GTI U9
+Mitsubishi,Colt,1993,"cc, transmission",RDW register; RDW EU type approvals,1,COLT GLX
+Mitsubishi,Colt,1993,transmission,RDW register; RDW EU type approvals,21,COLT 1.3 GLI E2; COLT; COLT 1.3 ELI E2; COLT 1.8 GTI E2
+Mitsubishi,Colt,1994,transmission,RDW register; RDW EU type approvals,15,COLT 1.3 GLI E2; COLT 1.8 GTI E2
+Mitsubishi,Colt,1995,transmission,RDW register; RDW EU type approvals,40,COLT 1.3 GLI E2; COLT 1.3 GLXI; COLT 1.8 GTI E2
+Mitsubishi,Colt,1996,"cc, transmission",RDW register; RDW EU type approvals,41,COLT; COLT 13GLI U9
+Mitsubishi,Colt,1996,transmission,RDW register; RDW EU type approvals,20,COLT 1.3 GLI E2; COLT; COLT 1.3 GLXI; COLT 1.6 GLXI E2
+Mitsubishi,Colt,1997,"cc, transmission",RDW register; RDW EU type approvals,61,COLT
+Mitsubishi,Colt,1997,transmission,RDW register; RDW EU type approvals,3,COLT
+Mitsubishi,Colt,1998,"cc, transmission",RDW register; RDW EU type approvals,20,COLT
+Mitsubishi,Eclipse,1990,"cc, transmission",RDW register; RDW EU type approvals,2,ECLIPSE GS TURBO U9; ECLIPSE GSX TURBO U9
+Mitsubishi,Eclipse,1990,transmission,RDW register; RDW EU type approvals,1,ECLIPSE TURBO
+Mitsubishi,Eclipse,1991,"cc, transmission",RDW register; RDW EU type approvals,1,ECLIPSE GS
+Mitsubishi,Eclipse,1992,"cc, transmission",RDW register; RDW EU type approvals,7,ECLIPSE GS U9; ECLIPSE GSX TURBO U9
+Mitsubishi,Eclipse,1992,transmission,RDW register; RDW EU type approvals,8,ECLIPSE GS U9
+Mitsubishi,Eclipse,1993,transmission,RDW register; RDW EU type approvals,9,ECLIPSE GS U9; ECLIPSE
+Mitsubishi,Eclipse,1994,transmission,RDW register; RDW EU type approvals,4,ECLIPSE GS U9
+Mitsubishi,Eclipse,1995,"cc, transmission",RDW register; RDW EU type approvals,2,ECLIPSE; ECLIPSE GS TURBO UG
+Mitsubishi,Eclipse,1995,transmission,RDW register; RDW EU type approvals,3,ECLIPSE GS U9; ECLIPSE
+Mitsubishi,Eclipse,1996,"cc, transmission",RDW register; RDW EU type approvals,26,ECLIPSE; ECLIPSE SPIDER
+Mitsubishi,Eclipse,1996,transmission,RDW register; RDW EU type approvals,10,ECLIPSE; ECLIPSE GS-T; ECLIPSE GS U9
+Mitsubishi,Eclipse,1997,"cc, transmission",RDW register; RDW EU type approvals,21,ECLIPSE; ECLIPSE GS CABRIOLET; ECLIPSE GST; ECLIPSE GS-T
+Mitsubishi,Eclipse,1997,transmission,RDW register; RDW EU type approvals,10,ECLIPSE; ECLIPSE CABRIO
+Mitsubishi,Eclipse,1998,"cc, transmission",RDW register; RDW EU type approvals,9,ECLIPSE
+Mitsubishi,Eclipse,1998,transmission,RDW register; RDW EU type approvals,5,ECLIPSE
+Mitsubishi,Eclipse,1999,"cc, transmission",RDW register; RDW EU type approvals,1,ECLIPSE
+Mitsubishi,Galant,1990,transmission,RDW register; RDW EU type approvals,34,GALANT 1800 GLI HATCH- BACK U9; GALANT 1800 GL U9; GALANT 1800 GL TURBO D. HATCHBACK; GALANT 1800 GLSI U9
+Mitsubishi,Galant,1991,transmission,RDW register; RDW EU type approvals,28,GALANT 1800 GLSI HATCH- BACK U9; GALANT 1800 GLSI U9; GALANT 1800 GLI HATCH- BACK U9; GALANT 1800 GLI U9
+Mitsubishi,Galant,1992,transmission,RDW register; RDW EU type approvals,18,GALANT 1800 GLI HATCH- BACK U9; GALANT 1800 GLI U9; GALANT; GALANT 1800 GL TURBO D. HATCHBACK
+Mitsubishi,Galant,1993,transmission,RDW register; RDW EU type approvals,19,GALANT 1800 GLI E2; GALANT 1800 HB GLI E2; GALANT 1800 GLI HB U9; GALANT 1800 GLI U9
+Mitsubishi,Galant,1994,transmission,RDW register; RDW EU type approvals,22,GALANT 1800 GLI E2; GALANT 1800 HB GLI E2; GALANT 2.0 GL TD; GALANT 2.0 HB GL TD
+Mitsubishi,Galant,1995,transmission,RDW register; RDW EU type approvals,23,GALANT 1800 HB GLI E2; GALANT 1800 GLI E2; GALANT 2000 HB GLI E2; GALANT 1800 GLSI AT E2
+Mitsubishi,Galant,1996,transmission,RDW register; RDW EU type approvals,16,GALANT 1800 GLI E2; GALANT 1800 HB GLI E2; GALANT; GALANT 1800 GLI CDL
+Mitsubishi,Galant,1997,"cc, transmission",RDW register; RDW EU type approvals,27,GALANT
+Mitsubishi,Galant,1997,transmission,RDW register; RDW EU type approvals,12,GALANT; MITSUBISHI GALANT; GALANT 1800 GLI SB; GALANT VR-4
+Mitsubishi,Galant,1998,"cc, transmission",RDW register; RDW EU type approvals,14,GALANT
+Mitsubishi,Galant,1998,transmission,RDW register; RDW EU type approvals,1,GALANT
+Mitsubishi,Galant,1999,"cc, transmission",RDW register; RDW EU type approvals,6,GALANT
+Mitsubishi,Grandis,2026,transmission,RDW register; RDW EU type approvals,1,GRANDIS
+Mitsubishi,L300,1990,transmission,RDW register; RDW EU type approvals,2,MITSUBISHI L300 4WD
+Mitsubishi,L300,1991,transmission,RDW register; RDW EU type approvals,1,L 300 WAGON
+Mitsubishi,L300,1992,transmission,RDW register; RDW EU type approvals,2,L300; L300 2.4 CRYSTAL LITE U9
+Mitsubishi,L300,1993,transmission,RDW register; RDW EU type approvals,2,L300 2.5 D WAGON; MITSUBISHI L300
+Mitsubishi,L300,1994,transmission,RDW register; RDW EU type approvals,5,MITSUBISHI L300; L300; L300 2.0 WAGON U9; L300 2.5 D WAGON
+Mitsubishi,L300,1995,transmission,RDW register; RDW EU type approvals,5,L300; L300 2.0 WAGON U9; L300 2.4 CRYSTAL LITE U9; L 300 GLS
+Mitsubishi,L300,1996,transmission,RDW register; RDW EU type approvals,2,L300 2.4 CRYSTAL LITE; MITSUBISHI L300
+Mitsubishi,L300,1997,transmission,RDW register; RDW EU type approvals,2,MITSUBISHI L300
+Mitsubishi,L400,1995,transmission,RDW register; RDW EU type approvals,1,SPACE GEAR
+Mitsubishi,Lancer,1990,transmission,RDW register; RDW EU type approvals,12,LANCER 1.3 GL U9; LANCER 1.8 GTI-16V HATCH-BACK U9; LANCER WAGON 1800 GLD
+Mitsubishi,Lancer,1991,transmission,RDW register; RDW EU type approvals,12,LANCER WAGON 1800 GLD; LANCER 1.8 GL DIESEL; LANCER 1.8 GL DIESEL HATCHBACK; LANCER 1.8 GTI-16V HATCH-BACK U9
+Mitsubishi,Lancer,1992,"cc, transmission",RDW register; RDW EU type approvals,1,LANCER WAGON 1800GLD
+Mitsubishi,Lancer,1992,transmission,RDW register; RDW EU type approvals,20,LANCER MV 1.5 GLI HATCH- BACK U9; LANCER MV 1.5 GLXI HATCH-BACK U9; LANCER 1.8 GTI-16V HATCH-BACK U9; LANCER MV 1.5 GLXI U9
+Mitsubishi,Lancer,1993,transmission,RDW register; RDW EU type approvals,20,LANCER WAGON 1.6 GLI E2; LANCER 1.6 HB GLI E2; LANCER WAGON 1.6 GLXI E2; LANCER WAGON 2.0 GLD
+Mitsubishi,Lancer,1994,transmission,RDW register; RDW EU type approvals,21,LANCER 1.3 GLI E2; LANCER 2.0 EVOLUTION; LANCER WAGON 2.0 GLD; LANCER 1.8 GTI E2
+Mitsubishi,Lancer,1995,transmission,RDW register; RDW EU type approvals,12,LANCER 2.0 EVOLUTION; LANCER 1.3 GLI E2; LANCER; LANCER WAGON 2.0 GLD
+Mitsubishi,Lancer,1996,"cc, transmission",RDW register; RDW EU type approvals,26,LANCER
+Mitsubishi,Lancer,1996,transmission,RDW register; RDW EU type approvals,26,LANCER 1.3 GLI E2; LANCER; LANCER WAGON 1.6 GLI E2; LANCER WAGON 1.6 GLXI E2
+Mitsubishi,Lancer,1997,"cc, transmission",RDW register; RDW EU type approvals,13,LANCER
+Mitsubishi,Lancer,1997,transmission,RDW register; RDW EU type approvals,7,LANCER; LANCER EVOLOTION IV
+Mitsubishi,Lancer,1998,"cc, transmission",RDW register; RDW EU type approvals,7,LANCER
+Mitsubishi,Lancer,2009,transmission,RDW register; RDW EU type approvals,3,MITSUBISHI LANCER
+Mitsubishi,Lancer,2010,transmission,RDW register; RDW EU type approvals,11,MITSUBISHI LANCER
+Mitsubishi,Lancer,2011,transmission,RDW register; RDW EU type approvals,1,MITSUBISHI LANCER
+Mitsubishi,Lancer,2012,transmission,RDW register; RDW EU type approvals,1,MITSUBISHI LANCER
+Mitsubishi,Lancer,2013,transmission,RDW register; RDW EU type approvals,1,MITSUBISHI LANCER
+Mitsubishi,Lancer Evolution,1993,transmission,RDW register; RDW EU type approvals,1,LANCER EVO
+Mitsubishi,Lancer Evolution,1994,transmission,RDW register; RDW EU type approvals,1,LANCER EVO II
+Mitsubishi,Lancer Evolution,1995,transmission,RDW register; RDW EU type approvals,4,LANCER EVO III; LANCER EVOLUTION III
+Mitsubishi,Lancer Evolution,1996,transmission,RDW register; RDW EU type approvals,23,LANCER EVO IV; LANCER EVOLUTION 4; LANCER EVOLUTION; LANCER EVOLUTION IV
+Mitsubishi,Lancer Evolution,1997,transmission,RDW register; RDW EU type approvals,7,LANCER EVO IV; LANCER EVOLUTION; LANCER EVOLUTION 1V; LANCER EVOLUTION 4
+Mitsubishi,Outlander,2019,transmission,RDW register; RDW EU type approvals,4,MITSUBISHI OUTLANDER
+Mitsubishi,Pajero,1990,"cc, transmission",RDW register; RDW EU type approvals,2,PAJERO 3.0; PAJERO 3.0 LONG B PAN.
+Mitsubishi,Pajero,1990,transmission,RDW register; RDW EU type approvals,3,MITSUBISHI PAJERO; PAJERO
+Mitsubishi,Pajero,1991,cc,RDW register; RDW EU type approvals,2,PAJERO 3.0 GLS; PAJERO 3.0 GLX CANVAS TOP AUT. U9
+Mitsubishi,Pajero,1991,transmission,RDW register; RDW EU type approvals,2,PAJERO; PAJERO 3.0 LONG BODY 7 SEAT U9
+Mitsubishi,Pajero,1992,cc,RDW register; RDW EU type approvals,5,PAJERO 3.0 GLS PANEL; PAJERO 3.0GLXCANVASTOPAUT; PAJERO 3.0 LONG BODY; PAJERO TD LB AUTOM.
+Mitsubishi,Pajero,1992,transmission,RDW register; RDW EU type approvals,2,MITSUBISHI PAJERO; PAJERO V6
+Mitsubishi,Pajero,1993,"cc, transmission",RDW register; RDW EU type approvals,1,PAJERO 3.0 GLX C.TOP P.V.
+Mitsubishi,Pajero,1993,transmission,RDW register; RDW EU type approvals,3,PAJERO 2.5 TD GLS LONG BODY; PAJERO 2.5 TD GLX METAL TOP; PAJERO TD LB AT HR
+Mitsubishi,Pajero,1994,transmission,RDW register; RDW EU type approvals,4,MITSUBISHI PAJERO; PAJERO 2.5 TD GLX METAL TOP; PAJERO 2.8 GLS TD LONG BODY; PAJERO 3.0 GLS METAL TOP U9
+Mitsubishi,Pajero,1995,transmission,RDW register; RDW EU type approvals,4,PAJERO 2.5 TD GLX METAL TOP; PAJERO 2.8 GLS METAL TOP; PAJERO 3.0 GLS 4V METAL TOP; PAJERO MINI
+Mitsubishi,Pajero,1996,"cc, transmission",RDW register; RDW EU type approvals,1,PAJERO JUNIOR
+Mitsubishi,Pajero,1996,transmission,RDW register; RDW EU type approvals,8,PAJERO; MITSUBISHI PAJERO; PAJERO 2.8 GLS AT PV; PAJERO 2.8 GLX TD LONG BODY
+Mitsubishi,Pajero,1997,"cc, transmission",RDW register; RDW EU type approvals,1,PAJERO 4WD
+Mitsubishi,Pajero,1997,transmission,RDW register; RDW EU type approvals,8,PAJERO; MITSUBISHI PAJERO; PAJERO EVOLUTION; PAJERO MINI
+Mitsubishi,Pajero,1998,"cc, transmission",RDW register; RDW EU type approvals,1,PAJERO
+Mitsubishi,Sigma,1991,transmission,RDW register; RDW EU type approvals,1,SIGMA
+Mitsubishi,Space Runner,1991,transmission,RDW register; RDW EU type approvals,1,SPACE RUNNER GLXI U9
+Mitsubishi,Space Runner,1993,transmission,RDW register; RDW EU type approvals,1,SPACE RUNNER GLI U9
+Mitsubishi,Space Runner,1995,transmission,RDW register; RDW EU type approvals,3,SPACE RUNNER GLXI
+Mitsubishi,Space Runner,1997,"cc, transmission",RDW register; RDW EU type approvals,2,SPACE RUNNER
+Mitsubishi,Space Runner,1997,transmission,RDW register; RDW EU type approvals,1,SPACE RUNNER 2.0 GL TD
+Mitsubishi,Space Runner,1998,"cc, transmission",RDW register; RDW EU type approvals,11,SPACE RUNNER
+Mitsubishi,Space Wagon,1990,transmission,RDW register; RDW EU type approvals,3,SPACE WAGON 2000 GLXI U9; SPACEWAGON 1800TD
+Mitsubishi,Space Wagon,1991,transmission,RDW register; RDW EU type approvals,3,SPACE WAGON 2000 GLXI U9; SPACE WAGON 1.8 GLX TD
+Mitsubishi,Space Wagon,1992,transmission,RDW register; RDW EU type approvals,7,SPACE WAGON 1.8 GLXI U9; SPACE WAGON 1.8 GLX TD; SPACE WAGON 2.0 GLXI E2; SPACE WAGON 2.0 GLX TD
+Mitsubishi,Space Wagon,1993,transmission,RDW register; RDW EU type approvals,7,SPACE WAGON 2.0 GLXI E2
+Mitsubishi,Space Wagon,1995,transmission,RDW register; RDW EU type approvals,1,SPACE WAGON 2.0 GLX TD
+Mitsubishi,Space Wagon,1996,transmission,RDW register; RDW EU type approvals,1,SPACE WAGON 2.0 GLX TD
+Mitsubishi,Space Wagon,1998,"cc, transmission",RDW register; RDW EU type approvals,12,SPACE WAGON
+Subaru,Forester,1997,"cc, transmission",RDW register; RDW EU type approvals,8,FORESTER
+Subaru,Forester,1998,"cc, transmission",RDW register; RDW EU type approvals,182,FORESTER
+Subaru,Forester,1998,transmission,RDW register; RDW EU type approvals,5,FORESTER
+Subaru,Forester,1999,"cc, transmission",RDW register; RDW EU type approvals,24,FORESTER
+Subaru,Forester,1999,transmission,RDW register; RDW EU type approvals,19,FORESTER; SUBARU FORESTER
+Subaru,Forester,2000,"cc, transmission",RDW register; RDW EU type approvals,2,FORESTER
+Subaru,Forester,2000,transmission,RDW register; RDW EU type approvals,15,FORESTER
+Subaru,Forester,2001,transmission,RDW register; RDW EU type approvals,10,FORESTER
+Subaru,Forester,2002,transmission,RDW register; RDW EU type approvals,10,FORESTER
+Subaru,Forester,2003,transmission,RDW register; RDW EU type approvals,22,FORESTER; SUBARU FORESTER
+Subaru,Forester,2004,transmission,RDW register; RDW EU type approvals,23,FORESTER; SUBARU FORESTER
+Subaru,Forester,2005,transmission,RDW register; RDW EU type approvals,24,FORESTER; SUBARU FORESTER
+Subaru,Forester,2006,transmission,RDW register; RDW EU type approvals,36,FORESTER; SUBARU FORESTER
+Subaru,Forester,2007,transmission,RDW register; RDW EU type approvals,43,FORESTER; SUBARU FORESTER
+Subaru,Forester,2008,transmission,RDW register; RDW EU type approvals,48,FORESTER; SUBARU FORESTER
+Subaru,Forester,2009,transmission,RDW register; RDW EU type approvals,17,FORESTER
+Subaru,Forester,2010,transmission,RDW register; RDW EU type approvals,7,FORESTER
+Subaru,Forester,2011,transmission,RDW register; RDW EU type approvals,1,FORESTER
+Subaru,Impreza,1993,transmission,RDW register; RDW EU type approvals,8,IMPREZA 1.6 GL U9; IMPREZA 1.6 LX U9; IMPREZA; IMPREZA 2.0 GT 4WD E2
+Subaru,Impreza,1994,transmission,RDW register; RDW EU type approvals,16,IMPREZA 1.6 GL U9; IMPREZA 1.6 LX U9; IMPREZA 1.8 4WD GL U9; IMPREZA 4WD 1.8 GL U9
+Subaru,Impreza,1995,transmission,RDW register; RDW EU type approvals,30,IMPREZA 1.6 GL U9; IMPREZA; IMPREZA 1.8 4WD GL U9; IMPREZA 2.0 GT 4WD E2
+Subaru,Impreza,1996,transmission,RDW register; RDW EU type approvals,72,IMPREZA 2.0 GT TURBO 4WD; IMPREZA 1.6 GL; IMPREZA 2.0 GL AWD; IMPREZA 1.8 4WD GL
+Subaru,Impreza,1997,transmission,RDW register; RDW EU type approvals,98,IMPREZA 2.0 GT TURBO AWD; IMPREZA; IMPREZA 2.0 GL AWD; IMPREZA 2.0 GT TURBO 4WD
+Subaru,Impreza,1998,transmission,RDW register; RDW EU type approvals,196,IMPREZA; IMPREZA TURBO TERZO
+Subaru,Impreza,1999,transmission,RDW register; RDW EU type approvals,11,IMPREZA
+Subaru,Impreza,2002,transmission,RDW register; RDW EU type approvals,1,IMPREZA
+Subaru,Impreza,2004,transmission,RDW register; RDW EU type approvals,5,IMPREZA
+Subaru,Impreza,2006,transmission,RDW register; RDW EU type approvals,1,IMPREZA
+Subaru,Impreza,2007,transmission,RDW register; RDW EU type approvals,1,IMPREZA
+Subaru,Impreza,2008,transmission,RDW register; RDW EU type approvals,2,IMPREZA
+Subaru,Impreza,2021,transmission,RDW register; RDW EU type approvals,2,IMPREZA
+Subaru,Justy,1990,transmission,RDW register; RDW EU type approvals,5,JUSTY 1.0 S S6; JUSTY 1.2 S/II U9; JUSTY 1.0 GL U9
+Subaru,Justy,1991,transmission,RDW register; RDW EU type approvals,10,JUSTY 1.0 S S6; JUSTY 1.0S U9; JUSTY 1.2 S/II U9; JUSTY
+Subaru,Justy,1992,transmission,RDW register; RDW EU type approvals,12,JUSTY 1.2 S/II U9; JUSTY 1.2 SI U9; JUSTY 1.2 GL/II U9; JUSTY 1.2 S/II 4WD U9
+Subaru,Justy,1993,transmission,RDW register; RDW EU type approvals,8,JUSTY 1.0 S U9; JUSTY 1.2 GLI U9; JUSTY 1.2 SI U9
+Subaru,Justy,1994,transmission,RDW register; RDW EU type approvals,7,JUSTY 1.2 SI U9; JUSTY; JUSTY 1.2 GLI 4WD; JUSTY 1.2 GLI U9
+Subaru,Justy,1995,transmission,RDW register; RDW EU type approvals,6,JUSTY 1.2 SI; JUSTY 1.2 GLI; JUSTY 1.2 SI 4WD; JUSTY 1.2 SI U9
+Subaru,Justy,1996,transmission,RDW register; RDW EU type approvals,8,JUSTY 1.2 SI; JUSTY 1.2 GLI
+Subaru,Justy,1997,"cc, transmission",RDW register; RDW EU type approvals,1,JUSTY
+Subaru,Justy,1997,transmission,RDW register; RDW EU type approvals,50,JUSTY 1.3 GX AWD; JUSTY 1.3 GXE AWD; JUSTY 1.2 SI; JUSTY
+Subaru,Justy,1998,"cc, transmission",RDW register; RDW EU type approvals,29,JUSTY
+Subaru,Justy,1998,transmission,RDW register; RDW EU type approvals,1,JUSTY
+Subaru,Justy,1999,"cc, transmission",RDW register; RDW EU type approvals,8,JUSTY
+Subaru,Justy,2001,"cc, transmission",RDW register; RDW EU type approvals,1,JUSTY
+Subaru,Legacy,1990,transmission,RDW register; RDW EU type approvals,9,LEGACY 1.8 GL U9; LEGACY 2.2 4WD GX U9; LEGACY 1.8 DL U9; SUBARU LEGACY
+Subaru,Legacy,1991,transmission,RDW register; RDW EU type approvals,11,LEGACY 1.8 GL U9; LEGACY; LEGACY 1.8 DL U9
+Subaru,Legacy,1992,transmission,RDW register; RDW EU type approvals,23,LEGACY 2.0 GL U9; LEGACY 2.2 4WD GX U9; LEGACY; LEGACY 2.0 TURBO 4WD U9
+Subaru,Legacy,1993,transmission,RDW register; RDW EU type approvals,14,LEGACY 2.0 GL U9; LEGACY 1.8 DL U9; LEGACY 2.0 TURBO 4WD U9; LEGACY 1.8 GL U9
+Subaru,Legacy,1994,transmission,RDW register; RDW EU type approvals,9,LEGACY 2.0 GL U9; LEGACY; LEGACY 2.0 GL; LEGACY 2.0 GL 4WD
+Subaru,Legacy,1995,transmission,RDW register; RDW EU type approvals,13,LEGACY 2.0 GL 4WD; LEGACY 2.0 GL; LEGACY 2.0 GL 4WD AIRBAG; LEGACY 2.0 LX 4WD
+Subaru,Legacy,1996,"cc, transmission",RDW register; RDW EU type approvals,1,LEGACY 2.2 4WD GX
+Subaru,Legacy,1996,transmission,RDW register; RDW EU type approvals,15,LEGACY 2.0 GL U9; LEGACY 2.0 GL 4WD; LEGACY; LEGACY 2.2 GX 4WD
+Subaru,Legacy,1997,transmission,RDW register; RDW EU type approvals,30,LEGACY 2.0 GL AWD; LEGACY 2.0 LX; LEGACY 2.0 GL 4WD; LEGACY 2.5 GX AWD
+Subaru,Legacy,1998,cc,RDW register; RDW EU type approvals,1,LEGACY
+Subaru,Legacy,1999,transmission,RDW register; RDW EU type approvals,1,LEGACY
+Subaru,Legacy,2000,transmission,RDW register; RDW EU type approvals,2,LEGACY
+Subaru,Legacy,2001,transmission,RDW register; RDW EU type approvals,2,LEGACY
+Subaru,Legacy,2002,transmission,RDW register; RDW EU type approvals,3,LEGACY
+Subaru,Legacy,2004,transmission,RDW register; RDW EU type approvals,3,LEGACY
+Subaru,Legacy,2005,transmission,RDW register; RDW EU type approvals,1,LEGACY
+Subaru,Legacy,2007,transmission,RDW register; RDW EU type approvals,1,LEGACY
+Subaru,Legacy,2009,transmission,RDW register; RDW EU type approvals,1,LEGACY
+Subaru,Legacy,2011,transmission,RDW register; RDW EU type approvals,2,LEGACY
+Subaru,Libero,1990,transmission,RDW register; RDW EU type approvals,2,E12 MINIBUS 4WD; SUBARU LIBERO E12
+Subaru,Libero,1991,transmission,RDW register; RDW EU type approvals,3,E12 MINIBUS 4WD K6
+Subaru,Libero,1992,transmission,RDW register; RDW EU type approvals,9,E12 MINIBUS 4WD K6
+Subaru,Libero,1993,transmission,RDW register; RDW EU type approvals,8,E WAGON 4WD SDX U9; E12; E WAGON SDX U9; SUBARU E12 KJ8 WAGON 4WD
+Subaru,Libero,1994,transmission,RDW register; RDW EU type approvals,12,E WAGON 4WD SDX U9; E WAGON SDX U9; E WAGON 4WD SDX; E12
+Subaru,Libero,1995,transmission,RDW register; RDW EU type approvals,5,E WAGON 4WD SDX; E12; E WAGON 4WD SDX U9
+Subaru,Libero,1996,transmission,RDW register; RDW EU type approvals,7,E WAGON 4WD SDX; E WAGON 4WD SDX U9; E12; E WAGON SDX U9
+Subaru,Libero,1997,transmission,RDW register; RDW EU type approvals,7,E WAGON SDX U9; E12; E WAGON 4WD SDX U9
+Subaru,Libero,1998,transmission,RDW register; RDW EU type approvals,1,E12
+Subaru,Mini Jumbo,1990,transmission,RDW register; RDW EU type approvals,14,MINI JUMBO SDX K9; MINI JUMBO SDX S6; MINI JUMBO
+Subaru,Mini Jumbo,1991,transmission,RDW register; RDW EU type approvals,12,MINI JUMBO SDX K9
+Subaru,Mini Jumbo,1992,"cc, transmission",RDW register; RDW EU type approvals,1,MINI JUMBO K9
+Subaru,Mini Jumbo,1992,transmission,RDW register; RDW EU type approvals,11,MINI JUMBO SDX K9; MINI JUMBO DL K9; MINI JUMBO SUPER DE LUXE S6
+Subaru,SVX,1991,transmission,RDW register; RDW EU type approvals,1,SVX
+Subaru,SVX,1992,transmission,RDW register; RDW EU type approvals,19,SVX U9; SVX; SUBARU SVX; SVX COUPE 3.3I
+Subaru,SVX,1993,transmission,RDW register; RDW EU type approvals,5,SVX U9; SVX
+Subaru,SVX,1994,transmission,RDW register; RDW EU type approvals,4,SVX U9; SVX
+Subaru,SVX,1995,transmission,RDW register; RDW EU type approvals,7,SVX U9; SVX
+Subaru,SVX,1996,transmission,RDW register; RDW EU type approvals,8,SVX; SVX U9
+Subaru,SVX,1997,transmission,RDW register; RDW EU type approvals,5,SVX U9; SVX
+Subaru,Vivio,1992,transmission,RDW register; RDW EU type approvals,1,VIVIO GLI U9
+Subaru,Vivio,1994,transmission,RDW register; RDW EU type approvals,1,VIVIO ZX10R
+Subaru,XV,2021,transmission,RDW register; RDW EU type approvals,4,XV
+Subaru,SVX,,all (model not found in sources),RDW register; RDW EU type approvals,0,
+Suzuki,Alto,1990,transmission,RDW register; RDW EU type approvals,30,ALTO GL S9; ALTO GLX S9; ALTO GA S9; ALTO
+Suzuki,Alto,1991,cc,RDW register; RDW EU type approvals,1,ALTO GLX AUTOMATIC S9
+Suzuki,Alto,1991,transmission,RDW register; RDW EU type approvals,35,ALTO GL S9; ALTO GLX S9; ALTO GA S9
+Suzuki,Alto,1992,transmission,RDW register; RDW EU type approvals,32,ALTO GLX S9; ALTO GA S9; ALTO GL S9
+Suzuki,Alto,1993,transmission,RDW register; RDW EU type approvals,27,ALTO GL S9; ALTO GLX S9; ALTO GLS N9; ALTO GL S6
+Suzuki,Alto,1994,transmission,RDW register; RDW EU type approvals,18,ALTO GLS N9; ALTO 1.0 GL 3-DEURS
+Suzuki,Alto,1995,transmission,RDW register; RDW EU type approvals,41,ALTO 1.0 GL 3-DEURS; ALTO 1.0 GA; ALTO MAX; ALTO WORKS
+Suzuki,Alto,1996,"cc, transmission",RDW register; RDW EU type approvals,6,ALTO
+Suzuki,Alto,1996,transmission,RDW register; RDW EU type approvals,76,ALTO SPIRIT; ALTO 1.0 GA; ALTO 1.0 GL 3-DEURS; ALTO 1.0 GL
+Suzuki,Alto,1997,"cc, transmission",RDW register; RDW EU type approvals,37,ALTO
+Suzuki,Alto,1997,transmission,RDW register; RDW EU type approvals,1,ALTO SPIRIT
+Suzuki,Alto,1998,"cc, transmission",RDW register; RDW EU type approvals,136,ALTO
+Suzuki,Alto,1998,transmission,RDW register; RDW EU type approvals,2,ALTO
+Suzuki,Alto,1999,"cc, transmission",RDW register; RDW EU type approvals,8,ALTO
+Suzuki,Alto,2000,"cc, transmission",RDW register; RDW EU type approvals,1,ALTO
+Suzuki,Baleno,1996,"cc, transmission",RDW register; RDW EU type approvals,8,BALENO
+Suzuki,Baleno,1996,transmission,RDW register; RDW EU type approvals,11,BALENO 1.8 GSX; BALENO 1.8 GLX SEDAN; BALENO GSX
+Suzuki,Baleno,1997,cc,RDW register; RDW EU type approvals,1,BALENO
+Suzuki,Baleno,1997,"cc, transmission",RDW register; RDW EU type approvals,29,BALENO
+Suzuki,Baleno,1997,transmission,RDW register; RDW EU type approvals,11,BALENO 1.8 GSX; BALENO 1.8 GTI; BALENO 1.8 GTX SEDAN; BALENO GLX
+Suzuki,Baleno,1998,cc,RDW register; RDW EU type approvals,5,BALENO
+Suzuki,Baleno,1998,"cc, transmission",RDW register; RDW EU type approvals,38,BALENO
+Suzuki,Baleno,2000,"cc, transmission",RDW register; RDW EU type approvals,1,BALENO
+Suzuki,Samurai,1990,"cc, transmission",RDW register; RDW EU type approvals,18,SAMURAI TEN; SAMURAI; SAMURAI DE LUXE; SAMURAI CABRIO
+Suzuki,Samurai,1990,transmission,RDW register; RDW EU type approvals,28,SAMURAI; SAMURAI CABRIO U9; SAMURAI METAL TOP DE LUXEK9; SAMURAI CABRIO DE LUXE U9
+Suzuki,Samurai,1991,"cc, transmission",RDW register; RDW EU type approvals,34,SAMURAI RHINO; SAMURAI DE LUXE; SAMURAI PEPPER; SAMURAI DELUXE
+Suzuki,Samurai,1991,transmission,RDW register; RDW EU type approvals,58,SAMURAI CABRIO DE LUXE U9; SAMURAI CABRIO; SAMURAI METAL TOP DE LUXEU9; SAMURAI RHINO
+Suzuki,Samurai,1992,"cc, transmission",RDW register; RDW EU type approvals,41,SAMURAI; SAMURAI BLUE-LAGOON; SAMURAI PEPPER; SAMURAI DE LUXE
+Suzuki,Samurai,1992,transmission,RDW register; RDW EU type approvals,51,SAMURAI CABRIO U9; SAMURAI CABRIO; SAMURAI; SAMURAI BLUE-LAGOON
+Suzuki,Samurai,1993,"cc, transmission",RDW register; RDW EU type approvals,7,SAMURAI; SAMURAI CABRIOLET
+Suzuki,Samurai,1993,transmission,RDW register; RDW EU type approvals,38,SAMURAI CABRIO U9; SAMURAI; SAMURAI LONG HARD TOP U9; SAMURAI COMMERCIAL
+Suzuki,Samurai,1994,"cc, transmission",RDW register; RDW EU type approvals,1,SAMURAI
+Suzuki,Samurai,1994,transmission,RDW register; RDW EU type approvals,11,SAMURAI CABRIO U9; SAMURAI LONG HARD TOP U9; SAMURAI METAL TOP U9; SAMURAI CABRIO
+Suzuki,Samurai,1995,transmission,RDW register; RDW EU type approvals,22,SAMURAI CABRIO U9; SAMURAI LONG HARD TOP U9; SAMURAI; SAMURAI METAL TOP U9
+Suzuki,Samurai,1996,transmission,RDW register; RDW EU type approvals,2,SAMURAI; SAMURAI METAL TOP U9
+Suzuki,Samurai,1997,"cc, transmission",RDW register; RDW EU type approvals,2,SAMURAI; SAMURAI METAL TOP
+Suzuki,Samurai,1997,transmission,RDW register; RDW EU type approvals,6,SAMURAI CABRIO U9; SAMURAI; SJ; SUZUKI SAMURAI
+Suzuki,Samurai,1998,"cc, transmission",RDW register; RDW EU type approvals,1,SAMURAI
+Suzuki,Samurai,1998,transmission,RDW register; RDW EU type approvals,2,SAMURAI
+Suzuki,Samurai,1999,"cc, transmission",RDW register; RDW EU type approvals,1,SAMURAI
+Suzuki,Samurai,2000,"cc, transmission",RDW register; RDW EU type approvals,1,SAMURAI
+Suzuki,Swift,1990,"cc, transmission",RDW register; RDW EU type approvals,1,SWIFT
+Suzuki,Swift,1991,transmission,RDW register; RDW EU type approvals,4,SWIFT 1.6 GLX SEDAN U9; SWIFT 1.6I 4WD
+Suzuki,Swift,1992,"cc, transmission",RDW register; RDW EU type approvals,3,"SWIFT 1,3 GTI; SWIFT 1.3 GTI; SWIFT CABRIO U9"
+Suzuki,Swift,1992,transmission,RDW register; RDW EU type approvals,4,SWIFT 1.6 GLX SEDAN U9
+Suzuki,Swift,1993,cc,RDW register; RDW EU type approvals,1,SWIFT SPIRIT AUTOMATIC U9
+Suzuki,Swift,1993,transmission,RDW register; RDW EU type approvals,4,SWIFT 1.6 GLX SEDAN U9; SWIFT; SWIFT SPIRIT
+Suzuki,Swift,1995,cc,RDW register; RDW EU type approvals,2,"SWIFT 1.3 GL AUTOMATIC U9; SWIFT 1,3 GTI K9"
+Suzuki,Swift,1995,transmission,RDW register; RDW EU type approvals,5,SWIFT 1.6 GLX SEDAN U9
+Suzuki,Swift,1996,"cc, transmission",RDW register; RDW EU type approvals,17,SWIFT
+Suzuki,Swift,1996,transmission,RDW register; RDW EU type approvals,1,SWIFT
+Suzuki,Swift,1997,"cc, transmission",RDW register; RDW EU type approvals,145,SWIFT
+Suzuki,Swift,1997,transmission,RDW register; RDW EU type approvals,3,"SWIFT 1.3 GLS; SWIFT 1,3 GS U9; SWIFT 1.3 GTI U9"
+Suzuki,Swift,1998,"cc, transmission",RDW register; RDW EU type approvals,32,SWIFT
+Suzuki,Swift,1998,transmission,RDW register; RDW EU type approvals,1,SWIFT
+Suzuki,Vitara,1990,"cc, transmission",RDW register; RDW EU type approvals,3,VITARA CABRIO VLX AUTM. ET; VITARA JLX; VITARA JLX U9
+Suzuki,Vitara,1990,transmission,RDW register; RDW EU type approvals,23,VITARA CABRIO JLX U9; VITARA CABRIO JX K6; VITARA; VITARA METAL TOP JLX U9
+Suzuki,Vitara,1991,cc,RDW register; RDW EU type approvals,18,VITARA JLX; VITARA JLX KAT; VITARA; VITARA CABRIO AUTOMATIC JLX
+Suzuki,Vitara,1991,transmission,RDW register; RDW EU type approvals,2,SUZUKI VITARA; VITARA JLX
+Suzuki,Vitara,1992,cc,RDW register; RDW EU type approvals,19,VITARA JLX; VITARA CABRIO JLX U9; VITARA AUT. JLX KAT.; VITARA AUT. JX KAT
+Suzuki,Vitara,1992,transmission,RDW register; RDW EU type approvals,1,VITARA CABRIO JLX
+Suzuki,Vitara,1993,cc,RDW register; RDW EU type approvals,10,VITARA JLX; VITARA; VITARA AUT. JLX KAT.; VITARA METAL TOP JX U9
+Suzuki,Vitara,1993,transmission,RDW register; RDW EU type approvals,5,SUZUKI VITARA; VITARA; VITARA CABRIO JLX U9
+Suzuki,Vitara,1994,"cc, transmission",RDW register; RDW EU type approvals,1,VITARA
+Suzuki,Vitara,1994,transmission,RDW register; RDW EU type approvals,2,VITARA; VITARA CABRIO JLX U9
+Suzuki,Vitara,1995,"cc, transmission",RDW register; RDW EU type approvals,1,VITARA CABRIO JLX
+Suzuki,Vitara,1995,transmission,RDW register; RDW EU type approvals,3,VITARA CABRIO JLX 16V E2; VITARA
+Suzuki,Vitara,1996,transmission,RDW register; RDW EU type approvals,2,VITARA; VITARA CABRIO JLX 16V E2
+Suzuki,Vitara,1997,"cc, transmission",RDW register; RDW EU type approvals,39,VITARA; VITARA X.90
+Suzuki,Vitara,1997,transmission,RDW register; RDW EU type approvals,10,VITARA
+Suzuki,Vitara,1998,"cc, transmission",RDW register; RDW EU type approvals,74,VITARA
+Suzuki,Vitara,1998,transmission,RDW register; RDW EU type approvals,6,VITARA
+Suzuki,Vitara,1999,"cc, transmission",RDW register; RDW EU type approvals,6,VITARA
+Suzuki,Vitara,1999,transmission,RDW register; RDW EU type approvals,2,VITARA
+Suzuki,Vitara,2000,"cc, transmission",RDW register; RDW EU type approvals,1,VITARA
+Suzuki,Wagon R+,1997,transmission,RDW register; RDW EU type approvals,4,WAGON R
+Suzuki,Wagon R+,1998,transmission,RDW register; RDW EU type approvals,84,WAGON R
+Suzuki,Wagon R+,1999,transmission,RDW register; RDW EU type approvals,5,WAGON R
+Suzuki,X-90,1996,"cc, transmission",RDW register; RDW EU type approvals,43,X-90
+Suzuki,X-90,1996,transmission,RDW register; RDW EU type approvals,6,X-90; X-90 4WD
+Suzuki,X-90,1997,"cc, transmission",RDW register; RDW EU type approvals,25,X-90
+Suzuki,X-90,1997,transmission,RDW register; RDW EU type approvals,2,X-90
+Suzuki,X-90,1998,"cc, transmission",RDW register; RDW EU type approvals,2,X-90
+Daihatsu,Applause,1990,transmission,RDW register; RDW EU type approvals,8,APPLAUSE LI U9; APPLAUSE XI U9
+Daihatsu,Applause,1991,transmission,RDW register; RDW EU type approvals,8,APPLAUSE XI U9; APPLAUSE LI U9
+Daihatsu,Applause,1996,transmission,RDW register; RDW EU type approvals,9,APPLAUSE
+Daihatsu,Applause,1997,transmission,RDW register; RDW EU type approvals,2,APPLAUSE; APPLAUSE TOKYO
+Daihatsu,Charade,1990,transmission,RDW register; RDW EU type approvals,12,CHARADE TS K9; CHARADE GT-TI U9; CHARADE TS-5 K9; CHARADE TS DIESEL TURBO
+Daihatsu,Charade,1991,"cc, transmission",RDW register; RDW EU type approvals,1,CHARADE TS D TURBO
+Daihatsu,Charade,1992,"cc, transmission",RDW register; RDW EU type approvals,3,CHARADE; CHARADE GTTI 1.0 INJ.; CHARADE TS D TURBO
+Daihatsu,Charade,1992,transmission,RDW register; RDW EU type approvals,1,CHARADE
+Daihatsu,Charade,1993,transmission,RDW register; RDW EU type approvals,26,CHARADE E2; CHARADE GTI E2; CHARADE GT-TI U9; CHARADE TS-5 N9
+Daihatsu,Charade,1994,transmission,RDW register; RDW EU type approvals,46,CHARADE E2; CHARADE SEDAN U9; CHARADE TX 1.3 INJECTION U9; CHARADE TS DIESEL TURBO
+Daihatsu,Charade,1995,transmission,RDW register; RDW EU type approvals,31,CHARADE E2; CHARADE GTI E2; CHARADE; CHARADE SEDAN U9
+Daihatsu,Charade,1996,transmission,RDW register; RDW EU type approvals,3,CHARADE GTI E2
+Daihatsu,Charade,1997,"cc, transmission",RDW register; RDW EU type approvals,35,CHARADE
+Daihatsu,Charade,1997,transmission,RDW register; RDW EU type approvals,1,CHARADE
+Daihatsu,Charade,1998,"cc, transmission",RDW register; RDW EU type approvals,36,CHARADE
+Daihatsu,Charade,1999,"cc, transmission",RDW register; RDW EU type approvals,2,CHARADE
+Daihatsu,Charade,2000,"cc, transmission",RDW register; RDW EU type approvals,1,CHARADE
+Daihatsu,Cuore,1990,transmission,RDW register; RDW EU type approvals,11,CUORE 850 U9; CUORE U9
+Daihatsu,Cuore,1991,transmission,RDW register; RDW EU type approvals,13,CUORE U9
+Daihatsu,Cuore,1992,transmission,RDW register; RDW EU type approvals,5,CUORE U9
+Daihatsu,Cuore,1993,transmission,RDW register; RDW EU type approvals,10,CUORE U9
+Daihatsu,Cuore,1994,transmission,RDW register; RDW EU type approvals,16,CUORE U9
+Daihatsu,Cuore,1995,transmission,RDW register; RDW EU type approvals,4,CUORE U9
+Daihatsu,Cuore,1996,transmission,RDW register; RDW EU type approvals,1,CUORE U9
+Daihatsu,Cuore,1997,"cc, transmission",RDW register; RDW EU type approvals,10,CUORE
+Daihatsu,Cuore,1998,"cc, transmission",RDW register; RDW EU type approvals,103,CUORE
+Daihatsu,Cuore,1999,"cc, transmission",RDW register; RDW EU type approvals,4,CUORE
+Daihatsu,Feroza,1990,"cc, transmission",RDW register; RDW EU type approvals,5,FEROZA RESIN-TOP EL-INJ.; FEROZA RESINTOP EL II INJ; FEROZA RESIN-TOP EL-INJ
+Daihatsu,Feroza,1990,transmission,RDW register; RDW EU type approvals,9,FEROZA RESIN-TOP EL-INJECTION U9; FEROZA; FEROZA RESIN-TOP EL-INJECTION K6; FEROZA RESIN-TOP DX-INJ.
+Daihatsu,Feroza,1991,"cc, transmission",RDW register; RDW EU type approvals,8,FEROZA RESINTOP EL II INJ; FEROZA RESINTOP EL II INJ.; FEROZA RESINTOP INJECTION; FEROZA
+Daihatsu,Feroza,1991,transmission,RDW register; RDW EU type approvals,30,FEROZA RESINTOP EL II INJECTION U9; FEROZA RESINTOP INJECTION U9; FEROZA RESINTOP EL II INJ; FEROZA RESINTOP EL INJECTION U9
+Daihatsu,Feroza,1992,"cc, transmission",RDW register; RDW EU type approvals,33,FEROZA RESINTOP EL II INJ; FEROZA RESINTOP EL 11 INJ; FEROZA RESINTOP EL II INJ.; FEROZA CABRIO EL
+Daihatsu,Feroza,1992,transmission,RDW register; RDW EU type approvals,41,FEROZA RESINTOP EL II INJECTION U9; FEROZA RESINTOP EL II U9; DAIHATSU FEROZA; FEROZA
+Daihatsu,Feroza,1993,"cc, transmission",RDW register; RDW EU type approvals,11,FEROZA SOFTTOP DX; FEROZA RESINTOP; FEROZA RESINTOP EL II INJ; FEROZA
+Daihatsu,Feroza,1993,transmission,RDW register; RDW EU type approvals,36,FEROZA RESINTOP EL II U9; FEROZA RESINTOP EL II INJ; DAIHATSU FEROZA; FEROZA RESINTOP
+Daihatsu,Feroza,1994,transmission,RDW register; RDW EU type approvals,5,FEROZA RESINTOP INJ. E2; FEROZA SOFTTOP; FEROZA RESINTOP EL II U9
+Daihatsu,Feroza,1995,transmission,RDW register; RDW EU type approvals,14,FEROZA RESINTOP INJ. E2; FEROZA; FEROZA RESINTOP EL II U9; FEROZA RESIN-TOP EL-INJECTION U9
+Daihatsu,Feroza,1996,"cc, transmission",RDW register; RDW EU type approvals,1,FEROZA
+Daihatsu,Feroza,1996,transmission,RDW register; RDW EU type approvals,44,FEROZA RESINTOP INJ; FEROZA CABRIOTOP; FEROZA RESINTOP INJ. E2; FEROZA SOFTTOP
+Daihatsu,Feroza,1997,transmission,RDW register; RDW EU type approvals,119,FEROZA RESINTOP INJ; FEROZA CABRIOTOP; FEROZA; DAIHATSU FEROZA
+Daihatsu,Gran Move,1997,transmission,RDW register; RDW EU type approvals,23,GRAN MOVE
+Daihatsu,Gran Move,1998,transmission,RDW register; RDW EU type approvals,35,GRAN MOVE
+Daihatsu,Gran Move,1999,transmission,RDW register; RDW EU type approvals,10,GRAN MOVE
+Daihatsu,Move,1997,cc,RDW register; RDW EU type approvals,16,MOVE
+Daihatsu,Move,1998,cc,RDW register; RDW EU type approvals,9,MOVE
+Daihatsu,Rocky,1998,"cc, transmission",RDW register; RDW EU type approvals,1,ROCKY
+Daihatsu,Terios,1997,transmission,RDW register; RDW EU type approvals,10,TERIOS
+Daihatsu,Terios,1998,transmission,RDW register; RDW EU type approvals,53,TERIOS
+Daihatsu,Terios,1999,transmission,RDW register; RDW EU type approvals,11,TERIOS
+Daihatsu,Terios,2000,transmission,RDW register; RDW EU type approvals,6,TERIOS
+Daihatsu,Terios,2001,transmission,RDW register; RDW EU type approvals,1,TERIOS
+Daihatsu,Valera,1997,"cc, transmission",RDW register; RDW EU type approvals,3,VALERA
+Daihatsu,Valera,1998,"cc, transmission",RDW register; RDW EU type approvals,4,VALERA
+Daihatsu,Feroza,,all (model not found in sources),RDW register; RDW EU type approvals,0,

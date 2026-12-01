@@ -10,6 +10,11 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import coil3.compose.AsyncImage
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -34,9 +39,32 @@ fun monogram(name: String): String {
     else name.take(3).uppercase()
 }
 
+/**
+ * A brand's logo on a white rounded tile (logos are drawn for light backgrounds, so the tile stays
+ * white in dark mode too). Falls back to a monogram when the brand has no bundled logo.
+ */
 @Composable
-fun BrandMark(name: String, modifier: Modifier = Modifier, size: Dp = 48.dp) {
+fun BrandMark(name: String, modifier: Modifier = Modifier, size: Dp = 48.dp, logoAsset: String? = null) {
     val label = stringResource(R.string.brand_logo_cd, name)
+    if (logoAsset != null) {
+        Box(
+            modifier
+                .size(size)
+                .clip(RoundedCornerShape(size * 0.26f))
+                .background(Color.White)
+                .padding(size * 0.14f)
+                .semantics { contentDescription = label },
+            contentAlignment = Alignment.Center,
+        ) {
+            AsyncImage(
+                model = "file:///android_asset/$logoAsset",
+                contentDescription = null,
+                contentScale = ContentScale.Fit,
+                modifier = Modifier.fillMaxSize(),
+            )
+        }
+        return
+    }
     Box(
         modifier = modifier
             .size(size)

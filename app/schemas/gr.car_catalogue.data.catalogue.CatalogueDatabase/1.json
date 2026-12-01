@@ -2,11 +2,11 @@
   "formatVersion": 1,
   "database": {
     "version": 1,
-    "identityHash": "5cefdd7cb95706e127a976b45364b049",
+    "identityHash": "0bb2888b53eb5fa2084c40ecf1855bb2",
     "entities": [
       {
         "tableName": "brand",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `country` TEXT NOT NULL, `sort_order` INTEGER NOT NULL, `logo_asset` TEXT, PRIMARY KEY(`id`))",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `country` TEXT NOT NULL, `sort_order` INTEGER NOT NULL, `logo_asset` TEXT, `car_gr_slug` TEXT NOT NULL, `car_gr_model_pages` INTEGER NOT NULL, PRIMARY KEY(`id`))",
         "fields": [
           {
             "fieldPath": "id",
@@ -36,6 +36,18 @@
             "fieldPath": "logoAsset",
             "columnName": "logo_asset",
             "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "carGrSlug",
+            "columnName": "car_gr_slug",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "carGrModelPages",
+            "columnName": "car_gr_model_pages",
+            "affinity": "INTEGER",
+            "notNull": true
           }
         ],
         "primaryKey": {
@@ -47,7 +59,7 @@
       },
       {
         "tableName": "model",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `brand_id` TEXT NOT NULL, `name` TEXT NOT NULL, `year_from` INTEGER NOT NULL, `year_to` INTEGER NOT NULL, `variant_count` INTEGER NOT NULL, `generation_count` INTEGER NOT NULL, `car_gr_name` TEXT, PRIMARY KEY(`id`))",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `brand_id` TEXT NOT NULL, `name` TEXT NOT NULL, `year_from` INTEGER NOT NULL, `year_to` INTEGER NOT NULL, `variant_count` INTEGER NOT NULL, `generation_count` INTEGER NOT NULL, `popularity` INTEGER NOT NULL, `car_gr_name` TEXT, PRIMARY KEY(`id`))",
         "fields": [
           {
             "fieldPath": "id",
@@ -88,6 +100,12 @@
           {
             "fieldPath": "generationCount",
             "columnName": "generation_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "popularity",
+            "columnName": "popularity",
             "affinity": "INTEGER",
             "notNull": true
           },
@@ -181,7 +199,7 @@
       },
       {
         "tableName": "variant",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `brand_id` TEXT NOT NULL, `model_id` TEXT NOT NULL, `generation_id` TEXT, `name` TEXT NOT NULL, `year_from` INTEGER NOT NULL, `year_to` INTEGER NOT NULL, `engine_cc` INTEGER NOT NULL, `fuel` TEXT NOT NULL, `fuel_detail` TEXT, `transmission` TEXT NOT NULL, `gearbox` TEXT, `power_hp` INTEGER, `power_kw` INTEGER, `drivetrain` TEXT, `body_type` TEXT, `doors` INTEGER, `engine_code` TEXT, `co2_nedc` INTEGER, `co2_wltp` INTEGER, `consumption_nedc` REAL, `consumption_wltp` REAL, `weight_kg` INTEGER, `search_text` TEXT NOT NULL, `source_ids` TEXT NOT NULL, `provenance` TEXT, PRIMARY KEY(`id`))",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `brand_id` TEXT NOT NULL, `model_id` TEXT NOT NULL, `generation_id` TEXT, `name` TEXT NOT NULL, `year_from` INTEGER NOT NULL, `year_to` INTEGER NOT NULL, `engine_cc` INTEGER NOT NULL, `fuel` TEXT NOT NULL, `fuel_detail` TEXT, `transmission` TEXT NOT NULL, `gearbox` TEXT, `power_hp` INTEGER, `power_kw` INTEGER, `drivetrain` TEXT, `body_type` TEXT, `doors` INTEGER, `engine_code` TEXT, `co2_nedc` INTEGER, `co2_nedc_max` INTEGER, `co2_wltp` INTEGER, `co2_wltp_max` INTEGER, `consumption_nedc` REAL, `consumption_wltp` REAL, `weight_kg` INTEGER, `popularity` INTEGER NOT NULL, `search_text` TEXT NOT NULL, `source_ids` TEXT NOT NULL, `provenance` TEXT, PRIMARY KEY(`id`))",
         "fields": [
           {
             "fieldPath": "id",
@@ -288,8 +306,18 @@
             "affinity": "INTEGER"
           },
           {
+            "fieldPath": "co2NedcMax",
+            "columnName": "co2_nedc_max",
+            "affinity": "INTEGER"
+          },
+          {
             "fieldPath": "co2Wltp",
             "columnName": "co2_wltp",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "co2WltpMax",
+            "columnName": "co2_wltp_max",
             "affinity": "INTEGER"
           },
           {
@@ -306,6 +334,12 @@
             "fieldPath": "weightKg",
             "columnName": "weight_kg",
             "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "popularity",
+            "columnName": "popularity",
+            "affinity": "INTEGER",
+            "notNull": true
           },
           {
             "fieldPath": "searchText",
@@ -368,6 +402,15 @@
             ],
             "orders": [],
             "createSql": "CREATE INDEX IF NOT EXISTS `index_variant_year_from_year_to` ON `${TABLE_NAME}` (`year_from`, `year_to`)"
+          },
+          {
+            "name": "index_variant_popularity",
+            "unique": false,
+            "columnNames": [
+              "popularity"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_variant_popularity` ON `${TABLE_NAME}` (`popularity`)"
           }
         ]
       },
@@ -662,7 +705,7 @@
     ],
     "setupQueries": [
       "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
-      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '5cefdd7cb95706e127a976b45364b049')"
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '0bb2888b53eb5fa2084c40ecf1855bb2')"
     ]
   }
 }

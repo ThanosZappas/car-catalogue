@@ -90,6 +90,9 @@ fun SettingsScreen(onBack: () -> Unit) {
             SectionTitle(stringResource(R.string.settings_about))
             ListItem(headlineContent = { Text(stringResource(R.string.settings_app_version, BuildConfig.VERSION_NAME)) })
             ListItem(headlineContent = { Text(stringResource(R.string.settings_data_version, container.catalogueInfo.dataVersion)) })
+            listOf(R.string.credits_data, R.string.credits_tax, R.string.credits_logos).forEach { res ->
+                ListItem(supportingContent = { Text(stringResource(res)) }, headlineContent = {})
+            }
         }
     }
 }

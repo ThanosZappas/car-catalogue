@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="variants">
+        <item quantity="one">%1$s variant</item>
+        <item quantity="other">%1$s variants</item>
+    </plurals>
+    <plurals name="models">
+        <item quantity="one">%1$d model</item>
+        <item quantity="other">%1$d models</item>
+    </plurals>
+    <plurals name="cars">
+        <item quantity="one">%1$d car</item>
+        <item quantity="other">%1$d cars</item>
+    </plurals>
+</resources>

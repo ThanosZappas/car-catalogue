@@ -36,8 +36,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
@@ -47,7 +51,9 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import gr.car_catalogue.R
 import gr.car_catalogue.data.catalogue.BrandEntity
 import gr.car_catalogue.data.catalogue.CatalogueRepository
+import gr.car_catalogue.data.catalogue.ModelEntity
 import gr.car_catalogue.ui.LocalAppContainer
+import gr.car_catalogue.ui.brands.ModelCard
 import gr.car_catalogue.ui.components.BrandMark
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -56,33 +62,37 @@ import kotlinx.coroutines.flow.stateIn
 class ExploreViewModel(catalogue: CatalogueRepository) : ViewModel() {
     val brands: StateFlow<List<BrandEntity>> = catalogue.brands()
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+    val popular: StateFlow<List<ModelEntity>> = catalogue.popularModels(12)
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 }
 
 @Composable
-fun ExploreScreen(onOpenSettings: () -> Unit, onOpenBrands: () -> Unit) {
+fun ExploreScreen(
+    onOpenSettings: () -> Unit,
+    onSearch: (openFilters: Boolean) -> Unit,
+    onOpenBrand: (String) -> Unit,
+    onOpenAllBrands: () -> Unit,
+    onOpenModel: (String) -> Unit,
+) {
     val container = LocalAppContainer.current
     val vm: ExploreViewModel = viewModel { ExploreViewModel(container.catalogue) }
     val brands by vm.brands.collectAsStateWithLifecycle()
+    val popular by vm.popular.collectAsStateWithLifecycle()
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
-        Hero(onOpenSettings)
-        Row(
-            Modifier.fillMaxWidth().padding(start = 20.dp, end = 8.dp, top = 8.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(stringResource(R.string.section_brands), style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
-            TextButton(onClick = onOpenBrands) { Text(stringResource(R.string.see_all)) }
-        }
-        LazyRow(
-            contentPadding = PaddingValues(horizontal = 16.dp),
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
+        Hero(onOpenSettings, onSearch)
+        SectionHeader(stringResource(R.string.section_brands), action = stringResource(R.string.see_all), onAction = onOpenAllBrands)
+        LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             items(brands, key = { it.id }) { brand ->
                 Column(
-                    Modifier.width(64.dp).clip(RoundedCornerShape(12.dp)).clickable(onClick = onOpenBrands).padding(vertical = 4.dp),
+                    Modifier
+                        .width(68.dp)
+                        .clip(RoundedCornerShape(12.dp))
+                        .clickable(role = Role.Button) { onOpenBrand(brand.id) }
+                        .padding(vertical = 4.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
-                    BrandMark(brand.name, size = 52.dp)
+                    BrandMark(brand.name, size = 52.dp, logoAsset = brand.logoAsset)
                     Spacer(Modifier.height(6.dp))
                     Text(
                         brand.name,
@@ -94,23 +104,36 @@ fun ExploreScreen(onOpenSettings: () -> Unit, onOpenBrands: () -> Unit) {
                 }
             }
         }
+        if (popular.isNotEmpty()) {
+            SectionHeader(stringResource(R.string.popular_models))
+            LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                items(popular, key = { it.id }) { m ->
+                    ModelCard(m, onClick = { onOpenModel(m.id) }, modifier = Modifier.width(176.dp), brandName = brands.firstOrNull { it.id == m.brandId }?.name)
+                }
+            }
+        }
         Spacer(Modifier.height(24.dp))
     }
 }
 
 @Composable
-private fun Hero(onOpenSettings: () -> Unit) {
+private fun SectionHeader(title: String, action: String? = null, onAction: () -> Unit = {}) {
+    Row(
+        Modifier.fillMaxWidth().padding(start = 20.dp, end = 8.dp, top = 16.dp).heightIn(min = 48.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
+        if (action != null) TextButton(onClick = onAction) { Text(action) }
+    }
+}
+
+@Composable
+private fun Hero(onOpenSettings: () -> Unit, onSearch: (Boolean) -> Unit) {
     val cs = MaterialTheme.colorScheme
     Box(
         Modifier
             .fillMaxWidth()
-            .background(
-                Brush.radialGradient(
-                    colors = listOf(cs.primaryContainer, cs.background),
-                    center = androidx.compose.ui.geometry.Offset(900f, 0f),
-                    radius = 1100f,
-                ),
-            )
+            .background(Brush.radialGradient(listOf(cs.primaryContainer, cs.background), center = Offset(900f, 0f), radius = 1100f))
             .statusBarsPadding()
             .padding(start = 20.dp, end = 8.dp, bottom = 20.dp),
     ) {
@@ -131,34 +154,31 @@ private fun Hero(onOpenSettings: () -> Unit) {
                 style = MaterialTheme.typography.headlineMedium,
                 modifier = Modifier.padding(top = 4.dp, bottom = 16.dp, end = 12.dp),
             )
-            SearchPill(Modifier.padding(end = 12.dp))
+            SearchPill(onSearch, Modifier.padding(end = 12.dp))
         }
     }
 }
 
-/** Search entry point. Search itself arrives in M5; for now the pill only shows the design. */
 @Composable
-private fun SearchPill(modifier: Modifier = Modifier) {
+private fun SearchPill(onSearch: (Boolean) -> Unit, modifier: Modifier = Modifier) {
     val cs = MaterialTheme.colorScheme
+    val hint = stringResource(R.string.search_hint)
     Row(
         modifier
             .fillMaxWidth()
-            .heightIn(min = 52.dp)
+            .heightIn(min = 56.dp)
             .clip(CircleShape)
             .background(cs.surfaceContainerHigh)
+            .clickable(role = Role.Button) { onSearch(false) }
+            .semantics { contentDescription = hint }
             .padding(start = 18.dp, end = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(Icons.Outlined.Search, null, tint = cs.onSurfaceVariant)
-        Text(
-            stringResource(R.string.search_hint),
-            color = cs.onSurfaceVariant,
-            modifier = Modifier.weight(1f).padding(horizontal = 12.dp),
-            maxLines = 1,
-        )
-        Box(
-            Modifier.size(40.dp).clip(CircleShape).background(cs.primary),
-            contentAlignment = Alignment.Center,
+        Text(hint, color = cs.onSurfaceVariant, modifier = Modifier.weight(1f).padding(horizontal = 12.dp), maxLines = 1)
+        IconButton(
+            onClick = { onSearch(true) },
+            modifier = Modifier.size(44.dp).clip(CircleShape).background(cs.primary),
         ) {
             Icon(Icons.Outlined.Tune, contentDescription = stringResource(R.string.action_filters), tint = cs.onPrimary)
         }

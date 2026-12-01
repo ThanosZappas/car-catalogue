@@ -31,6 +31,14 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.toRoute
+import gr.car_catalogue.data.catalogue.SearchFilters
+import gr.car_catalogue.ui.brands.BrandScreen
+import gr.car_catalogue.ui.brands.ModelScreen
+import gr.car_catalogue.ui.car.CarDetailScreen
+import gr.car_catalogue.ui.search.SearchScreen
+import gr.car_catalogue.ui.car.CarActions
+import gr.car_catalogue.ui.lists.ListDetailScreen
 import gr.car_catalogue.R
 import gr.car_catalogue.data.AppContainer
 import gr.car_catalogue.ui.brands.BrandsScreen
@@ -47,6 +55,11 @@ val LocalAppContainer = staticCompositionLocalOf<AppContainer> { error("AppConta
 @Serializable object ListsRoute
 @Serializable object CompareRoute
 @Serializable object SettingsRoute
+@Serializable data class SearchRoute(val text: String = "", val brandId: String? = null, val openFilters: Boolean = false)
+@Serializable data class BrandRoute(val brandId: String)
+@Serializable data class ModelRoute(val modelId: String)
+@Serializable data class CarRoute(val variantId: String)
+@Serializable data class ListRoute(val listId: Long)
 
 private enum class TopLevel(val route: Any, @StringRes val label: Int, val icon: ImageVector) {
     EXPLORE(ExploreRoute, R.string.nav_explore, Icons.Outlined.Search),
@@ -98,12 +111,70 @@ fun AppRoot(container: AppContainer) {
                     composable<ExploreRoute> {
                         ExploreScreen(
                             onOpenSettings = { nav.navigate(SettingsRoute) },
-                            onOpenBrands = { nav.navigate(BrandsRoute) },
+                            onSearch = { openFilters -> nav.navigate(SearchRoute(openFilters = openFilters)) },
+                            onOpenBrand = { nav.navigate(BrandRoute(it)) },
+                            onOpenAllBrands = {
+                                nav.navigate(BrandsRoute) {
+                                    popUpTo(nav.graph.findStartDestination().id) { saveState = true }
+                                    launchSingleTop = true
+                                    restoreState = true
+                                }
+                            },
+                            onOpenModel = { nav.navigate(ModelRoute(it)) },
                         )
                     }
-                    composable<BrandsRoute> { BrandsScreen() }
-                    composable<ListsRoute> { ListsScreen() }
-                    composable<CompareRoute> { CompareScreen() }
+                    composable<BrandsRoute> { BrandsScreen(onOpenBrand = { nav.navigate(BrandRoute(it)) }) }
+                    composable<SearchRoute> { entry ->
+                        val r = entry.toRoute<SearchRoute>()
+                        SearchScreen(
+                            initialText = r.text,
+                            initialFilters = SearchFilters(brandIds = setOfNotNull(r.brandId)),
+                            openFilters = r.openFilters,
+                            onBack = { nav.popBackStack() },
+                            onOpenCar = { nav.navigate(CarRoute(it)) },
+                        )
+                    }
+                    composable<BrandRoute> { entry ->
+                        val r = entry.toRoute<BrandRoute>()
+                        BrandScreen(
+                            brandId = r.brandId,
+                            onBack = { nav.popBackStack() },
+                            onSearchBrand = { nav.navigate(SearchRoute(brandId = r.brandId)) },
+                            onOpenModel = { nav.navigate(ModelRoute(it)) },
+                        )
+                    }
+                    composable<ModelRoute> { entry ->
+                        ModelScreen(
+                            modelId = entry.toRoute<ModelRoute>().modelId,
+                            onBack = { nav.popBackStack() },
+                            onOpenCar = { nav.navigate(CarRoute(it)) },
+                        )
+                    }
+                    composable<CarRoute> { entry ->
+                        CarDetailScreen(
+                            variantId = entry.toRoute<CarRoute>().variantId,
+                            onBack = { nav.popBackStack() },
+                            actions = { detail ->
+                                CarActions(detail, onOpenCompare = {
+                                    nav.navigate(CompareRoute) {
+                                        popUpTo(nav.graph.findStartDestination().id) { saveState = true }
+                                        launchSingleTop = true
+                                    }
+                                })
+                            },
+                        )
+                    }
+                    composable<ListsRoute> { ListsScreen(onOpenList = { nav.navigate(ListRoute(it)) }) }
+                    composable<ListRoute> { entry ->
+                        ListDetailScreen(
+                            listId = entry.toRoute<ListRoute>().listId,
+                            onBack = { nav.popBackStack() },
+                            onOpenCar = { nav.navigate(CarRoute(it)) },
+                        )
+                    }
+                    composable<CompareRoute> {
+                        CompareScreen(onOpenCar = { nav.navigate(CarRoute(it)) }, onSearch = { nav.navigate(SearchRoute()) })
+                    }
                     composable<SettingsRoute> { SettingsScreen(onBack = { nav.popBackStack() }) }
                 }
             }

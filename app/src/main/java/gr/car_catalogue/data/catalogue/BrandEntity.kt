@@ -17,6 +17,10 @@ data class BrandEntity(
     @ColumnInfo(name = "sort_order") val sortOrder: Int,
     /** Path of the bundled logo under assets/, or null to show a monogram. */
     @ColumnInfo(name = "logo_asset") val logoAsset: String?,
+    /** How car.gr spells the brand in its search URLs ("mercedes" for Mercedes-Benz). */
+    @ColumnInfo(name = "car_gr_slug") val carGrSlug: String,
+    /** False when car.gr has no reliable per-model search page for this brand (link to the brand page instead). */
+    @ColumnInfo(name = "car_gr_model_pages") val carGrModelPages: Boolean,
 )
 
 @Dao

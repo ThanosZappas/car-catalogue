@@ -399,6 +399,9 @@ def make_variant(brand: dict, k: tuple, span: list[int], rs: list[dict]) -> dict
         "weight_kg": int(statistics.median(weights)) if weights else None,
         "popularity": sum(r["count"] for r in rs),
         "designations": sorted(desig),
+        # EU type-approval families (approval number without its revision suffix), used to group
+        # variants into photo groups.
+        "approval_bases": sorted({r["approval"].rsplit("*", 1)[0] for r in rs if (r["approval"] or "").startswith("e")}),
         "source_names": sorted({r["name"] for r in rs})[:12],
         "years": {str(y): sum(r["count"] for r in rs if r["year"] == y) for y in span},
         "provenance": prov,

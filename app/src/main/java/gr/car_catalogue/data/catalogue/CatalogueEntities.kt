@@ -31,6 +31,7 @@ data class ModelEntity(
     @ColumnInfo(name = "year_to") val yearTo: Int,
     @ColumnInfo(name = "variant_count") val variantCount: Int,
     @ColumnInfo(name = "generation_count") val generationCount: Int,
+    val popularity: Int,
     /** Model name as car.gr spells it, when it differs from [name]. */
     @ColumnInfo(name = "car_gr_name") val carGrName: String?,
 )
@@ -56,6 +57,7 @@ data class GenerationEntity(
         Index("model_id"),
         Index("generation_id"),
         Index("year_from", "year_to"),
+        Index("popularity"),
     ],
 )
 data class VariantEntity(
@@ -86,14 +88,20 @@ data class VariantEntity(
     @ColumnInfo(name = "body_type") val bodyType: String?,
     val doors: Int?,
     @ColumnInfo(name = "engine_code") val engineCode: String?,
-    /** Combined CO2, g/km, NEDC cycle (used for Greek tax on 2011–2020 registrations). */
+    /** Combined CO2, g/km, NEDC cycle (Greek tax on 2011–2020 registrations): lowest value seen. */
     @ColumnInfo(name = "co2_nedc") val co2Nedc: Int?,
-    /** Combined CO2, g/km, WLTP cycle (used for Greek tax from 2021). */
+    /** Highest NEDC value seen (wheel/trim differences); equals [co2Nedc] when only one is known. */
+    @ColumnInfo(name = "co2_nedc_max") val co2NedcMax: Int?,
+    /** Combined CO2, g/km, WLTP cycle (Greek tax from 2021): lowest value seen. */
     @ColumnInfo(name = "co2_wltp") val co2Wltp: Int?,
+    @ColumnInfo(name = "co2_wltp_max") val co2WltpMax: Int?,
     /** Combined consumption, l/100 km. */
     @ColumnInfo(name = "consumption_nedc") val consumptionNedc: Double?,
     @ColumnInfo(name = "consumption_wltp") val consumptionWltp: Double?,
+    /** Empty (unladen) mass in kg, without driver. */
     @ColumnInfo(name = "weight_kg") val weightKg: Int?,
+    /** How many cars of this variant the main source registered: used to rank common variants first. */
+    val popularity: Int,
     /** Everything search should match, normalised by the pipeline (names, codes, editions, aliases). */
     @ColumnInfo(name = "search_text") val searchText: String,
     /** Comma-separated [SourceEntity] ids this record was built from. */
