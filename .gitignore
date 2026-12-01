@@ -17,3 +17,7 @@ tools/cache/
 tools/raw/
 __pycache__/
 *.pyc
+
+# Intermediate pipeline output: keep only the coverage reports
+tools/out/*
+!tools/out/*.coverage.txt

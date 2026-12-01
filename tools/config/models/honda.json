@@ -1,0 +1,28 @@
+{
+  "_comment": "See toyota.json for the format.",
+  "strip": ["HONDA "],
+  "models": [
+    {"name": "Jazz", "match": ["JAZZ", "JAZZ HYBRID", "JAZZ CROSSTAR"]},
+    {"name": "Logo", "match": ["LOGO"]},
+    {"name": "Civic", "match": ["CIVIC", "CIVIC TYPE R", "CIVIC SHUTTLE", "CIVIC AERODECK", "CIVIC TOURER", "CIVIC COUPE", "CIVIC SEDAN"]},
+    {"name": "CR-X", "match": ["CRX", "CR-X"], "body": "COUPE"},
+    {"name": "Concerto", "match": ["CONCERTO"]},
+    {"name": "Integra", "match": ["INTEGRA"]},
+    {"name": "Insight", "match": ["INSIGHT"]},
+    {"name": "CR-Z", "match": ["CR-Z", "CRZ"], "body": "COUPE"},
+    {"name": "Accord", "match": ["ACCORD"]},
+    {"name": "Prelude", "match": ["PRELUDE"], "body": "COUPE"},
+    {"name": "Legend", "match": ["LEGEND"]},
+    {"name": "S2000", "match": ["S2000", "S 2000"], "body": "CONVERTIBLE"},
+    {"name": "NSX", "match": ["NSX"], "body": "COUPE"},
+    {"name": "Shuttle", "match": ["SHUTTLE"], "body": "MPV"},
+    {"name": "Stream", "match": ["STREAM"], "body": "MPV"},
+    {"name": "FR-V", "match": ["FR-V", "FRV"], "body": "MPV"},
+    {"name": "HR-V", "match": ["HR-V", "HRV", "HR V"], "body": "SUV"},
+    {"name": "CR-V", "match": ["CR-V", "CRV", "CR V"], "body": "SUV"},
+    {"name": "ZR-V", "match": ["ZR-V", "ZRV"], "body": "SUV"},
+    {"name": "e", "match": ["E", "HONDA E"], "body": "HATCHBACK"},
+    {"name": "e:Ny1", "match": ["E:NY1", "E:NY 1", "ENY1"], "body": "SUV"}
+  ],
+  "expected": ["Jazz", "Civic", "CR-V", "HR-V", "ZR-V", "e:Ny1", "Insight", "Accord", "CR-Z", "S2000", "Prelude", "FR-V", "Logo", "Stream", "Legend", "e"]
+}

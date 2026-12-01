@@ -1,0 +1,21 @@
+{
+  "_comment": "See toyota.json for the format. Daihatsu left the European market in 2013.",
+  "strip": ["DAIHATSU "],
+  "models": [
+    {"name": "Cuore", "match": ["CUORE", "CUORE CHARADE"]},
+    {"name": "Trevis", "match": ["TREVIS"]},
+    {"name": "Move", "match": ["MOVE"], "body": "MPV"},
+    {"name": "Gran Move", "match": ["GRAN MOVE", "GRANMOVE"], "body": "MPV"},
+    {"name": "Charade", "match": ["CHARADE"]},
+    {"name": "Sirion", "match": ["SIRION"]},
+    {"name": "YRV", "match": ["YRV"], "body": "MPV"},
+    {"name": "Materia", "match": ["MATERIA"], "body": "MPV"},
+    {"name": "Applause", "match": ["APPLAUSE"]},
+    {"name": "Valera", "match": ["VALERA"]},
+    {"name": "Copen", "match": ["COPEN"], "body": "CONVERTIBLE"},
+    {"name": "Terios", "match": ["TERIOS"], "body": "SUV"},
+    {"name": "Feroza", "match": ["FEROZA"], "body": "SUV", "four_by_four": true},
+    {"name": "Rocky", "match": ["ROCKY"], "body": "SUV", "four_by_four": true}
+  ],
+  "expected": ["Cuore", "Sirion", "Terios", "Materia", "Trevis", "YRV", "Move", "Gran Move", "Copen", "Charade", "Applause", "Feroza"]
+}

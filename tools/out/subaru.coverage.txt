@@ -1,0 +1,9 @@
+Coverage — Subaru
+  records (variant-years) kept : 1922
+  variants after merging       : 179 in 16 models
+  missing required fields      : 390 records (1374 cars)
+  out of scope (imports etc.)  : 855 versions
+  expected models with no data : SVX
+  optional fields (share of kept records):
+    horsepower 99% | drivetrain 68% | body 100% | CO2 NEDC 91% | CO2 WLTP 9% | consumption 86% | weight 100% | engine code 97% | generation 0% | photo 0%
+  transmission inferred from a sibling (pre-1998): 27 records

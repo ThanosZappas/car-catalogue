@@ -1,0 +1,9 @@
+Coverage — Lexus
+  records (variant-years) kept : 1482
+  variants after merging       : 98 in 14 models
+  missing required fields      : 74 records (150 cars)
+  out of scope (imports etc.)  : 627 versions
+  expected models with no data : none
+  optional fields (share of kept records):
+    horsepower 100% | drivetrain 86% | body 100% | CO2 NEDC 77% | CO2 WLTP 42% | consumption 78% | weight 100% | engine code 98% | generation 0% | photo 0%
+  transmission inferred from a sibling (pre-1998): 1 records

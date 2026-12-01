@@ -90,3 +90,77 @@ Choices made while building Car Catalogue, newest last. "Kostas" = answered by t
 25. **Variant ids are readable slugs** (brand/model/generation/name-body-gearbox-drive-firstyear).
     User lists will also store the car's name, so a car whose id changes after a data refresh still
     shows up by name instead of vanishing silently.
+
+## M3: data pipeline (defaults)
+
+26. **Main source: RDW Open Data (Netherlands), public domain (CC0).** Three parts are joined: the
+    register of every registered car (brand, commercial name, exact cc, body, doors, empty mass,
+    first-registration date, EU type-approval keys, number of cars), fuel/emissions per plate (fuel,
+    kW, NEDC and WLTP CO2, consumption, hybrid class), and the EU type-approval register (gearbox
+    type and gears, engine code, driven axles, body code). It is the only open source found that has
+    gearbox type for each version.
+27. **The Dutch market stands in for the European market.** Every EU type approval is valid across
+    the EU, so EU-approved versions registered in the Netherlands are European-market cars. Models
+    sold in Greece but not in the Netherlands will be missing (e.g. Toyota Corolla Cross); they are
+    listed in missing_cars.csv via each brand's "expected models" list.
+28. **"Year" = year of first registration** (in any EU country, as the register records it). This is
+    also the date the Greek road tax uses.
+29. **Scope filter.** From 1998 (EU type approval mandatory for new cars) only EU-approved versions
+    count; versions without one are individual imports (US, Japan) and are logged as out of scope.
+    Before 1998, national approvals are accepted for models with at least 20 registered cars, and a
+    version needs at least 3 cars (fewer = likely import or data error, logged). Camper, ambulance,
+    wheelchair and other conversions are out of scope. Commercial registrations count only for
+    double-cab pickups.
+30. **Which sources were not used and why.** auto-data.net: its terms forbid automated collection.
+    UK VCA car fuel data: its robots.txt disallows all automated access and downloads need a web
+    form. EEA CO2 monitoring (EU-wide, includes Greek registrations): servers returned 503 during
+    the build; retried in M4. ADEME (France): kept as a fallback (no cc in most years).
+31. **Gearbox:** from the type approval (codes M = manual, A = automatic, C = CVT). If the exact
+    version is missing but every version of the same approval variant has one gearbox, that one is
+    used (provenance "type-approval-variant"). For pre-1998 cars only the name is available: "AUT",
+    "AUTOMAAT", "ATM", "CVT" etc. mean automatic; a plain name counts as manual **only** when an
+    automatic of the same model, cc and year exists alongside it (provenance "inferred-sibling").
+    Otherwise the gearbox stays unknown and the record goes to missing_cars.csv.
+32. **Curated facts** in the model configs may fill an empty field only, and must cite a source URL
+    (stored in provenance). First use: Mitsubishi Outlander and Eclipse Cross PHEV use a single-speed
+    GKN Multi-Mode eTransmission (Wikipedia, citing Green Car Congress).
+33. **Hybrid power** is the combustion engine's net power as type-approved, not the marketing system
+    output (e.g. Corolla 1.8 Hybrid: 72 kW engine, 90 kW system). The app labels it "engine power".
+34. **Petrol + LPG** on a plate is treated as an aftermarket conversion (very common in the
+    Netherlands) unless the type approval itself lists a gas fuel.
+35. **CO2 is stored as a range** (lowest and highest value seen for the variant: wheels and trims
+    differ). The tax estimate shows a range when the two ends give different amounts.
+36. **Doors** are the most common count, plus one for the tailgate on hatchbacks, wagons, SUVs and
+    MPVs (the Dutch register counts side doors only). Doors do not split variants.
+37. **Variant merging:** versions within 2 kW are the same engine tune; records with unknown power,
+    drive or body join the most common matching sibling; thin edge years (under 3% of the peak year)
+    are trimmed as late registrations of old stock.
+38. **Names:** "{Model} {litres} {fuel}" (e.g. "Corolla 1.8 Hybrid"); Lexus and Mercedes use their
+    own designations ("NX 300h"). The registered commercial names, which hold 1990s trim names (XLi,
+    GLi, GTS-i), are added to the search text.
+39. **Grey-import model names** (Skyline, Silvia, Chaser, Cappuccino, Miata...) are not mapped to any
+    model, so they fall out as out of scope rather than "missing".
+40. **Raw source data is streamed into one SQLite file per brand** (`tools/raw/rdw/<brand>.sqlite`)
+    and keeps only the fields the build uses. Type-approval rows are fetched only for versions that
+    were actually registered. Mercedes-Benz alone has millions of type-approval rows; holding them in
+    memory crashed the build machine once (2026-12-01).
+41. **Build-machine safety:** heavy steps run through `tools/guard.sh` (3 of 4 cores, low priority,
+    stops the job if RAM use passes ~88% or free disk drops below 1.5 GB). Gradle is capped at a
+    2 GB heap with Kotlin compiled in-process. The HTTP cache is off for bulk RDW pages; the
+    machine's disk was ~98% full.
+42. **Generation codes are not filled in pass 1.** Wikidata rarely links generations, and Wikipedia
+    infoboxes were too inconsistent to parse reliably (overview boxes span whole model histories),
+    so publishing them would mean guessing. Listed in the known gaps.
+
+## M5: core UI (defaults)
+
+43. **Search** uses FTS4 prefix matching on every word, ANDed, with all filters as SQL parameters.
+    Results are paged (Paging 3, 40 per page). Sort: most common (by registrations) by default, also
+    newest, name and power. The filter sheet shows a live "Show N variants" count before applying.
+44. **Registration year for the tax** defaults to the variant's last model year (capped at the
+    current year), and the car page has a year stepper limited to the variant's own years.
+45. **When the CO2 range gives two different amounts, the tax shows a range** (for example
+    "€99.12 – €116.62 per year") and explains both ends.
+46. **Hybrid power** is labelled "Engine power (combustion engine)", with a note that it is not the
+    combined system output (see decision 33).
+47. **No photos yet:** a car outline on a soft gradient stands in everywhere a photo will appear.

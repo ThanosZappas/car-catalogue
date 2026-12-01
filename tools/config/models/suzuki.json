@@ -1,0 +1,26 @@
+{
+  "_comment": "See toyota.json for the format. Japan-only kei cars (Cappuccino etc.) are deliberately absent. 'four_by_four_until': last model year in which both axles driven means a selectable 4x4.",
+  "strip": ["SUZUKI "],
+  "models": [
+    {"name": "Alto", "match": ["ALTO"]},
+    {"name": "Celerio", "match": ["CELERIO"]},
+    {"name": "Wagon R+", "match": ["WAGON R", "WAGON-R", "WAGON R+", "WAGONR"], "body": "MPV"},
+    {"name": "Splash", "match": ["SPLASH"], "body": "MPV"},
+    {"name": "Swift", "match": ["SWIFT", "SWIFT SPORT"]},
+    {"name": "Ignis", "match": ["IGNIS"]},
+    {"name": "Baleno", "match": ["BALENO"]},
+    {"name": "Liana", "match": ["LIANA"]},
+    {"name": "SX4", "match": ["SX4", "SX4 SUZUKI", "SX 4"]},
+    {"name": "S-Cross", "match": ["S-CROSS", "SX4 S-CROSS", "SX4 S CROSS", "SCROSS"], "body": "SUV"},
+    {"name": "Kizashi", "match": ["KIZASHI"], "body": "SEDAN"},
+    {"name": "Swace", "match": ["SWACE"], "body": "WAGON"},
+    {"name": "X-90", "match": ["X-90", "X90"], "body": "SUV"},
+    {"name": "Samurai", "match": ["SAMURAI", "SJ"], "body": "SUV", "four_by_four": true},
+    {"name": "Jimny", "match": ["JIMNY"], "body": "SUV", "four_by_four": true},
+    {"name": "Vitara", "match": ["VITARA"], "body": "SUV", "four_by_four_until": 1998},
+    {"name": "Grand Vitara", "match": ["GRAND VITARA", "XL-7", "XL7"], "body": "SUV", "four_by_four": true},
+    {"name": "e Vitara", "match": ["E VITARA", "E-VITARA", "EVITARA"], "body": "SUV"},
+    {"name": "Across", "match": ["ACROSS"], "body": "SUV"}
+  ],
+  "expected": ["Alto", "Celerio", "Swift", "Ignis", "Baleno", "SX4", "S-Cross", "Vitara", "Grand Vitara", "Jimny", "Splash", "Wagon R+", "Liana", "Swace", "Across", "e Vitara", "Kizashi", "Samurai"]
+}

@@ -1,0 +1,337 @@
+{
+  "_comment": "See toyota.json for the format. JDM/US-only names (Skyline, Silvia, Figaro, Fairlady Z, Altima, Rogue, Titan) are deliberately absent: they are grey imports, out of scope.",
+  "strip": [
+    "NISSAN "
+  ],
+  "ignore": [
+    "INFINITI "
+  ],
+  "models": [
+    {
+      "name": "Pixo",
+      "match": [
+        "PIXO"
+      ]
+    },
+    {
+      "name": "Micra",
+      "match": [
+        "MICRA"
+      ]
+    },
+    {
+      "name": "Note",
+      "match": [
+        "NOTE"
+      ]
+    },
+    {
+      "name": "Cube",
+      "match": [
+        "CUBE"
+      ]
+    },
+    {
+      "name": "Sunny",
+      "match": [
+        "SUNNY"
+      ]
+    },
+    {
+      "name": "100NX",
+      "match": [
+        "100NX",
+        "100 NX"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "Almera",
+      "match": [
+        "ALMERA"
+      ]
+    },
+    {
+      "name": "Almera Tino",
+      "match": [
+        "ALMERA TINO"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "Tiida",
+      "match": [
+        "TIIDA"
+      ]
+    },
+    {
+      "name": "Pulsar",
+      "match": [
+        "PULSAR"
+      ]
+    },
+    {
+      "name": "Bluebird",
+      "match": [
+        "BLUEBIRD"
+      ]
+    },
+    {
+      "name": "Primera",
+      "match": [
+        "PRIMERA"
+      ]
+    },
+    {
+      "name": "Maxima",
+      "match": [
+        "MAXIMA",
+        "MAXIMA QX"
+      ]
+    },
+    {
+      "name": "Prairie",
+      "match": [
+        "PRAIRIE"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "Serena",
+      "match": [
+        "SERENA"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "200SX",
+      "match": [
+        "200SX",
+        "200 SX",
+        "200SX TURBO"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "300ZX",
+      "match": [
+        "300ZX",
+        "300 ZX",
+        "300ZX TWIN"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "350Z",
+      "match": [
+        "350Z",
+        "350 Z"
+      ]
+    },
+    {
+      "name": "370Z",
+      "match": [
+        "370Z",
+        "370 Z",
+        "370Z ROADSTER"
+      ]
+    },
+    {
+      "name": "GT-R",
+      "match": [
+        "GT-R",
+        "GTR"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "Juke",
+      "match": [
+        "JUKE"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "Qashqai",
+      "match": [
+        "QASHQAI"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "Qashqai+2",
+      "match": [
+        "QASHQAI+2",
+        "QASHQAI +2",
+        "QASHQAI + 2"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "X-Trail",
+      "match": [
+        "X-TRAIL",
+        "XTRAIL",
+        "X TRAIL"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "Murano",
+      "match": [
+        "MURANO"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "Terrano",
+      "match": [
+        "TERRANO",
+        "TERRANO II"
+      ],
+      "body": "SUV",
+      "four_by_four": true
+    },
+    {
+      "name": "Pathfinder",
+      "match": [
+        "PATHFINDER"
+      ],
+      "body": "SUV",
+      "four_by_four": true
+    },
+    {
+      "name": "Patrol",
+      "match": [
+        "PATROL",
+        "PATROL GR"
+      ],
+      "body": "SUV",
+      "four_by_four": true
+    },
+    {
+      "name": "Leaf",
+      "match": [
+        "LEAF"
+      ]
+    },
+    {
+      "name": "Ariya",
+      "match": [
+        "ARIYA"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "Pick-up",
+      "match": [
+        "PICKUP",
+        "PICK-UP",
+        "PICK UP",
+        "PICKUP KING",
+        "KING CAB"
+      ],
+      "body": "PICKUP",
+      "four_by_four": true
+    },
+    {
+      "name": "Navara",
+      "match": [
+        "NAVARA",
+        "NP300 NAVARA",
+        "NP300"
+      ],
+      "body": "PICKUP",
+      "four_by_four": true
+    },
+    {
+      "name": "Kubistar",
+      "match": [
+        "KUBISTAR"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "NV200 Evalia",
+      "match": [
+        "NV200",
+        "EVALIA",
+        "NV200 EVALIA"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "e-NV200 Evalia",
+      "match": [
+        "E-NV200",
+        "ENV200",
+        "E-NV200 EVALIA"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "Townstar",
+      "match": [
+        "TOWNSTAR"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "Primastar",
+      "match": [
+        "PRIMASTAR"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "NV300",
+      "match": [
+        "NV300"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "NV250",
+      "match": [
+        "NV250"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "Interstar",
+      "match": [
+        "INTERSTAR",
+        "INTERSTAR-E"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "NV400",
+      "match": [
+        "NV400"
+      ],
+      "body": "VAN"
+    }
+  ],
+  "expected": [
+    "Micra",
+    "Note",
+    "Juke",
+    "Qashqai",
+    "X-Trail",
+    "Leaf",
+    "Ariya",
+    "Almera",
+    "Primera",
+    "Navara",
+    "350Z",
+    "370Z",
+    "GT-R",
+    "Pathfinder",
+    "Patrol",
+    "Murano",
+    "Pixo",
+    "Sunny",
+    "Terrano"
+  ]
+}

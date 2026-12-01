@@ -1,15 +1,163 @@
 {
-  "_comment": "Brands in the catalogue. Adding a brand = adding an entry here and re-running the pipeline; no app code changes. 'order' is the pipeline processing order. 'aliases' are spellings used by data sources (upper-cased when matching).",
+  "_comment": "Brands in the catalogue. Adding a brand = adding an entry here and re-running the pipeline; no app code changes. 'order' is the pipeline processing order. 'aliases' are spellings used by data sources (upper-cased when matching). 'car_gr' is the brand as car.gr spells it in search URLs (default: id); 'car_gr_model_pages': false links to the brand page instead of per-model pages. 'logo' is the bundled SVG under app assets; 'logo_credit' records where it came from.",
   "brands": [
-    {"id": "toyota",        "name": "Toyota",        "country": "JP", "order": 1,  "aliases": ["TOYOTA"]},
-    {"id": "lexus",         "name": "Lexus",         "country": "JP", "order": 2,  "aliases": ["LEXUS"]},
-    {"id": "honda",         "name": "Honda",         "country": "JP", "order": 3,  "aliases": ["HONDA"]},
-    {"id": "nissan",        "name": "Nissan",        "country": "JP", "order": 4,  "aliases": ["NISSAN"]},
-    {"id": "mazda",         "name": "Mazda",         "country": "JP", "order": 5,  "aliases": ["MAZDA"]},
-    {"id": "mitsubishi",    "name": "Mitsubishi",    "country": "JP", "order": 6,  "aliases": ["MITSUBISHI", "MITSUBISHI MOTORS"]},
-    {"id": "subaru",        "name": "Subaru",        "country": "JP", "order": 7,  "aliases": ["SUBARU"]},
-    {"id": "suzuki",        "name": "Suzuki",        "country": "JP", "order": 8,  "aliases": ["SUZUKI", "MARUTI SUZUKI"]},
-    {"id": "daihatsu",      "name": "Daihatsu",      "country": "JP", "order": 9,  "aliases": ["DAIHATSU"]},
-    {"id": "mercedes-benz", "name": "Mercedes-Benz", "country": "DE", "order": 10, "aliases": ["MERCEDES-BENZ", "MERCEDES BENZ", "MERCEDES", "MERCEDES-AMG", "MERCEDES-MAYBACH"]}
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "country": "JP",
+      "order": 1,
+      "aliases": [
+        "TOYOTA"
+      ],
+      "logo": "logos/toyota.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Logo.svg",
+        "license": "Public domain",
+        "author": "Toyota Motor Corporation"
+      }
+    },
+    {
+      "id": "lexus",
+      "name": "Lexus",
+      "country": "JP",
+      "order": 2,
+      "aliases": [
+        "LEXUS"
+      ],
+      "logo": "logos/lexus.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Lexus_Logo.svg",
+        "license": "Public domain",
+        "author": "Glebushko0703"
+      }
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "country": "JP",
+      "order": 3,
+      "aliases": [
+        "HONDA"
+      ],
+      "logo": "logos/honda.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Honda.svg",
+        "license": "Public domain",
+        "author": "Unknown author"
+      }
+    },
+    {
+      "id": "nissan",
+      "name": "Nissan",
+      "country": "JP",
+      "order": 4,
+      "aliases": [
+        "NISSAN"
+      ],
+      "logo": "logos/nissan.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Nissan_2020_logo.svg",
+        "license": "Public domain",
+        "author": "Nissan Motor Corporation"
+      }
+    },
+    {
+      "id": "mazda",
+      "name": "Mazda",
+      "country": "JP",
+      "order": 5,
+      "aliases": [
+        "MAZDA"
+      ],
+      "logo": "logos/mazda.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Mazda_logo_2024_(vertical).svg",
+        "license": "Public domain",
+        "author": "Mazda"
+      }
+    },
+    {
+      "id": "mitsubishi",
+      "name": "Mitsubishi",
+      "country": "JP",
+      "order": 6,
+      "aliases": [
+        "MITSUBISHI",
+        "MITSUBISHI MOTORS"
+      ],
+      "logo": "logos/mitsubishi.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_logo.svg",
+        "license": "Public domain",
+        "author": "Mitsubishi"
+      }
+    },
+    {
+      "id": "subaru",
+      "name": "Subaru",
+      "country": "JP",
+      "order": 7,
+      "aliases": [
+        "SUBARU"
+      ],
+      "logo": "logos/subaru.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Subaru_Logo_alt.svg",
+        "license": "Public domain",
+        "author": "Unknown author"
+      }
+    },
+    {
+      "id": "suzuki",
+      "name": "Suzuki",
+      "country": "JP",
+      "order": 8,
+      "aliases": [
+        "SUZUKI",
+        "MARUTI SUZUKI"
+      ],
+      "logo": "logos/suzuki.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_logo_2025_(vertical).svg",
+        "license": "Public domain",
+        "author": "Suzuki Motor Corporation"
+      }
+    },
+    {
+      "id": "daihatsu",
+      "name": "Daihatsu",
+      "country": "JP",
+      "order": 9,
+      "aliases": [
+        "DAIHATSU"
+      ],
+      "logo": "logos/daihatsu.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_logo_1998.svg",
+        "license": "Public domain",
+        "author": "Daihatsu"
+      }
+    },
+    {
+      "id": "mercedes-benz",
+      "name": "Mercedes-Benz",
+      "country": "DE",
+      "order": 10,
+      "aliases": [
+        "MERCEDES-BENZ",
+        "MERCEDES BENZ",
+        "MERCEDES",
+        "MERCEDES-AMG",
+        "MERCEDES-MAYBACH"
+      ],
+      "car_gr": "mercedes",
+      "car_gr_model_pages": false,
+      "logo": "logos/mercedes-benz.svg",
+      "logo_credit": {
+        "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Star_2022.svg",
+        "license": "Public domain",
+        "author": "Mercedes-Benz Group"
+      }
+    }
   ]
 }

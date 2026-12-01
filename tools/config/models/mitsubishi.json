@@ -1,0 +1,214 @@
+{
+  "_comment": "See toyota.json for the format.",
+  "strip": [
+    "MITSUBISHI "
+  ],
+  "models": [
+    {
+      "name": "Colt",
+      "match": [
+        "COLT"
+      ]
+    },
+    {
+      "name": "Space Star",
+      "match": [
+        "SPACE STAR",
+        "SPACESTAR"
+      ]
+    },
+    {
+      "name": "i-MiEV",
+      "match": [
+        "I-MIEV",
+        "IMIEV",
+        "I MIEV"
+      ]
+    },
+    {
+      "name": "Lancer",
+      "match": [
+        "LANCER",
+        "LANCER WAGON"
+      ]
+    },
+    {
+      "name": "Lancer Evolution",
+      "match": [
+        "LANCER EVOLUTION",
+        "LANCER EVO"
+      ]
+    },
+    {
+      "name": "Carisma",
+      "match": [
+        "CARISMA"
+      ]
+    },
+    {
+      "name": "Galant",
+      "match": [
+        "GALANT"
+      ]
+    },
+    {
+      "name": "Sigma",
+      "match": [
+        "SIGMA"
+      ]
+    },
+    {
+      "name": "Eclipse",
+      "match": [
+        "ECLIPSE"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "3000 GT",
+      "match": [
+        "3000 GT",
+        "3000GT"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "Space Runner",
+      "match": [
+        "SPACE RUNNER",
+        "SPACERUNNER"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "Space Wagon",
+      "match": [
+        "SPACE WAGON",
+        "SPACEWAGON"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "Grandis",
+      "match": [
+        "GRANDIS"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "ASX",
+      "match": [
+        "ASX"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "Eclipse Cross",
+      "match": [
+        "ECLIPSE CROSS"
+      ],
+      "body": "SUV",
+      "facts": [
+        {
+          "when": {
+            "fuel": "PLUG_IN_HYBRID"
+          },
+          "set": {
+            "transmission": "AUTOMATIC",
+            "gearbox": "GKN Multi-Mode eTransmission (single-speed)"
+          },
+          "source": "https://en.wikipedia.org/wiki/Mitsubishi_Eclipse_Cross"
+        }
+      ]
+    },
+    {
+      "name": "Outlander",
+      "match": [
+        "OUTLANDER"
+      ],
+      "body": "SUV",
+      "facts": [
+        {
+          "when": {
+            "fuel": "PLUG_IN_HYBRID"
+          },
+          "set": {
+            "transmission": "AUTOMATIC",
+            "gearbox": "GKN Multi-Mode eTransmission (single-speed)"
+          },
+          "source": "https://en.wikipedia.org/wiki/Mitsubishi_Outlander"
+        }
+      ]
+    },
+    {
+      "name": "Pajero",
+      "match": [
+        "PAJERO",
+        "PAJERO MONTERO"
+      ],
+      "body": "SUV",
+      "four_by_four": true
+    },
+    {
+      "name": "Pajero Pinin",
+      "match": [
+        "PAJERO PININ"
+      ],
+      "body": "SUV",
+      "four_by_four": true
+    },
+    {
+      "name": "Pajero Sport",
+      "match": [
+        "PAJERO SPORT"
+      ],
+      "body": "SUV",
+      "four_by_four": true
+    },
+    {
+      "name": "L200",
+      "match": [
+        "L200",
+        "L 200"
+      ],
+      "body": "PICKUP",
+      "four_by_four": true
+    },
+    {
+      "name": "L300",
+      "match": [
+        "L300",
+        "L 300"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "L400",
+      "match": [
+        "L400",
+        "L 400",
+        "SPACE GEAR"
+      ],
+      "body": "VAN"
+    }
+  ],
+  "expected": [
+    "Colt",
+    "Space Star",
+    "Lancer",
+    "Carisma",
+    "Galant",
+    "ASX",
+    "Eclipse Cross",
+    "Outlander",
+    "Pajero",
+    "Pajero Pinin",
+    "L200",
+    "Grandis",
+    "Space Wagon",
+    "Space Runner",
+    "i-MiEV",
+    "Lancer Evolution",
+    "3000 GT"
+  ]
+}

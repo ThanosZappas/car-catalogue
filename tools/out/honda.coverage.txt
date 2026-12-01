@@ -1,0 +1,9 @@
+Coverage — Honda
+  records (variant-years) kept : 2826
+  variants after merging       : 234 in 20 models
+  missing required fields      : 1141 records (4247 cars)
+  out of scope (imports etc.)  : 1504 versions
+  expected models with no data : none
+  optional fields (share of kept records):
+    horsepower 100% | drivetrain 66% | body 100% | CO2 NEDC 89% | CO2 WLTP 15% | consumption 83% | weight 100% | engine code 93% | generation 0% | photo 0%
+  transmission inferred from a sibling (pre-1998): 151 records

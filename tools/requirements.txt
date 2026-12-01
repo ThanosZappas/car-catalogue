@@ -1,0 +1,5 @@
+# Data pipeline dependencies (Python 3.11, plus the system 'requests' and 'lxml').
+# Install without a virtualenv:  pip3 install --target tools/.venv/lib -r tools/requirements.txt
+# The pipeline scripts add tools/.venv/lib to sys.path themselves.
+xlrd==2.0.1
+openpyxl

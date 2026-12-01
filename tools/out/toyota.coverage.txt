@@ -1,0 +1,9 @@
+Coverage — Toyota
+  records (variant-years) kept : 13486
+  variants after merging       : 543 in 40 models
+  missing required fields      : 1075 records (9169 cars)
+  out of scope (imports etc.)  : 6084 versions
+  expected models with no data : Corolla Cross
+  optional fields (share of kept records):
+    horsepower 99% | drivetrain 72% | body 100% | CO2 NEDC 79% | CO2 WLTP 27% | consumption 78% | weight 100% | engine code 95% | generation 0% | photo 0%
+  transmission inferred from a sibling (pre-1998): 448 records

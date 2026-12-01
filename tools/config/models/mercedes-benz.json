@@ -1,0 +1,367 @@
+{
+  "_comment": "See toyota.json for the format. Models are Mercedes classes; versions are named by designation (C 220 d). Regex patterns are tried in this order. Campers (Marco Polo) and cargo chassis codes are deliberately absent (out of scope).",
+  "strip": [
+    "MERCEDES-BENZ ",
+    "MERCEDES BENZ ",
+    "MERCEDES "
+  ],
+  "designation": {
+    "regex": "^(AMG |MERCEDES-AMG |MAYBACH |MERCEDES-MAYBACH )?(EQ[ABCESV]|GL[ABCEKS]|GL|CL[ACKS]|CL|SL[CKRS]|SL|ML|[ABCEGRSTVX])[ -]?(\\d{2,3})(\\+?)(?:\\s?(D|E|H|CDI|CGI|BLUETEC|HYBRID|KOMPRESSOR|TURBO|AMG)\\b)?",
+    "format": "{1:map} {2} {3}{4} {5:map}",
+    "map": {
+      "AMG": "AMG",
+      "MERCEDES-AMG": "AMG",
+      "MAYBACH": "Maybach",
+      "MERCEDES-MAYBACH": "Maybach",
+      "D": "d",
+      "E": "e",
+      "H": "h",
+      "CDI": "CDI",
+      "CGI": "CGI",
+      "BLUETEC": "BlueTEC",
+      "HYBRID": "Hybrid",
+      "KOMPRESSOR": "Kompressor",
+      "TURBO": "Turbo"
+    }
+  },
+  "models": [
+    {
+      "name": "AMG GT",
+      "match": [
+        "re:(?:MERCEDES-)?AMG GT",
+        "re:GT ?\\d"
+      ]
+    },
+    {
+      "name": "SLS AMG",
+      "match": [
+        "re:SLS"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "SLR McLaren",
+      "match": [
+        "re:SLR"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "EQA",
+      "match": [
+        "re:EQA"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "EQB",
+      "match": [
+        "re:EQB"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "EQC",
+      "match": [
+        "re:EQC"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "EQE",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?EQE"
+      ]
+    },
+    {
+      "name": "EQS",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?EQS"
+      ]
+    },
+    {
+      "name": "EQV",
+      "match": [
+        "re:EQV"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "eVito Tourer",
+      "match": [
+        "re:E-?VITO"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "GLA",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?GLA"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "GLB",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?GLB"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "GLC",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?GLC"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "GLE",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?GLE"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "GLK",
+      "match": [
+        "re:GLK"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "GLS",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?GLS",
+        "re:MAYBACH GLS"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "GL",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?GL ?\\d",
+        "GL-KLASSE"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "CLA",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?CLA"
+      ]
+    },
+    {
+      "name": "CLC",
+      "match": [
+        "re:CLC"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "CLK",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?CLK"
+      ]
+    },
+    {
+      "name": "CLS",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?CLS"
+      ]
+    },
+    {
+      "name": "CL",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?CL ?\\d",
+        "CL-KLASSE"
+      ],
+      "body": "COUPE"
+    },
+    {
+      "name": "SLC",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?SLC"
+      ],
+      "body": "CONVERTIBLE"
+    },
+    {
+      "name": "SLK",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?SLK"
+      ],
+      "body": "CONVERTIBLE"
+    },
+    {
+      "name": "SL",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?SL ?\\d",
+        "re:\\d{3} ?SL\\b",
+        "SL-KLASSE"
+      ],
+      "body": "CONVERTIBLE"
+    },
+    {
+      "name": "M-Class",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?ML ?\\d",
+        "M-KLASSE"
+      ],
+      "body": "SUV"
+    },
+    {
+      "name": "R-Class",
+      "match": [
+        "re:R ?\\d",
+        "R-KLASSE"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "G-Class",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?G ?\\d",
+        "G-KLASSE",
+        "re:\\d{3} ?G[ED]\\b"
+      ],
+      "body": "SUV",
+      "four_by_four": true
+    },
+    {
+      "name": "A-Class",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?A ?\\d",
+        "A-KLASSE"
+      ]
+    },
+    {
+      "name": "B-Class",
+      "match": [
+        "re:B ?\\d",
+        "B-KLASSE"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "190",
+      "match": [
+        "re:190"
+      ],
+      "body": "SEDAN"
+    },
+    {
+      "name": "C-Class",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?C ?\\d",
+        "C-KLASSE"
+      ]
+    },
+    {
+      "name": "E-Class",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?E ?\\d",
+        "E-KLASSE",
+        "re:\\d{3} ?(?:E|D|TE|TD|CE|CD|T|E-24|TE-24|CE-24)\\b"
+      ]
+    },
+    {
+      "name": "S-Class",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG |MAYBACH |MERCEDES-MAYBACH )?S ?\\d",
+        "S-KLASSE",
+        "re:\\d{3} ?(?:SE|SEL|SEC|SD|SDL)\\b"
+      ]
+    },
+    {
+      "name": "T-Class",
+      "match": [
+        "re:T ?\\d{3}",
+        "T-KLASSE"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "V-Class",
+      "match": [
+        "re:V ?\\d",
+        "V-KLASSE",
+        "VIANO"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "Vito Tourer",
+      "match": [
+        "VITO",
+        "VITO TOURER"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "Citan",
+      "match": [
+        "CITAN",
+        "CITAN TOURER"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "Vaneo",
+      "match": [
+        "VANEO"
+      ],
+      "body": "MPV"
+    },
+    {
+      "name": "Sprinter",
+      "match": [
+        "SPRINTER"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "MB 100",
+      "match": [
+        "MB 100",
+        "MB100"
+      ],
+      "body": "VAN"
+    },
+    {
+      "name": "X-Class",
+      "match": [
+        "re:X ?\\d",
+        "X-KLASSE"
+      ],
+      "body": "PICKUP"
+    }
+  ],
+  "expected": [
+    "A-Class",
+    "B-Class",
+    "C-Class",
+    "CLA",
+    "CLK",
+    "CLS",
+    "E-Class",
+    "S-Class",
+    "SL",
+    "SLK",
+    "GLA",
+    "GLB",
+    "GLC",
+    "GLE",
+    "GLS",
+    "G-Class",
+    "M-Class",
+    "EQA",
+    "EQB",
+    "EQC",
+    "EQE",
+    "EQS",
+    "V-Class",
+    "Vito Tourer",
+    "Citan",
+    "AMG GT",
+    "190"
+  ]
+}

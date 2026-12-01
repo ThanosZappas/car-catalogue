@@ -1,0 +1,22 @@
+{
+  "_comment": "See toyota.json for the format. Lexus versions are named by series + designation (NX 300h); 'designation' turns the source name into that.",
+  "strip": ["LEXUS "],
+  "designation": {"regex": "^(CT|IS|GS|LS|SC|ES|RX|NX|UX|LBX|RC|LC|RZ|LM) ?(\\d{3})\\s?([HE+L]*)", "format": "{1} {2}{3:lower}"},
+  "models": [
+    {"name": "CT", "match": ["re:CT ?\\d", "CT"]},
+    {"name": "IS", "match": ["re:IS ?\\d", "IS", "IS F"]},
+    {"name": "GS", "match": ["re:GS ?\\d", "GS", "GS F"]},
+    {"name": "LS", "match": ["re:LS ?\\d", "LS"]},
+    {"name": "ES", "match": ["re:ES ?\\d", "ES"]},
+    {"name": "SC", "match": ["re:SC ?\\d", "SC"], "body": "CONVERTIBLE"},
+    {"name": "RC", "match": ["re:RC ?\\d", "RC", "RC F"], "body": "COUPE"},
+    {"name": "LC", "match": ["re:LC ?\\d", "LC"]},
+    {"name": "RX", "match": ["re:RX ?\\d", "RX"], "body": "SUV"},
+    {"name": "NX", "match": ["re:NX ?\\d", "NX"], "body": "SUV"},
+    {"name": "UX", "match": ["re:UX ?\\d", "UX"], "body": "SUV"},
+    {"name": "LBX", "match": ["re:LBX", "LBX"], "body": "SUV"},
+    {"name": "RZ", "match": ["re:RZ ?\\d", "RZ"], "body": "SUV"},
+    {"name": "LM", "match": ["re:LM ?\\d", "LM"], "body": "MPV"}
+  ],
+  "expected": ["CT", "IS", "GS", "LS", "ES", "RX", "NX", "UX", "LBX", "RZ", "RC", "LC", "SC"]
+}

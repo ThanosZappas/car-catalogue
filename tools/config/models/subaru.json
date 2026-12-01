@@ -1,0 +1,26 @@
+{
+  "_comment": "See toyota.json for the format.",
+  "strip": ["SUBARU "],
+  "models": [
+    {"name": "Mini Jumbo", "match": ["MINI JUMBO"]},
+    {"name": "Vivio", "match": ["VIVIO"]},
+    {"name": "Justy", "match": ["JUSTY", "G3X JUSTY", "JUSTY G3X"]},
+    {"name": "Trezia", "match": ["TREZIA"], "body": "MPV"},
+    {"name": "Impreza", "match": ["IMPREZA", "IMPREZA WRX"]},
+    {"name": "WRX", "match": ["WRX", "WRX STI"], "body": "SEDAN"},
+    {"name": "Legacy", "match": ["LEGACY"]},
+    {"name": "Outback", "match": ["OUTBACK", "LEGACY OUTBACK"], "body": "WAGON"},
+    {"name": "Levorg", "match": ["LEVORG"], "body": "WAGON"},
+    {"name": "SVX", "match": ["SVX"], "body": "COUPE"},
+    {"name": "BRZ", "match": ["BRZ"], "body": "COUPE"},
+    {"name": "Forester", "match": ["FORESTER"], "body": "SUV"},
+    {"name": "XV", "match": ["XV"], "body": "SUV"},
+    {"name": "Crosstrek", "match": ["CROSSTREK"], "body": "SUV"},
+    {"name": "Tribeca", "match": ["TRIBECA", "B9 TRIBECA"], "body": "SUV"},
+    {"name": "Solterra", "match": ["SOLTERRA"], "body": "SUV"},
+    {"name": "Uncharted", "match": ["UNCHARTED"], "body": "SUV"},
+    {"name": "E-Outback", "match": ["E-OUTBACK", "EOUTBACK"], "body": "SUV"},
+    {"name": "Libero", "match": ["E WAGON", "E12 MINIBUS", "E12", "LIBERO"], "body": "VAN"}
+  ],
+  "expected": ["Justy", "Impreza", "Legacy", "Outback", "Forester", "XV", "Crosstrek", "Levorg", "BRZ", "WRX", "Tribeca", "Solterra", "Trezia", "Vivio", "SVX"]
+}
