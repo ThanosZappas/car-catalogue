@@ -1,0 +1,19 @@
+.gradle/
+.kotlin/
+build/
+/app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+keystore.properties
+*.jks
+# Python pipeline: caches, raw downloads and virtualenv stay local
+tools/.venv/
+tools/cache/
+tools/raw/
+__pycache__/
+*.pyc

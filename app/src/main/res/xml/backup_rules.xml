@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Back up only the user's own data (lists, settings). The catalogue is rebuilt from the APK. -->
+<full-backup-content>
+    <include domain="database" path="user.db" />
+    <include domain="sharedpref" path="." />
+    <include domain="file" path="datastore/" />
+</full-backup-content>

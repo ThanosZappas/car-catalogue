@@ -1,0 +1,8 @@
+{
+  "_comment": "Allowed values for enum-like catalogue columns. Must match the Kotlin enums in app/.../data/catalogue/CatalogueEnums.kt (checked by a unit test).",
+  "fuel": ["PETROL", "DIESEL", "HYBRID", "PLUG_IN_HYBRID", "ELECTRIC", "LPG", "CNG", "HYDROGEN"],
+  "transmission": ["MANUAL", "AUTOMATIC"],
+  "drivetrain": ["FWD", "RWD", "AWD", "FOUR_BY_FOUR"],
+  "body_type": ["HATCHBACK", "SEDAN", "WAGON", "COUPE", "CONVERTIBLE", "SUV", "MPV", "VAN", "PICKUP"],
+  "edition_kind": ["TRIM", "EDITION"]
+}

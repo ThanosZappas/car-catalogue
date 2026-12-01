@@ -1,0 +1,105 @@
+package gr.car_catalogue.ui.settings
+
+import android.os.Build
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.ArrowBack
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import gr.car_catalogue.BuildConfig
+import gr.car_catalogue.R
+import gr.car_catalogue.data.settings.Settings
+import gr.car_catalogue.data.settings.ThemeMode
+import gr.car_catalogue.ui.LocalAppContainer
+import kotlinx.coroutines.launch
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun SettingsScreen(onBack: () -> Unit) {
+    val container = LocalAppContainer.current
+    val repo = container.settings
+    val settings by repo.settings.collectAsStateWithLifecycle(Settings())
+    val scope = rememberCoroutineScope()
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(stringResource(R.string.settings_title)) },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Outlined.ArrowBack, stringResource(R.string.action_back))
+                    }
+                },
+            )
+        },
+    ) { inner ->
+        Column(Modifier.fillMaxSize().padding(inner).verticalScroll(rememberScrollState())) {
+            SectionTitle(stringResource(R.string.settings_theme))
+            Column(Modifier.selectableGroup()) {
+                listOf(
+                    ThemeMode.SYSTEM to R.string.theme_system,
+                    ThemeMode.LIGHT to R.string.theme_light,
+                    ThemeMode.DARK to R.string.theme_dark,
+                ).forEach { (mode, label) ->
+                    ListItem(
+                        headlineContent = { Text(stringResource(label)) },
+                        leadingContent = { RadioButton(selected = settings.themeMode == mode, onClick = null) },
+                        modifier = Modifier.selectable(
+                            selected = settings.themeMode == mode,
+                            role = Role.RadioButton,
+                            onClick = { scope.launch { repo.setThemeMode(mode) } },
+                        ),
+                    )
+                }
+            }
+            val dynamicSupported = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+            ListItem(
+                headlineContent = { Text(stringResource(R.string.settings_dynamic_color)) },
+                supportingContent = { Text(stringResource(R.string.settings_dynamic_color_desc)) },
+                trailingContent = { Switch(checked = settings.dynamicColor, onCheckedChange = null, enabled = dynamicSupported) },
+                modifier = Modifier.toggleable(
+                    value = settings.dynamicColor,
+                    enabled = dynamicSupported,
+                    role = Role.Switch,
+                    onValueChange = { scope.launch { repo.setDynamicColor(it) } },
+                ),
+            )
+            SectionTitle(stringResource(R.string.settings_about))
+            ListItem(headlineContent = { Text(stringResource(R.string.settings_app_version, BuildConfig.VERSION_NAME)) })
+            ListItem(headlineContent = { Text(stringResource(R.string.settings_data_version, container.catalogueInfo.dataVersion)) })
+        }
+    }
+}
+
+@Composable
+private fun SectionTitle(text: String) {
+    Text(
+        text,
+        style = MaterialTheme.typography.labelLarge,
+        color = MaterialTheme.colorScheme.primary,
+        modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 20.dp, bottom = 4.dp),
+    )
+}

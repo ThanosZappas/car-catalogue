@@ -1,0 +1,379 @@
+{
+  "_comment": "Greek annual road tax (telos kykloforias) for private passenger cars. Every number carries the id of its source. Never add a value without a source. Bump 'version' whenever a value changes.",
+  "formatVersion": 1,
+  "id": "gr-road-tax",
+  "version": "2026.11.03",
+  "currency": "EUR",
+  "sources": [
+    {
+      "id": "aade-en",
+      "title": "AADE: Registration fees - Immobility of vehicles (EN)",
+      "url": "https://www.aade.gr/en/greeks-abroad-non-residents/private-passenger-vehicles/registration-fees-immobility-vehicles",
+      "read": "2026-11-03",
+      "rechecked": "2026-12-01"
+    },
+    {
+      "id": "aade-el",
+      "title": "AADE: Teli kykloforias - akinisia ochimaton (EL)",
+      "url": "https://www.aade.gr/omogeneis-katoikoi-exoterikoy/ihe-ohimata/teli-kykloforias-akinisia-ohimaton",
+      "read": "2026-11-03"
+    }
+  ],
+  "co2From": "2010-11",
+  "policy": {
+    "_comment": "App choices, not law. cutoffYearMethod: how cars whose registration year is the CO2 cutoff year (2010) are estimated without a registration month. 'CC' = by engine size, flagged (Kostas, M0). commercialBodyTypes: taxed as trucks (by weight), not covered here.",
+    "cutoffYearMethod": "CC",
+    "commercialBodyTypes": [
+      "PICKUP"
+    ],
+    "minYear": 1950,
+    "maxCo2": 1000
+  },
+  "ccTables": [
+    {
+      "id": "cc_up_to_2000",
+      "from": null,
+      "to": "2000-12",
+      "bands": [
+        {
+          "minCc": 0,
+          "maxCc": 300,
+          "eur": 22,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 301,
+          "maxCc": 785,
+          "eur": 55,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 786,
+          "maxCc": 1071,
+          "eur": 120,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1072,
+          "maxCc": 1357,
+          "eur": 135,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1358,
+          "maxCc": 1548,
+          "eur": 225,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1549,
+          "maxCc": 1738,
+          "eur": 250,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1739,
+          "maxCc": 1928,
+          "eur": 280,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1929,
+          "maxCc": 2357,
+          "eur": 615,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 2358,
+          "maxCc": 3000,
+          "eur": 820,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 3001,
+          "maxCc": 4000,
+          "eur": 1025,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 4001,
+          "maxCc": null,
+          "eur": 1230,
+          "source": "aade-en"
+        }
+      ]
+    },
+    {
+      "id": "cc_2001_2005",
+      "from": "2001-01",
+      "to": "2005-12",
+      "bands": [
+        {
+          "minCc": 0,
+          "maxCc": 300,
+          "eur": 22,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 301,
+          "maxCc": 785,
+          "eur": 55,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 786,
+          "maxCc": 1071,
+          "eur": 120,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1072,
+          "maxCc": 1357,
+          "eur": 135,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1358,
+          "maxCc": 1548,
+          "eur": 240,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1549,
+          "maxCc": 1738,
+          "eur": 265,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1739,
+          "maxCc": 1928,
+          "eur": 300,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1929,
+          "maxCc": 2357,
+          "eur": 630,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 2358,
+          "maxCc": 3000,
+          "eur": 840,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 3001,
+          "maxCc": 4000,
+          "eur": 1050,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 4001,
+          "maxCc": null,
+          "eur": 1260,
+          "source": "aade-en"
+        }
+      ]
+    },
+    {
+      "id": "cc_2006_2010_10",
+      "from": "2006-01",
+      "to": "2010-10",
+      "bands": [
+        {
+          "minCc": 0,
+          "maxCc": 300,
+          "eur": 22,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 301,
+          "maxCc": 785,
+          "eur": 55,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 786,
+          "maxCc": 1071,
+          "eur": 120,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1072,
+          "maxCc": 1357,
+          "eur": 135,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1358,
+          "maxCc": 1548,
+          "eur": 255,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1549,
+          "maxCc": 1738,
+          "eur": 280,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1739,
+          "maxCc": 1928,
+          "eur": 320,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 1929,
+          "maxCc": 2357,
+          "eur": 690,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 2358,
+          "maxCc": 3000,
+          "eur": 920,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 3001,
+          "maxCc": 4000,
+          "eur": 1150,
+          "source": "aade-en"
+        },
+        {
+          "minCc": 4001,
+          "maxCc": null,
+          "eur": 1380,
+          "source": "aade-en"
+        }
+      ]
+    }
+  ],
+  "co2Tables": [
+    {
+      "id": "co2_nedc",
+      "cycle": "NEDC",
+      "from": "2010-11",
+      "to": "2020-12",
+      "bands": [
+        {
+          "minG": 0,
+          "maxG": 90,
+          "centsPerGram": 0,
+          "source": "aade-en"
+        },
+        {
+          "minG": 91,
+          "maxG": 100,
+          "centsPerGram": 90,
+          "source": "aade-en"
+        },
+        {
+          "minG": 101,
+          "maxG": 120,
+          "centsPerGram": 98,
+          "source": "aade-en"
+        },
+        {
+          "minG": 121,
+          "maxG": 140,
+          "centsPerGram": 120,
+          "source": "aade-en"
+        },
+        {
+          "minG": 141,
+          "maxG": 160,
+          "centsPerGram": 185,
+          "source": "aade-en"
+        },
+        {
+          "minG": 161,
+          "maxG": 180,
+          "centsPerGram": 245,
+          "source": "aade-en"
+        },
+        {
+          "minG": 181,
+          "maxG": 200,
+          "centsPerGram": 278,
+          "source": "aade-en"
+        },
+        {
+          "minG": 201,
+          "maxG": 250,
+          "centsPerGram": 305,
+          "source": "aade-en"
+        },
+        {
+          "minG": 251,
+          "maxG": null,
+          "centsPerGram": 372,
+          "source": "aade-en"
+        }
+      ]
+    },
+    {
+      "id": "co2_wltp",
+      "cycle": "WLTP",
+      "from": "2021-01",
+      "to": null,
+      "bands": [
+        {
+          "minG": 0,
+          "maxG": 122,
+          "centsPerGram": 0,
+          "source": "aade-en"
+        },
+        {
+          "minG": 123,
+          "maxG": 139,
+          "centsPerGram": 64,
+          "source": "aade-en"
+        },
+        {
+          "minG": 140,
+          "maxG": 166,
+          "centsPerGram": 70,
+          "source": "aade-en"
+        },
+        {
+          "minG": 167,
+          "maxG": 208,
+          "centsPerGram": 85,
+          "source": "aade-en"
+        },
+        {
+          "minG": 209,
+          "maxG": 224,
+          "centsPerGram": 187,
+          "source": "aade-en"
+        },
+        {
+          "minG": 225,
+          "maxG": 240,
+          "centsPerGram": 220,
+          "source": "aade-en"
+        },
+        {
+          "minG": 241,
+          "maxG": 260,
+          "centsPerGram": 250,
+          "source": "aade-en"
+        },
+        {
+          "minG": 261,
+          "maxG": 280,
+          "centsPerGram": 270,
+          "source": "aade-en"
+        },
+        {
+          "minG": 281,
+          "maxG": null,
+          "centsPerGram": 285,
+          "source": "aade-en"
+        }
+      ]
+    }
+  ]
+}

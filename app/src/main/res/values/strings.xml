@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Car Catalogue</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_explore">Explore</string>
+    <string name="nav_brands">Brands</string>
+    <string name="nav_lists">Lists</string>
+    <string name="nav_compare">Compare</string>
+
+    <!-- Explore / home -->
+    <string name="home_headline">Every variant,\n1990 to 2026.</string>
+    <string name="search_hint">Model, engine, generation…</string>
+    <string name="action_filters">Filters</string>
+    <string name="action_settings">Settings</string>
+    <string name="section_brands">Brands</string>
+    <string name="see_all">See all</string>
+
+    <!-- Brands -->
+    <string name="brands_title">Brands</string>
+    <string name="brand_logo_cd">%1$s logo</string>
+
+    <!-- Empty states -->
+    <string name="lists_empty_title">No lists yet</string>
+    <string name="lists_empty_body">Save cars to Favourites or make your own lists. They stay on this phone.</string>
+    <string name="compare_empty_title">Pick two cars</string>
+    <string name="compare_empty_body">Open any car and tap Compare to add it here.</string>
+    <string name="coming_soon">Coming in a later milestone.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Use wallpaper colours</string>
+    <string name="settings_dynamic_color_desc">Android 12 and later. Off keeps the Car Catalogue palette.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_data_version">Catalogue data: %1$s</string>
+    <string name="settings_app_version">App version: %1$s</string>
+    <string name="action_back">Back</string>
+    <!-- Catalogue values -->
+    <string name="fuel_petrol">Petrol</string>
+    <string name="fuel_diesel">Diesel</string>
+    <string name="fuel_hybrid">Hybrid</string>
+    <string name="fuel_phev">Plug-in hybrid</string>
+    <string name="fuel_electric">Electric</string>
+    <string name="fuel_lpg">LPG</string>
+    <string name="fuel_cng">CNG</string>
+    <string name="fuel_hydrogen">Hydrogen</string>
+    <string name="trans_manual">Manual</string>
+    <string name="trans_automatic">Automatic</string>
+    <string name="drive_fwd">FWD</string>
+    <string name="drive_rwd">RWD</string>
+    <string name="drive_awd">AWD</string>
+    <string name="drive_4x4">4x4</string>
+    <string name="body_hatchback">Hatchback</string>
+    <string name="body_sedan">Sedan</string>
+    <string name="body_wagon">Wagon</string>
+    <string name="body_coupe">Coupe</string>
+    <string name="body_convertible">Convertible</string>
+    <string name="body_suv">SUV</string>
+    <string name="body_mpv">MPV</string>
+    <string name="body_van">Van</string>
+    <string name="body_pickup">Pickup</string>
+</resources>

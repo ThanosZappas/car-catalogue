@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Catalogue: three mockup directions</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Roboto,Inter,"Segoe UI",system-ui,sans-serif;background:#e9ebef;color:#1b1c1f;padding:28px 28px 60px}
+header.page{max-width:1100px;margin-bottom:28px}
+header.page h1{font-size:26px;margin-bottom:6px}
+header.page p{font-size:14px;color:#444;line-height:1.5;max-width:900px}
+.dir{margin-bottom:44px}
+.dir h2{font-size:21px;display:flex;align-items:baseline;gap:10px}
+.dir h2 .tag{font-size:12px;font-weight:600;background:#1b1c1f;color:#fff;border-radius:6px;padding:2px 8px}
+.dir .pitch{font-size:14px;color:#333;margin:6px 0 4px;max-width:960px;line-height:1.5}
+.dir .pc{font-size:13px;color:#555;max-width:960px;line-height:1.5}
+.dir .pc b{color:#1b1c1f}
+.strip{display:flex;gap:26px;overflow-x:auto;padding:18px 10px 18px}
+.shot{flex:0 0 auto;text-align:center}
+.shot .cap{font-size:13px;color:#444;margin-top:12px;font-weight:600}
+.phone{width:288px;height:600px;border-radius:30px;overflow:hidden;position:relative;box-shadow:0 12px 28px rgba(0,0,0,.20),0 0 0 7px #121214;display:flex;flex-direction:column;text-align:left;background:var(--bg);color:var(--text);font-size:12px}
+.sb{height:26px;display:flex;justify-content:space-between;align-items:center;padding:0 18px;font-size:10.5px;font-weight:600;flex:none;color:var(--text)}
+.body{flex:1;overflow:hidden;position:relative}
+.nav{height:58px;display:flex;justify-content:space-around;align-items:center;flex:none;font-size:10px;background:var(--navbg);color:var(--muted);border-top:1px solid var(--line)}
+.nav div{display:flex;flex-direction:column;align-items:center;gap:3px}
+.nav .ic{width:46px;height:26px;border-radius:13px;display:flex;align-items:center;justify-content:center}
+.nav .on{color:var(--text);font-weight:600}
+.nav .on .ic{background:var(--pc);color:var(--onpc)}
+svg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+svg.s{width:14px;height:14px}
+.appbar{display:flex;align-items:center;gap:10px;padding:6px 14px;height:46px}
+.appbar .t{font-size:17px;font-weight:600;flex:1}
+.muted{color:var(--muted)}
+.sm{font-size:10.5px}
+.logo{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;background:var(--surf2);color:var(--text);flex:none}
+.chips{display:flex;gap:6px;overflow:hidden;padding:0 14px}
+.chip{border:1px solid var(--line);border-radius:8px;padding:5px 9px;font-size:10.5px;white-space:nowrap;display:flex;align-items:center;gap:4px;color:var(--text)}
+.chip.on{background:var(--pc);border-color:transparent;color:var(--onpc);font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:20px;height:38px;font-weight:600;font-size:12px}
+.btn.fill{background:var(--pri);color:var(--onpri)}
+.btn.tonal{background:var(--pc);color:var(--onpc)}
+.btn.out{border:1px solid var(--line);color:var(--pri)}
+.sect{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--pri);padding:12px 14px 6px}
+.kv{display:flex;justify-content:space-between;padding:7px 14px;border-bottom:1px solid var(--line)}
+.kv span:first-child{color:var(--muted)}
+.kv span:last-child{font-weight:500;font-variant-numeric:tabular-nums}
+.ph{display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.fab{position:absolute;right:14px;bottom:14px;height:48px;border-radius:16px;padding:0 16px;display:flex;align-items:center;gap:8px;background:var(--pc);color:var(--onpc);font-weight:600;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.note{position:absolute;left:10px;right:10px;bottom:8px;font-size:9px;text-align:center;color:var(--muted);opacity:.8}
+
+/* ---------- A: Spec Sheet (light, Material 3 tonal, dense) ---------- */
+.A{--bg:#f7f9ff;--surf:#ffffff;--surf2:#e6ecf7;--pri:#2a5ca8;--onpri:#fff;--pc:#d5e3ff;--onpc:#0b2d5e;--text:#181c22;--muted:#5d6470;--line:#dde3ec;--navbg:#eef2fa;--win:#d9f2e1;--wintext:#155c30}
+.A .search{margin:4px 14px 10px;height:46px;border-radius:23px;background:var(--surf2);display:flex;align-items:center;gap:10px;padding:0 16px;color:var(--muted);font-size:13px}
+.A .search b{color:var(--text);font-weight:500}
+.A .res{display:flex;gap:10px;padding:9px 14px;border-bottom:1px solid var(--line);align-items:center}
+.A .res .mid{flex:1;min-width:0}
+.A .res .nm{font-weight:600;font-size:12.5px}
+.A .res .meta{font-size:10.5px;color:var(--muted);margin-top:2px}
+.A .res .tax{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.A .res .tax small{display:block;font-weight:400;color:var(--muted);font-size:9.5px}
+.A .spec{display:inline-block;background:var(--surf2);border-radius:5px;padding:1px 5px;margin:3px 3px 0 0;font-size:9.5px;color:var(--text)}
+.A .letter{font-size:11px;font-weight:700;color:var(--pri);padding:8px 14px 2px;background:var(--bg)}
+.A .taxcard{margin:10px 14px;border-radius:16px;background:var(--pc);color:var(--onpc);padding:12px 14px}
+.A .taxcard .amt{font-size:24px;font-weight:700}
+.A .cmp{display:grid;grid-template-columns:78px 1fr 1fr;font-size:11px}
+.A .cmp>div{padding:7px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.A .cmp .lab{color:var(--muted);padding-left:14px}
+.A .cmp .w{background:var(--win);color:var(--wintext);font-weight:700}
+.A .cmphead{display:grid;grid-template-columns:78px 1fr 1fr;padding:6px 0}
+.A .cmphead>div{padding:4px 8px}
+.A .ccard{border:1px solid var(--line);border-radius:12px;padding:8px;background:var(--surf);font-size:11px}
+.A .lst{display:flex;align-items:center;gap:12px;padding:11px 14px;border-bottom:1px solid var(--line)}
+.A .lst .ico{width:38px;height:38px;border-radius:12px;background:var(--pc);color:var(--onpc);display:flex;align-items:center;justify-content:center}
+.A .seg{display:flex;margin:2px 14px 8px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.A .seg div{flex:1;text-align:center;padding:6px 0;font-size:11px;border-right:1px solid var(--line)}
+.A .seg div:last-child{border-right:0}
+.A .seg .on{background:var(--pc);color:var(--onpc);font-weight:600}
+
+/* ---------- B: Showroom (dark, visual, card-led) ---------- */
+.B{--bg:#0e0e11;--surf:#18181c;--surf2:#24242a;--pri:#ff8f3f;--onpri:#1b0d00;--pc:#3a2716;--onpc:#ffd2b0;--text:#f2f2f5;--muted:#9a9aa5;--line:#2c2c33;--navbg:#141418}
+.B .hero{padding:14px 16px 16px;background:radial-gradient(120% 90% at 85% 0%,#4b2a12 0%,#0e0e11 65%)}
+.B .hero h3{font-size:22px;font-weight:700;line-height:1.15;margin:6px 0 12px}
+.B .pill{height:46px;border-radius:23px;background:#ffffff14;border:1px solid #ffffff22;display:flex;align-items:center;gap:10px;padding:0 6px 0 16px;color:var(--muted);font-size:12.5px}
+.B .pill .f{margin-left:auto;width:34px;height:34px;border-radius:17px;background:var(--pri);color:var(--onpri);display:flex;align-items:center;justify-content:center}
+.B .carousel{display:flex;gap:12px;padding:4px 16px 10px;overflow:hidden}
+.B .carousel .logo{width:46px;height:46px;background:var(--surf2);font-size:12px}
+.B .carousel .lb{font-size:9.5px;color:var(--muted);text-align:center;margin-top:4px}
+.B .h{font-size:14px;font-weight:700;padding:8px 16px 8px;display:flex;justify-content:space-between}
+.B .h span{font-size:11px;color:var(--pri);font-weight:600}
+.B .sil{background:linear-gradient(160deg,#2d2d35,#17171b);color:#55555f}
+.B .sheet{position:absolute;left:0;right:0;bottom:0;height:62%;background:var(--surf);border-radius:24px 24px 0 0;padding:10px 16px 14px;box-shadow:0 -8px 24px rgba(0,0,0,.5)}
+.B .grab{width:36px;height:4px;border-radius:2px;background:#ffffff33;margin:0 auto 10px}
+.B .slider{height:4px;border-radius:2px;background:var(--surf2);position:relative;margin:14px 6px 6px}
+.B .slider i{position:absolute;top:0;height:4px;background:var(--pri);border-radius:2px}
+.B .slider b{position:absolute;top:-6px;width:16px;height:16px;border-radius:50%;background:var(--pri);border:3px solid var(--surf)}
+.B .lbl{display:flex;justify-content:space-between;font-size:11px;margin-top:10px}
+.B .lbl span:last-child{color:var(--pri);font-weight:600}
+.B .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px}
+.B .mcard{border-radius:16px;overflow:hidden;background:var(--surf)}
+.B .mcard .ph{height:72px}
+.B .mcard .tx{padding:7px 9px 9px}
+.B .mcard .tx b{display:block;font-size:12px}
+.B .tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 14px 6px}
+.B .tile{background:var(--surf);border-radius:14px;padding:10px 12px}
+.B .tile .v{font-size:20px;font-weight:700}
+.B .tile .v small{font-size:11px;font-weight:500;color:var(--muted)}
+.B .tile.acc{background:var(--pc);color:var(--onpc)}
+.B .tile.acc .v small{color:var(--onpc)}
+.B .bar2{padding:8px 14px}
+.B .bar2 .top{display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);margin-bottom:5px}
+.B .bar2 .bars{display:flex;gap:4px;align-items:center}
+.B .bar2 .bars i{height:8px;border-radius:4px;background:#44444d}
+.B .bar2 .bars i.w{background:var(--pri)}
+.B .bar2 .vals{display:flex;justify-content:space-between;font-size:12px;font-weight:600;margin-top:4px}
+.B .bar2 .vals .w{color:var(--pri)}
+.B .coll{margin:0 14px 12px;border-radius:18px;background:var(--surf);overflow:hidden;display:flex}
+.B .coll .mosaic{width:96px;display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.B .coll .mosaic div{height:41px}
+.B .coll .tx{padding:12px;flex:1}
+
+/* ---------- C: Timeline (paper, editorial, generation-centric) ---------- */
+.C{--bg:#fbfaf6;--surf:#ffffff;--surf2:#efede6;--pri:#0e6b63;--onpri:#fff;--pc:#d3ece7;--onpc:#073f3a;--text:#1f1e1b;--muted:#6d6a62;--line:#e4e1d8;--navbg:#f4f2ec}
+.C .serif{font-family:Georgia,"Noto Serif",serif}
+.C .cmd{margin:6px 14px 0;border-radius:14px;background:var(--surf);border:1.5px solid var(--pri);box-shadow:0 6px 18px rgba(14,107,99,.12);overflow:hidden}
+.C .cmd .in{display:flex;align-items:center;gap:8px;padding:11px 12px;font-size:13px;border-bottom:1px solid var(--line)}
+.C .cmd .grp{font-size:9.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding:8px 12px 3px}
+.C .cmd .sug{display:flex;justify-content:space-between;padding:6px 12px;font-size:11.5px}
+.C .cmd .sug.hl{background:var(--pc)}
+.C .cmd .sug span:last-child{color:var(--muted);font-size:10.5px}
+.C .yr{margin:14px 14px 0;padding:12px;border-radius:14px;background:var(--surf2)}
+.C .yr .big{font-size:30px;font-weight:700;color:var(--pri)}
+.C .ticks{display:flex;justify-content:space-between;font-size:9px;color:var(--muted);margin-top:4px}
+.C .track{height:26px;position:relative;margin-top:6px;background:repeating-linear-gradient(90deg,#cfcbc0 0 1px,transparent 1px 7.4px);border-radius:3px}
+.C .track b{position:absolute;top:-3px;width:3px;height:32px;background:var(--pri);border-radius:2px}
+.C .tl{padding:6px 14px 4px}
+.C .tl .nm{display:flex;justify-content:space-between;font-size:12.5px;font-weight:600;margin-bottom:4px}
+.C .tl .nm span{font-weight:400;font-size:10px;color:var(--muted)}
+.C .lane{position:relative;height:20px;background:var(--surf2);border-radius:5px}
+.C .lane i{position:absolute;top:2px;height:16px;border-radius:4px;background:#b9dcd5;font-size:8.5px;font-style:normal;color:var(--onpc);display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;border-right:2px solid var(--bg)}
+.C .lane i.cur{background:var(--pri);color:#fff}
+.C .axis{display:flex;justify-content:space-between;font-size:9px;color:var(--muted);padding:2px 14px 0}
+.C .stepper{display:flex;align-items:center;justify-content:space-between;margin:10px 14px;border:1px solid var(--line);border-radius:12px;padding:6px 10px;background:var(--surf)}
+.C .stepper b{font-size:16px}
+.C .card{margin:0 14px 10px;border-radius:14px;background:var(--surf);border:1px solid var(--line);overflow:hidden}
+.C .card .hd{font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--pri);padding:9px 12px 3px}
+.C .card .kv{padding:6px 12px}
+.C .card .kv:last-child{border-bottom:0}
+.C sup{color:var(--pri);font-size:8px;margin-left:2px}
+.C .tabs{display:flex;border-bottom:1px solid var(--line);margin:0 14px}
+.C .tabs div{flex:1;text-align:center;padding:9px 0;font-weight:600;color:var(--muted)}
+.C .tabs .on{color:var(--pri);box-shadow:inset 0 -3px 0 var(--pri)}
+.C .lrow{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.C .drag{color:#bdb8ab;letter-spacing:-2px;font-size:13px}
+.C .ctable{display:grid;grid-template-columns:1fr 1fr 58px;font-size:11px}
+.C .ctable>div{padding:7px 10px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.C .ctable .lab{grid-column:1 / span 3;padding:7px 14px 0;border:0;font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.C .up{color:#1d7a3a;font-weight:700}
+.C .dn{color:#b3261e;font-weight:700}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="cmp" viewBox="0 0 24 24"><path d="M7 4v16M4 7l3-3 3 3M17 20V4M14 17l3 3 3-3"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+  <symbol id="tune" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="more" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r=".9"/><circle cx="12" cy="12" r=".9"/><circle cx="12" cy="18.5" r=".9"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8v.2"/></symbol>
+  <symbol id="car" viewBox="0 0 64 28"><path d="M4 21v-5l6-2 8-8h20l10 8 9 2 3 3v2h-5M14 21h33M4 21h3"/><circle cx="10.5" cy="21" r="4"/><circle cx="50.5" cy="21" r="4"/><path d="M20 14h28M31 6v8"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+</svg>
+
+<header class="page">
+  <h1>Car Catalogue: three mockup directions</h1>
+  <p>Five main screens per direction: Home/search, Brand browse, Car detail, Compare, Lists. Every direction supports light and dark mode and Android dynamic colour (the palette follows the wallpaper); each is shown here in one mode with a sample palette. Brand logos are placeholders until M8, and car photos are placeholders until M9. <b>All car figures here are illustrative, not catalogue data.</b> Reply with A, B or C, or a mix (for example "A, with C's timeline for brand browse").</p>
+</header>
+
+<!-- =================================================================== A -->
+<section class="dir">
+  <h2><span class="tag">A</span> Spec Sheet</h2>
+  <p class="pitch">Data-first and dense, like a well-made reference tool. Search and filter chips stay on top, results are compact rows with the key specs and the tax visible without opening anything. Compare is a clean table with the better value tinted green.</p>
+  <p class="pc"><b>Good:</b> fastest to scan, looks complete with no photos at all (we ship without photos first), easiest to make accessible, standard Material 3 so it feels native. <b>Less good:</b> the least "wow"; it relies on typography and spacing to feel premium.</p>
+  <div class="strip">
+
+    <!-- A1 Home / search -->
+    <div class="shot"><div class="phone A">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><span class="t">Car Catalogue</span><svg class="i"><use href="#more"/></svg></div>
+        <div class="search"><svg class="i"><use href="#search"/></svg><b>corolla hybrid</b></div>
+        <div class="chips">
+          <div class="chip on"><svg class="i s"><use href="#tune"/></svg>Filters · 2</div>
+          <div class="chip on">Toyota</div><div class="chip on">2015–2026</div><div class="chip">Fuel</div><div class="chip">Gearbox</div><div class="chip">Body</div>
+        </div>
+        <div class="sm muted" style="padding:10px 14px 4px">37 variants · sorted by newest</div>
+        <div class="res"><div class="logo">T</div><div class="mid"><div class="nm">Corolla 1.8 Hybrid</div><div class="meta">E210 · 2019–2026 · Hatchback</div><span class="spec">1798 cc</span><span class="spec">122 hp</span><span class="spec">Auto</span><span class="spec">FWD</span></div><div class="tax">€0<small>tax/yr*</small></div></div>
+        <div class="res"><div class="logo">T</div><div class="mid"><div class="nm">Corolla 2.0 Hybrid</div><div class="meta">E210 · 2019–2026 · Hatchback</div><span class="spec">1987 cc</span><span class="spec">184 hp</span><span class="spec">Auto</span><span class="spec">FWD</span></div><div class="tax">€0<small>tax/yr*</small></div></div>
+        <div class="res"><div class="logo">T</div><div class="mid"><div class="nm">Corolla 1.8 Hybrid TS</div><div class="meta">E210 · 2019–2026 · Wagon</div><span class="spec">1798 cc</span><span class="spec">122 hp</span><span class="spec">Auto</span><span class="spec">FWD</span></div><div class="tax">€0<small>tax/yr*</small></div></div>
+        <div class="res"><div class="logo">T</div><div class="mid"><div class="nm">Corolla Cross 2.0 Hybrid AWD-i</div><div class="meta">XG10 · 2022–2026 · SUV</div><span class="spec">1987 cc</span><span class="spec">197 hp</span><span class="spec">Auto</span><span class="spec">AWD</span></div><div class="tax">€124<small>tax/yr*</small></div></div>
+        <div class="res"><div class="logo">T</div><div class="mid"><div class="nm">Auris 1.8 Hybrid</div><div class="meta">E180 · 2012–2018 · Hatchback</div><span class="spec">1798 cc</span><span class="spec">136 hp</span><span class="spec">Auto</span></div><div class="tax">€0<small>tax/yr*</small></div></div>
+      </div>
+      <div class="nav"><div class="on"><span class="ic"><svg class="i"><use href="#search"/></svg></span>Search</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Lists</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Home / search + results</div></div>
+
+    <!-- A2 Brand browse -->
+    <div class="shot"><div class="phone A">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><svg class="i"><use href="#back"/></svg><div class="logo" style="width:30px;height:30px">T</div><span class="t">Toyota</span><svg class="i"><use href="#search"/></svg></div>
+        <div class="sm muted" style="padding:0 14px 8px">58 models · 1990–2026</div>
+        <div class="seg"><div class="on">All</div><div>On sale</div><div>Past</div></div>
+        <div class="letter">A</div>
+        <div class="res"><div class="mid"><div class="nm">Auris</div><div class="meta">2006–2018 · 3 generations · 41 variants</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="res"><div class="mid"><div class="nm">Avensis</div><div class="meta">1997–2018 · 3 generations · 64 variants</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="res"><div class="mid"><div class="nm">Aygo / Aygo X</div><div class="meta">2005–2026 · 3 generations · 12 variants</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="letter">C</div>
+        <div class="res"><div class="mid"><div class="nm">C-HR</div><div class="meta">2016–2026 · 2 generations · 14 variants</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="res"><div class="mid"><div class="nm">Camry</div><div class="meta">1990–2004, 2019–2026 · 5 generations</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="res"><div class="mid"><div class="nm">Celica</div><div class="meta">1990–2006 · 3 generations · 18 variants</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="res"><div class="mid"><div class="nm">Corolla</div><div class="meta">1990–2026 · 7 generations · 133 variants</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Search</div><div class="on"><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Lists</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Brand browse (A–Z models)</div></div>
+
+    <!-- A3 Detail -->
+    <div class="shot"><div class="phone A">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><svg class="i"><use href="#back"/></svg><span class="t"></span><svg class="i"><use href="#heart"/></svg><svg class="i"><use href="#cmp"/></svg></div>
+        <div class="ph" style="height:92px;margin:0 14px;border-radius:16px;background:var(--surf2)"><svg class="i" viewBox="0 0 64 28" style="width:110px;height:48px;stroke-width:1.4"><use href="#car"/></svg></div>
+        <div style="padding:10px 14px 0"><div style="font-size:17px;font-weight:700">Corolla 1.8 Hybrid</div><div class="muted sm">Toyota · E210 · Hatchback · 2019–2026</div></div>
+        <div class="taxcard">
+          <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="sm" style="font-weight:600">Road tax, 2023 registration</span><span class="sm">estimate</span></div>
+          <div class="amt">€0 <span style="font-size:12px;font-weight:500">per year</span></div>
+          <div class="sm">WLTP 101 g/km · band 0–122 g/km × €0.00 · AADE</div>
+        </div>
+        <div class="sect">Engine</div>
+        <div class="kv"><span>Capacity</span><span>1798 cc</span></div>
+        <div class="kv"><span>Fuel</span><span>Petrol hybrid</span></div>
+        <div class="kv"><span>Power</span><span>122 hp</span></div>
+        <div class="sect">Drivetrain</div>
+        <div class="kv"><span>Gearbox</span><span>Automatic (e-CVT)</span></div>
+        <div class="kv"><span>Drive</span><span>FWD</span></div>
+      </div>
+      <div style="display:flex;gap:8px;padding:8px 14px 12px;background:var(--bg);border-top:1px solid var(--line)"><div class="btn fill" style="flex:1"><svg class="i s"><use href="#ext"/></svg>Find used on car.gr</div></div>
+    </div><div class="cap">Car detail (specs + tax)</div></div>
+
+    <!-- A4 Compare -->
+    <div class="shot"><div class="phone A">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><span class="t">Compare</span><svg class="i"><use href="#cmp"/></svg></div>
+        <div class="cmphead"><div></div>
+          <div><div class="ccard"><b>Corolla 1.8 Hybrid</b><div class="muted sm">2023 · E210</div></div></div>
+          <div><div class="ccard"><b>Civic 2.0 e:HEV</b><div class="muted sm">2023 · FL</div></div></div>
+        </div>
+        <div class="cmp">
+          <div class="lab">Engine</div><div>1798 cc</div><div>1993 cc</div>
+          <div class="lab">Power</div><div>122 hp</div><div class="w">184 hp ✓</div>
+          <div class="lab">Gearbox</div><div>Auto</div><div>Auto</div>
+          <div class="lab">Drive</div><div>FWD</div><div>FWD</div>
+          <div class="lab">CO₂ WLTP</div><div class="w">101 g ✓</div><div>108 g</div>
+          <div class="lab">l/100 km</div><div class="w">4.5 ✓</div><div>4.7</div>
+          <div class="lab">Weight</div><div class="w">1380 kg ✓</div><div>1460 kg</div>
+          <div class="lab">Road tax</div><div>€0</div><div>€0</div>
+          <div class="lab">Body</div><div>Hatchback</div><div>Hatchback</div>
+        </div>
+        <div class="sm muted" style="padding:10px 14px">Green = better value. Engine size, gearbox, drive and body are not ranked.</div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Search</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Lists</div><div class="on"><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Compare (two cars)</div></div>
+
+    <!-- A5 Lists -->
+    <div class="shot"><div class="phone A">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><span class="t">Lists</span><svg class="i"><use href="#share"/></svg><svg class="i"><use href="#more"/></svg></div>
+        <div class="lst"><div class="ico"><svg class="i"><use href="#heart"/></svg></div><div style="flex:1"><b>Favourites</b><div class="muted sm">12 cars</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="lst"><div class="ico" style="background:var(--surf2);color:var(--text)"><svg class="i"><use href="#list"/></svg></div><div style="flex:1"><b>Family SUVs</b><div class="muted sm">4 cars · edited today</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="lst"><div class="ico" style="background:var(--surf2);color:var(--text)"><svg class="i"><use href="#list"/></svg></div><div style="flex:1"><b>First car shortlist</b><div class="muted sm">6 cars · edited 3 days ago</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="lst"><div class="ico" style="background:var(--surf2);color:var(--text)"><svg class="i"><use href="#list"/></svg></div><div style="flex:1"><b>90s classics</b><div class="muted sm">9 cars · edited last month</div></div><svg class="i muted"><use href="#chev"/></svg></div>
+        <div class="sm muted" style="padding:14px">Export or import lists as a JSON file from the share icon.</div>
+        <div class="fab"><svg class="i"><use href="#plus"/></svg>New list</div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Search</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div class="on"><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Lists</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Lists + favourites</div></div>
+
+  </div>
+</section>
+
+<!-- =================================================================== B -->
+<section class="dir">
+  <h2><span class="tag">B</span> Showroom</h2>
+  <p class="pitch">Visual and card-led, dark-first like a car configurator. A hero search, a brand carousel and big cards. Detail opens on a full-width image with four big number tiles. Filters live in a bottom sheet with range sliders. Compare uses paired bars.</p>
+  <p class="pc"><b>Good:</b> the most "premium" first impression, great once photos arrive. <b>Less good:</b> looks empty with placeholders until M9 and for cars with no photo; fewer results per screen, so scanning 30+ variants of one model is slower.</p>
+  <div class="strip">
+
+    <!-- B1 Home with filter sheet -->
+    <div class="shot"><div class="phone B">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="hero">
+          <div class="sm muted">Car Catalogue</div>
+          <h3>Every variant,<br>1990 to 2026.</h3>
+          <div class="pill"><svg class="i"><use href="#search"/></svg>Model, engine, generation…<div class="f"><svg class="i"><use href="#tune"/></svg></div></div>
+        </div>
+        <div class="carousel">
+          <div><div class="logo">T</div><div class="lb">Toyota</div></div><div><div class="logo">L</div><div class="lb">Lexus</div></div><div><div class="logo">H</div><div class="lb">Honda</div></div><div><div class="logo">N</div><div class="lb">Nissan</div></div><div><div class="logo">Mz</div><div class="lb">Mazda</div></div>
+        </div>
+        <div class="sheet">
+          <div class="grab"></div>
+          <div style="display:flex;justify-content:space-between;font-weight:700;font-size:14px"><span>Filters</span><span style="color:var(--pri);font-size:11px">Reset</span></div>
+          <div class="lbl"><span>Year</span><span>2005 – 2026</span></div>
+          <div class="slider"><i style="left:42%;right:0"></i><b style="left:40%"></b><b style="left:94%"></b></div>
+          <div class="lbl"><span>Power</span><span>100 – 200 hp</span></div>
+          <div class="slider"><i style="left:15%;right:45%"></i><b style="left:13%"></b><b style="left:53%"></b></div>
+          <div class="lbl" style="margin-bottom:6px"><span>Fuel</span><span></span></div>
+          <div class="chips" style="padding:0"><div class="chip on">Petrol</div><div class="chip on">Hybrid</div><div class="chip">Diesel</div><div class="chip">EV</div></div>
+          <div class="lbl" style="margin-bottom:6px"><span>Gearbox</span><span></span></div>
+          <div class="chips" style="padding:0"><div class="chip">Any</div><div class="chip on">Automatic</div><div class="chip">Manual</div></div>
+          <div class="btn fill" style="margin-top:14px">Show 1,284 variants</div>
+        </div>
+      </div>
+      <div class="nav"><div class="on"><span class="ic"><svg class="i"><use href="#search"/></svg></span>Explore</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Garage</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Home + filter sheet</div></div>
+
+    <!-- B2 Brand browse -->
+    <div class="shot"><div class="phone B">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div style="padding:6px 16px 12px;background:radial-gradient(120% 100% at 90% 0%,#3d2410 0%,#0e0e11 70%)">
+          <svg class="i"><use href="#back"/></svg>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:10px"><div class="logo" style="width:52px;height:52px;font-size:15px">T</div><div><div style="font-size:20px;font-weight:700">Toyota</div><div class="muted sm">58 models · 1,240 variants</div></div></div>
+        </div>
+        <div class="chips" style="padding:0 14px 10px"><div class="chip on">All</div><div class="chip">SUV</div><div class="chip">Hatchback</div><div class="chip">Sedan</div><div class="chip">Wagon</div></div>
+        <div class="grid2">
+          <div class="mcard"><div class="ph sil"><svg class="i" viewBox="0 0 64 28" style="width:80px;height:34px;stroke-width:1.4"><use href="#car"/></svg></div><div class="tx"><b>Corolla</b><span class="muted sm">1990–2026</span></div></div>
+          <div class="mcard"><div class="ph sil"><svg class="i" viewBox="0 0 64 28" style="width:80px;height:34px;stroke-width:1.4"><use href="#car"/></svg></div><div class="tx"><b>RAV4</b><span class="muted sm">1994–2026</span></div></div>
+          <div class="mcard"><div class="ph sil"><svg class="i" viewBox="0 0 64 28" style="width:80px;height:34px;stroke-width:1.4"><use href="#car"/></svg></div><div class="tx"><b>Yaris</b><span class="muted sm">1999–2026</span></div></div>
+          <div class="mcard"><div class="ph sil"><svg class="i" viewBox="0 0 64 28" style="width:80px;height:34px;stroke-width:1.4"><use href="#car"/></svg></div><div class="tx"><b>Celica</b><span class="muted sm">1990–2006</span></div></div>
+          <div class="mcard"><div class="ph sil"><svg class="i" viewBox="0 0 64 28" style="width:80px;height:34px;stroke-width:1.4"><use href="#car"/></svg></div><div class="tx"><b>Land Cruiser</b><span class="muted sm">1990–2026</span></div></div>
+          <div class="mcard"><div class="ph sil"><svg class="i" viewBox="0 0 64 28" style="width:80px;height:34px;stroke-width:1.4"><use href="#car"/></svg></div><div class="tx"><b>Supra</b><span class="muted sm">1993–2002, 2019–</span></div></div>
+        </div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Explore</div><div class="on"><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Garage</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Brand browse (model cards)</div></div>
+
+    <!-- B3 Detail -->
+    <div class="shot"><div class="phone B">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="ph sil" style="height:170px;position:relative;align-items:flex-end;justify-content:flex-start">
+          <svg class="i" viewBox="0 0 64 28" style="position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:170px;height:74px;stroke-width:1.1"><use href="#car"/></svg>
+          <div style="position:absolute;top:8px;left:12px;right:12px;display:flex;justify-content:space-between;color:var(--text)"><svg class="i"><use href="#back"/></svg><span style="display:flex;gap:14px"><svg class="i"><use href="#heart"/></svg><svg class="i"><use href="#cmp"/></svg></span></div>
+          <div style="padding:0 14px 12px;color:var(--text);position:relative"><div class="sm" style="color:var(--pri);font-weight:700">TOYOTA · E210</div><div style="font-size:20px;font-weight:700">Corolla 1.8 Hybrid</div></div>
+        </div>
+        <div class="chips" style="padding:10px 14px 0"><div class="chip on">2023</div><div class="chip">Hatchback</div><div class="chip">Wagon</div><div class="chip">Sedan</div></div>
+        <div class="tiles">
+          <div class="tile"><div class="muted sm">Power</div><div class="v">122 <small>hp</small></div></div>
+          <div class="tile"><div class="muted sm">Engine</div><div class="v">1798 <small>cc</small></div></div>
+          <div class="tile"><div class="muted sm">CO₂ WLTP</div><div class="v">101 <small>g/km</small></div></div>
+          <div class="tile acc"><div class="sm">Road tax · estimate</div><div class="v">€0 <small>/ yr</small></div></div>
+        </div>
+        <div class="kv"><span>Fuel</span><span>Petrol hybrid</span></div>
+        <div class="kv"><span>Gearbox · Drive</span><span>Auto (e-CVT) · FWD</span></div>
+        <div class="kv"><span>Consumption</span><span>4.5 l/100 km</span></div>
+      </div>
+      <div style="padding:8px 14px 12px;background:var(--bg)"><div class="btn fill"><svg class="i s"><use href="#ext"/></svg>Find used on car.gr</div></div>
+    </div><div class="cap">Car detail (hero + tiles)</div></div>
+
+    <!-- B4 Compare -->
+    <div class="shot"><div class="phone B">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px">
+          <div class="ph sil" style="height:104px;flex-direction:column;gap:4px"><svg class="i" viewBox="0 0 64 28" style="width:84px;height:36px;stroke-width:1.4"><use href="#car"/></svg><b style="color:var(--text);font-size:11px">Corolla 1.8 Hybrid</b></div>
+          <div class="ph sil" style="height:104px;flex-direction:column;gap:4px"><svg class="i" viewBox="0 0 64 28" style="width:84px;height:36px;stroke-width:1.4"><use href="#car"/></svg><b style="color:var(--text);font-size:11px">Civic 2.0 e:HEV</b></div>
+        </div>
+        <div class="bar2"><div class="top"><span>Power</span><span>hp</span></div><div class="bars"><i style="width:40%"></i><i class="w" style="width:60%"></i></div><div class="vals"><span>122</span><span class="w">184</span></div></div>
+        <div class="bar2"><div class="top"><span>CO₂ WLTP (lower is better)</span><span>g/km</span></div><div class="bars"><i class="w" style="width:48%"></i><i style="width:52%"></i></div><div class="vals"><span class="w">101</span><span>108</span></div></div>
+        <div class="bar2"><div class="top"><span>Consumption</span><span>l/100 km</span></div><div class="bars"><i class="w" style="width:49%"></i><i style="width:51%"></i></div><div class="vals"><span class="w">4.5</span><span>4.7</span></div></div>
+        <div class="bar2"><div class="top"><span>Weight</span><span>kg</span></div><div class="bars"><i class="w" style="width:48.6%"></i><i style="width:51.4%"></i></div><div class="vals"><span class="w">1380</span><span>1460</span></div></div>
+        <div class="bar2"><div class="top"><span>Road tax</span><span>€ / yr</span></div><div class="vals"><span>€0</span><span>€0</span></div></div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Explore</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Garage</div><div class="on"><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Compare (paired bars)</div></div>
+
+    <!-- B5 Lists -->
+    <div class="shot"><div class="phone B">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><span class="t" style="font-size:20px">Garage</span><svg class="i"><use href="#share"/></svg></div>
+        <div class="coll"><div class="mosaic"><div class="sil"></div><div class="sil"></div><div class="sil"></div><div class="sil"></div></div><div class="tx"><b style="font-size:14px">Favourites</b><div class="muted sm">12 cars</div><div class="sm" style="color:var(--pri);margin-top:12px">♥ pinned</div></div></div>
+        <div class="coll"><div class="mosaic"><div class="sil"></div><div class="sil"></div><div class="sil"></div><div class="sil"></div></div><div class="tx"><b style="font-size:14px">Family SUVs</b><div class="muted sm">4 cars</div></div></div>
+        <div class="coll"><div class="mosaic"><div class="sil"></div><div class="sil"></div><div class="sil"></div><div class="sil"></div></div><div class="tx"><b style="font-size:14px">First car shortlist</b><div class="muted sm">6 cars</div></div></div>
+        <div class="coll"><div class="mosaic"><div class="sil"></div><div class="sil"></div><div class="sil"></div><div class="sil"></div></div><div class="tx"><b style="font-size:14px">90s classics</b><div class="muted sm">9 cars</div></div></div>
+        <div class="fab" style="background:var(--pri);color:var(--onpri)"><svg class="i"><use href="#plus"/></svg>New list</div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Explore</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div class="on"><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Garage</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Lists ("Garage")</div></div>
+
+  </div>
+</section>
+
+<!-- =================================================================== C -->
+<section class="dir">
+  <h2><span class="tag">C</span> Timeline</h2>
+  <p class="pitch">An encyclopedia feel organised around generations and years. Search is a type-ahead that groups models, generations and variants. Brand browse draws each model's generations on a 1990–2026 timeline. Detail has a year stepper that recalculates the tax, and footnote marks link each value to its source.</p>
+  <p class="pc"><b>Good:</b> makes 36 years of data easy to grasp, shows where each number came from, and the year stepper explains the cc-vs-CO₂ tax switch naturally. <b>Less good:</b> the most custom UI (more build effort), and the timeline needs care on small screens and with TalkBack.</p>
+  <div class="strip">
+
+    <!-- C1 Home -->
+    <div class="shot"><div class="phone C">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><span class="t serif" style="font-size:20px">Car Catalogue</span><svg class="i"><use href="#tune"/></svg></div>
+        <div class="cmd">
+          <div class="in"><svg class="i" style="color:var(--pri)"><use href="#search"/></svg><b>civic</b><span class="muted" style="margin-left:auto;font-size:10px">Esc</span></div>
+          <div class="grp">Model</div>
+          <div class="sug hl"><span><b>Honda Civic</b></span><span>1990–2026 · 9 gens</span></div>
+          <div class="grp">Generations</div>
+          <div class="sug"><span>Civic EK</span><span>1995–2001</span></div>
+          <div class="sug"><span>Civic FK8 Type R</span><span>2017–2022</span></div>
+          <div class="grp">Variants</div>
+          <div class="sug"><span>Civic 1.5 VTEC Turbo</span><span>2017–2021</span></div>
+          <div class="sug"><span>Civic 2.0 e:HEV</span><span>2022–2026</span></div>
+        </div>
+        <div class="yr">
+          <div class="sm muted">Or browse by year</div>
+          <div style="display:flex;align-items:baseline;gap:8px"><span class="big serif">2004</span><span class="muted sm">412 variants on sale</span></div>
+          <div class="track"><b style="left:38.9%"></b></div>
+          <div class="ticks"><span>1990</span><span>2000</span><span>2010</span><span>2020</span><span>2026</span></div>
+        </div>
+      </div>
+      <div class="nav"><div class="on"><span class="ic"><svg class="i"><use href="#search"/></svg></span>Search</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Lists</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Home (type-ahead + year)</div></div>
+
+    <!-- C2 Brand browse timeline -->
+    <div class="shot"><div class="phone C">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><svg class="i"><use href="#back"/></svg><span class="t serif" style="font-size:20px">Toyota</span><svg class="i"><use href="#search"/></svg></div>
+        <div class="axis"><span>1990</span><span>2000</span><span>2010</span><span>2020</span><span>'26</span></div>
+        <div class="tl"><div class="nm">Corolla<span>7 generations</span></div>
+          <div class="lane"><i style="left:0;width:5.6%"></i><i style="left:2.8%;width:16.7%">E100</i><i style="left:19.4%;width:13.9%">E110</i><i style="left:30.6%;width:16.7%">E120</i><i style="left:44.4%;width:19.4%">E150</i><i style="left:63.9%;width:16.7%">E170</i><i class="cur" style="left:80.6%;width:19.4%">E210</i></div></div>
+        <div class="tl"><div class="nm">RAV4<span>5 generations</span></div>
+          <div class="lane"><i style="left:11.1%;width:16.7%">XA10</i><i style="left:27.8%;width:13.9%">XA20</i><i style="left:41.7%;width:19.4%">XA30</i><i style="left:63.9%;width:16.7%">XA40</i><i class="cur" style="left:80.6%;width:19.4%">XA50</i></div></div>
+        <div class="tl"><div class="nm">Yaris<span>4 generations</span></div>
+          <div class="lane"><i style="left:25%;width:16.7%">XP10</i><i style="left:41.7%;width:16.7%">XP90</i><i style="left:58.3%;width:25%">XP130</i><i class="cur" style="left:83.3%;width:16.7%">XP210</i></div></div>
+        <div class="tl"><div class="nm">Celica<span>3 generations</span></div>
+          <div class="lane"><i style="left:0;width:8.3%">T18</i><i style="left:8.3%;width:16.7%">T200</i><i style="left:25%;width:19.4%">T230</i></div></div>
+        <div class="tl"><div class="nm">Supra<span>2 generations</span></div>
+          <div class="lane"><i style="left:8.3%;width:25%">A80</i><i class="cur" style="left:80.6%;width:19.4%">A90</i></div></div>
+        <div class="tl"><div class="nm">Avensis<span>3 generations</span></div>
+          <div class="lane"><i style="left:19.4%;width:13.9%">T22</i><i style="left:33.3%;width:16.7%">T25</i><i style="left:50%;width:27.8%">T27</i></div></div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Search</div><div class="on"><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Lists</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Brand browse (generation timeline)</div></div>
+
+    <!-- C3 Detail -->
+    <div class="shot"><div class="phone C">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><svg class="i"><use href="#back"/></svg><span class="t"></span><svg class="i"><use href="#heart"/></svg><svg class="i"><use href="#cmp"/></svg></div>
+        <div style="padding:0 14px"><div class="sm" style="color:var(--pri);font-weight:700;letter-spacing:.06em">MAZDA · NB</div><div class="serif" style="font-size:20px;font-weight:700">MX-5 1.8</div><div class="muted sm">Convertible · 1998–2005</div></div>
+        <div class="stepper"><svg class="i"><use href="#back"/></svg><div style="text-align:center"><div class="sm muted">Registered in</div><b>2001</b></div><svg class="i"><use href="#chev"/></svg></div>
+        <div class="card" style="background:var(--pc);border-color:transparent">
+          <div class="hd" style="color:var(--onpc)">Road tax · estimate</div>
+          <div style="padding:0 12px 10px;color:var(--onpc)"><span class="serif" style="font-size:24px;font-weight:700">€300</span> / year<div class="sm">By engine size: 1739–1928 cc, 2001–2005 table<sup>1</sup></div></div>
+        </div>
+        <div class="card">
+          <div class="hd">Engine</div>
+          <div class="kv"><span>Capacity</span><span>1839 cc<sup>2</sup></span></div>
+          <div class="kv"><span>Power</span><span>146 hp<sup>2</sup></span></div>
+          <div class="kv"><span>CO₂</span><span class="muted">not found</span></div>
+        </div>
+        <div class="sm muted" style="padding:0 14px">1 AADE tariff · 2 Wikidata Q… · tap a mark for the source</div>
+      </div>
+      <div style="padding:8px 14px 12px;background:var(--bg);border-top:1px solid var(--line)"><div class="btn out"><svg class="i s"><use href="#ext"/></svg>Find used on car.gr</div></div>
+    </div><div class="cap">Car detail (year stepper + sources)</div></div>
+
+    <!-- C4 Compare -->
+    <div class="shot"><div class="phone C">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><span class="t serif" style="font-size:20px">Compare</span><svg class="i"><use href="#cmp"/></svg></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 58px;padding:0 0 6px">
+          <div style="padding:0 10px 0 14px"><b>Corolla 1.8 Hybrid</b><div class="muted sm">2023</div></div>
+          <div style="padding:0 10px"><b>Civic 2.0 e:HEV</b><div class="muted sm">2023</div></div>
+          <div class="muted sm" style="padding-top:2px">Diff</div>
+        </div>
+        <div class="ctable">
+          <div class="lab">Power</div><div style="padding-left:14px">122 hp</div><div>184 hp</div><div class="up">+62</div>
+          <div class="lab">CO₂ WLTP</div><div style="padding-left:14px">101 g/km</div><div>108 g/km</div><div class="dn">+7</div>
+          <div class="lab">Consumption</div><div style="padding-left:14px">4.5 l</div><div>4.7 l</div><div class="dn">+0.2</div>
+          <div class="lab">Weight</div><div style="padding-left:14px">1380 kg</div><div>1460 kg</div><div class="dn">+80</div>
+          <div class="lab">Road tax</div><div style="padding-left:14px">€0</div><div>€0</div><div class="muted">=</div>
+          <div class="lab">Engine</div><div style="padding-left:14px">1798 cc</div><div>1993 cc</div><div class="muted">+195</div>
+        </div>
+        <div class="sm muted" style="padding:10px 14px">Diff is the right car against the left. Green = better, red = worse.</div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Search</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Lists</div><div class="on"><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Compare (with diff column)</div></div>
+
+    <!-- C5 Lists -->
+    <div class="shot"><div class="phone C">
+      <div class="sb"><span>9:41</span><span>▲ ▮</span></div>
+      <div class="body">
+        <div class="appbar"><span class="t serif" style="font-size:20px">Lists</span><svg class="i"><use href="#share"/></svg></div>
+        <div class="tabs"><div>Favourites · 12</div><div class="on">My lists · 3</div></div>
+        <div class="lrow"><span class="drag">⋮⋮</span><div style="flex:1"><b>Family SUVs</b><div class="muted sm">RAV4 2.5 Hybrid, CX-5 2.0, Forester 2.0…</div></div><span class="muted sm">4</span></div>
+        <div class="lrow"><span class="drag">⋮⋮</span><div style="flex:1"><b>First car shortlist</b><div class="muted sm">Yaris 1.0, Swift 1.2, Jazz 1.3…</div></div><span class="muted sm">6</span></div>
+        <div class="lrow"><span class="drag">⋮⋮</span><div style="flex:1"><b>90s classics</b><div class="muted sm">MX-5 1.6 NA, Celica 2.0 GT, 300ZX…</div></div><span class="muted sm">9</span></div>
+        <div style="display:flex;gap:8px;padding:14px"><div class="btn out" style="flex:1"><svg class="i s"><use href="#share"/></svg>Export</div><div class="btn out" style="flex:1">Import</div></div>
+        <div class="fab"><svg class="i"><use href="#plus"/></svg>New list</div>
+      </div>
+      <div class="nav"><div><span class="ic"><svg class="i"><use href="#search"/></svg></span>Search</div><div><span class="ic"><svg class="i"><use href="#grid"/></svg></span>Brands</div><div class="on"><span class="ic"><svg class="i"><use href="#heart"/></svg></span>Lists</div><div><span class="ic"><svg class="i"><use href="#cmp"/></svg></span>Compare</div></div>
+    </div><div class="cap">Lists (tabs, drag to reorder)</div></div>
+
+  </div>
+</section>
+
+</body>
+</html>
