@@ -34,6 +34,8 @@ data class ModelEntity(
     val popularity: Int,
     /** Model name as car.gr spells it, when it differs from [name]. */
     @ColumnInfo(name = "car_gr_name") val carGrName: String?,
+    /** Cover photo (path on the photo host) from the model's most common photo group, if any. */
+    @ColumnInfo(name = "image_path") val imagePath: String?,
 )
 
 @Entity(tableName = "generation", indices = [Index("model_id")])

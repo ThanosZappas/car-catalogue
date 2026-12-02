@@ -12,6 +12,7 @@ data class CarDetail(
     val model: ModelEntity,
     val editions: List<EditionEntity>,
     val sources: List<SourceEntity>,
+    val image: ImageEntity?,
 )
 
 class CatalogueRepository(private val db: CatalogueDatabase) {
@@ -46,7 +47,8 @@ class CatalogueRepository(private val db: CatalogueDatabase) {
         val brand = db.brandDao().get(v.brandId) ?: return null
         val model = dao.model(v.modelId) ?: return null
         val sourceIds = v.sourceIds.split(',').map { it.trim() }.filter { it.isNotEmpty() }
-        return CarDetail(v, brand, model, dao.editionsOfVariant(v.id), dao.sources(sourceIds))
+        val image = v.generationId?.let { dao.imageFor(it, v.bodyType) }
+        return CarDetail(v, brand, model, dao.editionsOfVariant(v.id), dao.sources(sourceIds), image)
     }
 
     suspend fun variants(ids: List<String>): List<VariantEntity> =

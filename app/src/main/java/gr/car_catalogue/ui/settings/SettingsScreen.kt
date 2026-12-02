@@ -23,9 +23,16 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import android.text.format.Formatter
+import coil3.SingletonImageLoader
+import androidx.compose.material3.TextButton
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -86,6 +93,30 @@ fun SettingsScreen(onBack: () -> Unit) {
                     role = Role.Switch,
                     onValueChange = { scope.launch { repo.setDynamicColor(it) } },
                 ),
+            )
+            SectionTitle(stringResource(R.string.settings_photos))
+            ListItem(
+                headlineContent = { Text(stringResource(R.string.settings_photos_download)) },
+                supportingContent = { Text(stringResource(R.string.settings_photos_download_desc)) },
+                trailingContent = { Switch(checked = settings.photosEnabled, onCheckedChange = null) },
+                modifier = Modifier.toggleable(
+                    value = settings.photosEnabled,
+                    role = Role.Switch,
+                    onValueChange = { scope.launch { repo.setPhotosEnabled(it) } },
+                ),
+            )
+            val context = LocalContext.current
+            var cacheBytes by remember { mutableLongStateOf(SingletonImageLoader.get(context).diskCache?.size ?: 0L) }
+            ListItem(
+                headlineContent = { Text(stringResource(R.string.settings_photos_cache, Formatter.formatShortFileSize(context, cacheBytes))) },
+                trailingContent = {
+                    TextButton(onClick = {
+                        val loader = SingletonImageLoader.get(context)
+                        loader.memoryCache?.clear()
+                        loader.diskCache?.clear()
+                        cacheBytes = loader.diskCache?.size ?: 0L
+                    }) { Text(stringResource(R.string.settings_photos_clear)) }
+                },
             )
             SectionTitle(stringResource(R.string.settings_about))
             ListItem(headlineContent = { Text(stringResource(R.string.settings_app_version, BuildConfig.VERSION_NAME)) })

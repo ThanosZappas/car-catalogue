@@ -46,7 +46,10 @@ EXCLUDE = re.compile(
     r"wheel|rim|seat|trunk|boot|steering|taillight|tail light|headlight|head light|crash|wreck|accident|damaged|"
     r"rally|racing|race|\bdtm\b|\bwtcc\b|police|polizei|taxi|ambulance|fire|feuerwehr|modified|tuned|tuning|"
     r"concept|prototype|model car|scale model|\btoy\b|lego|diecast|drawing|blueprint|cutaway|chassis|"
-    r"limousine stretch|hearse|camper|wohnmobil|key|gear ?stick|shifter|display|screen", re.I)
+    r"limousine stretch|hearse|camper|wohnmobil|key|gear ?stick|shifter|display|screen|"
+    r"arri[eè]re|trasera|posteriore|achter|bak|hinten|r[üu]ckansicht|"
+    # Chinese joint-venture and China-market versions are different cars.
+    r"dongfeng|chang'?an|china|chinese|\bgac\b|\bfaw\b|beijing|guangzhou|tianjin|shishi|hainan|zhengzhou", re.I)
 FRONT = re.compile(r"front|frontal|\bfl\b|vorne|3/4|three-quarter", re.I)
 OPEN_LICENCE = re.compile(r"^(cc by|cc-by|cc0|public domain|pd)", re.I)
 
@@ -129,6 +132,20 @@ def search(query: str) -> list[dict]:
     return data.get("query", {}).get("pages", [])
 
 
+SIBLINGS: dict[str, list[str]] = {}
+
+
+def siblings(g: dict) -> list[str]:
+    """Longer model names of the same brand that start with this one ("Yaris Cross" for "Yaris")."""
+    key = g["brand_id"] + "/" + g["model"]
+    if key not in SIBLINGS:
+        cfg = json.loads((ROOT / "tools" / "config" / "models" / f"{g['brand_id']}.json").read_text())
+        mine = norm(g["model"])
+        SIBLINGS[key] = [norm(m["name"]) for m in cfg["models"] if norm(m["name"]).startswith(mine + " ") or
+                         (norm(m["name"]).startswith(mine) and norm(m["name"]) != mine and not norm(m["name"])[len(mine)].isdigit())]
+    return SIBLINGS[key]
+
+
 def score(g: dict, page: dict) -> float | None:
     """None = rejected. Higher is better."""
     title = page["title"][5:]
@@ -147,6 +164,8 @@ def score(g: dict, page: dict) -> float | None:
         names.add(norm(g["model"]).replace(" class", "-class"))
     model_ok = any(n and (re.search(r"\b" + re.escape(n) + r"\b", t)) for n in names)
     if not (brand_ok and model_ok):
+        return None
+    if any(re.search(r"\b" + re.escape(sib) + r"\b", t) for sib in siblings(g)):
         return None
     years = [int(y) for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b", title)]
     if not years or not any(g["year_from"] - 1 <= y <= g["year_to"] + 1 for y in years):

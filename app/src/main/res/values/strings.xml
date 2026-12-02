@@ -202,4 +202,12 @@
     <string name="credits_data">Catalogue data: RDW Open Data, Netherlands (CC0) and Wikipedia (CC BY-SA). Catalogue licence: CC BY-SA 4.0.</string>
     <string name="credits_logos">Brand logos: Wikimedia Commons (public domain files). The logos are trademarks of their owners and are shown only to identify the brands.</string>
     <string name="credits_tax">Road tax tariffs: AADE (Greek Independent Authority for Public Revenue).</string>
+    <string name="photo_cd">Photo of a %1$s %2$s</string>
+    <string name="photo_credit">Photo: %1$s · %2$s · Wikimedia Commons</string>
+    <string name="photo_unknown_author">unknown author</string>
+    <string name="settings_photos">Photos</string>
+    <string name="settings_photos_download">Download car photos</string>
+    <string name="settings_photos_download_desc">Photos are fetched once and kept in a cache of up to 150 MB. Everything else works offline.</string>
+    <string name="settings_photos_cache">Photo cache: %1$s</string>
+    <string name="settings_photos_clear">Clear</string>
 </resources>

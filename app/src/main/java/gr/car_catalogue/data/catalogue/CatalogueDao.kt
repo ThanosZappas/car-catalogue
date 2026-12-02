@@ -30,7 +30,8 @@ interface CatalogueDao {
 
     @Query(
         """SELECT v.id, v.name, v.brand_id, b.name AS brand_name, m.name AS model_name, v.year_from, v.year_to,
-                  v.engine_cc, v.fuel, v.transmission, v.gearbox, v.power_hp, v.drivetrain, v.body_type
+                  v.engine_cc, v.fuel, v.transmission, v.gearbox, v.power_hp, v.drivetrain, v.body_type,
+                  (SELECT i.path FROM image i WHERE i.generation_id = v.generation_id LIMIT 1) AS image_path
            FROM variant v JOIN brand b ON b.id = v.brand_id JOIN model m ON m.id = v.model_id
            WHERE v.model_id = :modelId
            ORDER BY v.year_to DESC, v.year_from DESC, v.popularity DESC"""
@@ -39,7 +40,8 @@ interface CatalogueDao {
 
     @Query(
         """SELECT v.id, v.name, v.brand_id, b.name AS brand_name, m.name AS model_name, v.year_from, v.year_to,
-                  v.engine_cc, v.fuel, v.transmission, v.gearbox, v.power_hp, v.drivetrain, v.body_type
+                  v.engine_cc, v.fuel, v.transmission, v.gearbox, v.power_hp, v.drivetrain, v.body_type,
+                  (SELECT i.path FROM image i WHERE i.generation_id = v.generation_id LIMIT 1) AS image_path
            FROM variant v JOIN brand b ON b.id = v.brand_id JOIN model m ON m.id = v.model_id
            WHERE v.id IN (:ids)"""
     )

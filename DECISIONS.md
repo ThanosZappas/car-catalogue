@@ -164,3 +164,57 @@ Choices made while building Car Catalogue, newest last. "Kostas" = answered by t
 46. **Hybrid power** is labelled "Engine power (combustion engine)", with a note that it is not the
     combined system output (see decision 33).
 47. **No photos yet:** a car outline on a soft gradient stands in everywhere a photo will appear.
+
+## M4: data fill (defaults)
+
+48. **Variants are split by EU type-approval family** (approval number without its revision), so a new
+    generation starts a new variant even when the engine carried over. Exception seen: Toyota kept one
+    approval family for the Aygo 2005–2019.
+49. **EU body code AF ("multi-purpose") yields to the register's body** when that says hatchback,
+    saloon, wagon or SUV; Yaris, Aygo and iQ are fixed to hatchback in the Toyota config.
+50. **Mercedes internal chassis codes used as names** ("202 018" = W202 C-Class, "170 447" = R170 SLK,
+    "906 …" = Sprinter) are mapped to their class; most Sprinter-code registrations are campers and
+    ambulances and stay out of scope.
+
+## M6: lists and compare (defaults)
+
+51. **Lists export format** (`car-catalogue-lists.json`): `{app, format: 1, exportedAt, favourites,
+    lists: [{name, cars: [{variantId, label}]}]}`. Import merges: favourites are added, lists with the
+    same name (ignoring case) get the missing cars, nothing is deleted.
+52. **Compare ranks** power (higher), CO₂, consumption, weight and road tax (lower); engine size, fuel,
+    gearbox, drive and body are shown but not ranked. CO₂ and consumption are compared only within the
+    same test cycle. Tax uses each car's latest model year.
+
+## M7: car.gr (defaults)
+
+53. **Link pattern** `https://www.car.gr/used-cars/<brand>/<model>.html` (lower case, spaces as
+    underscores, hyphens kept), taken from car.gr's public search pages. car.gr blocks automated
+    access with a human check, which was not bypassed. Mercedes-Benz links to `/used-cars/mercedes.html`
+    because its model pages use internal codes. All URL logic is in `domain/links/CarGr.kt`; brand
+    spellings are data (`brands.json`: `car_gr`, `car_gr_model_pages`).
+
+## M8: logos (defaults)
+
+54. **Logos are public-domain SVGs from Wikimedia Commons** (the brand's Wikidata logo or its emblem
+    version), bundled in assets and drawn with Coil's SVG decoder on a white rounded tile in both themes
+    (several logos are black). Credits are in `brands.json` and Settings → About.
+
+## M9: photos (defaults)
+
+55. **One photo per photo group** (model + body + type-approval family, split if it spans more than
+    6 years), not per variant. Chosen automatically from Wikimedia Commons with strict rules (brand and
+    model and a year inside the group's years in the file title; open licence; no interiors, rear
+    views, details, race/rally, crashes, toys, or China-market versions; longer sibling models such as
+    "Yaris Cross" rejected for "Yaris"). Saved as 1024 px WebP (quality 72).
+56. **Hosting:** Cloudflare R2 bucket `car-catalogue-photos`, paths `v1/<group>.webp`, long cache
+    lifetime. The public base URL is one Gradle property (`carCatalogue.photoBaseUrl`); empty = no
+    downloads. Uploads use `wrangler` under Kostas's own login.
+57. **Photo cache:** Coil disk cache capped at 150 MB in the app's cache folder; Settings → Photos can
+    turn downloads off and clear the cache. Each photo's author, licence and Commons page are shown.
+
+## Device tests (defaults)
+
+58. **Instrumented Compose tests run on the real phone over adb** (`tools/devicetest/run.sh`). MIUI
+    blocks shell taps, `pm clear` and an app starting its own screen from the background, so each test
+    starts the app with a shell `am start` and drives it from inside. Screenshots are taken only while
+    the app is in front.

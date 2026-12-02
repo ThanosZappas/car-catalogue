@@ -50,13 +50,15 @@ data class VariantRow(
     @ColumnInfo(name = "power_hp") val powerHp: Int?,
     val drivetrain: String?,
     @ColumnInfo(name = "body_type") val bodyType: String?,
+    @ColumnInfo(name = "image_path") val imagePath: String?,
 )
 
 /** Builds the search SQL. Pure Kotlin so it is unit-tested on the JVM. */
 object SearchSql {
 
     private const val COLUMNS = """v.id, v.name, v.brand_id, b.name AS brand_name, m.name AS model_name,
-        v.year_from, v.year_to, v.engine_cc, v.fuel, v.transmission, v.gearbox, v.power_hp, v.drivetrain, v.body_type"""
+        v.year_from, v.year_to, v.engine_cc, v.fuel, v.transmission, v.gearbox, v.power_hp, v.drivetrain, v.body_type,
+        (SELECT i.path FROM image i WHERE i.generation_id = v.generation_id LIMIT 1) AS image_path"""
 
     /**
      * Turns free text into an FTS4 MATCH expression: every word must match as a prefix

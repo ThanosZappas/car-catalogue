@@ -41,7 +41,9 @@ import gr.car_catalogue.ui.car.CarActions
 import gr.car_catalogue.ui.lists.ListDetailScreen
 import gr.car_catalogue.R
 import gr.car_catalogue.data.AppContainer
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import gr.car_catalogue.ui.brands.BrandsScreen
+import gr.car_catalogue.ui.components.LocalPhotosEnabled
 import gr.car_catalogue.ui.compare.CompareScreen
 import gr.car_catalogue.ui.explore.ExploreScreen
 import gr.car_catalogue.ui.lists.ListsScreen
@@ -70,7 +72,8 @@ private enum class TopLevel(val route: Any, @StringRes val label: Int, val icon:
 
 @Composable
 fun AppRoot(container: AppContainer) {
-    CompositionLocalProvider(LocalAppContainer provides container) {
+    val settings by container.settings.settings.collectAsStateWithLifecycle(gr.car_catalogue.data.settings.Settings())
+    CompositionLocalProvider(LocalAppContainer provides container, LocalPhotosEnabled provides settings.photosEnabled) {
         val nav = rememberNavController()
         val backStack by nav.currentBackStackEntryAsState()
         val destination = backStack?.destination

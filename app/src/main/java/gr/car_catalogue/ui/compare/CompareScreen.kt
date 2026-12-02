@@ -52,7 +52,7 @@ import gr.car_catalogue.domain.compare.CompareRow
 import gr.car_catalogue.domain.compare.Row
 import gr.car_catalogue.domain.compare.rankedRows
 import gr.car_catalogue.ui.LocalAppContainer
-import gr.car_catalogue.ui.components.CarPlaceholder
+import gr.car_catalogue.ui.components.CarPhoto
 import gr.car_catalogue.ui.components.EmptyState
 import gr.car_catalogue.ui.components.Fmt
 import gr.car_catalogue.ui.components.bodyLabel
@@ -62,7 +62,7 @@ import gr.car_catalogue.ui.components.transmissionLabel
 import gr.car_catalogue.ui.components.yearsText
 import kotlinx.coroutines.launch
 
-private data class Slot(val entity: CompareSlotEntity, val variant: VariantEntity?, val brand: String?)
+private data class Slot(val entity: CompareSlotEntity, val variant: VariantEntity?, val brand: String?, val imagePath: String?)
 
 @Composable
 fun CompareScreen(onOpenCar: (String) -> Unit, onSearch: () -> Unit) {
@@ -72,7 +72,7 @@ fun CompareScreen(onOpenCar: (String) -> Unit, onSearch: () -> Unit) {
         val raw = slotsRaw ?: return@produceState
         val variants = container.catalogue.variants(raw.map { it.variantId }).associateBy { it.id }
         val rows = container.catalogue.rows(raw.map { it.variantId })
-        value = raw.map { Slot(it, variants[it.variantId], rows[it.variantId]?.brandName) }
+        value = raw.map { Slot(it, variants[it.variantId], rows[it.variantId]?.brandName, rows[it.variantId]?.imagePath) }
     }
     val scope = rememberCoroutineScope()
     val current = slots ?: return Box(Modifier.fillMaxSize())
@@ -130,7 +130,7 @@ private fun SlotCard(s: Slot, onOpen: () -> Unit, onRemove: () -> Unit) {
     Surface(color = cs.surfaceContainer, shape = RoundedCornerShape(18.dp), modifier = Modifier.clip(RoundedCornerShape(18.dp)).clickable(role = Role.Button, onClick = onOpen)) {
         Column {
             Box {
-                CarPlaceholder(Modifier.fillMaxWidth().aspectRatio(16f / 10f), iconSize = 40.dp)
+                CarPhoto(s.imagePath, Modifier.fillMaxWidth().aspectRatio(16f / 10f), iconSize = 40.dp)
                 IconButton(onClick = onRemove, modifier = Modifier.align(Alignment.TopEnd)) {
                     Icon(Icons.Outlined.Close, stringResource(R.string.compare_remove, s.entity.label))
                 }

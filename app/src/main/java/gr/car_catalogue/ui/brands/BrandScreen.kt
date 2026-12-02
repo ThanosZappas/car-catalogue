@@ -49,7 +49,7 @@ import gr.car_catalogue.data.catalogue.ModelEntity
 import gr.car_catalogue.data.catalogue.VariantRow
 import gr.car_catalogue.ui.LocalAppContainer
 import gr.car_catalogue.ui.components.BrandMark
-import gr.car_catalogue.ui.components.CarPlaceholder
+import gr.car_catalogue.ui.components.CarPhoto
 import gr.car_catalogue.ui.components.Fmt
 import gr.car_catalogue.ui.components.VariantCard
 import gr.car_catalogue.ui.components.yearsText
@@ -108,7 +108,7 @@ fun ModelCard(m: ModelEntity, onClick: () -> Unit, modifier: Modifier = Modifier
         modifier = modifier.clip(RoundedCornerShape(18.dp)).clickable(role = Role.Button, onClick = onClick),
     ) {
         Column {
-            CarPlaceholder(Modifier.fillMaxWidth().aspectRatio(16f / 9f), iconSize = 40.dp)
+            CarPhoto(m.imagePath, Modifier.fillMaxWidth().aspectRatio(16f / 9f), iconSize = 40.dp)
             Column(Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
                 if (brandName != null) {
                     Text(brandName.uppercase(), style = MaterialTheme.typography.labelSmall, color = cs.primary, maxLines = 1)

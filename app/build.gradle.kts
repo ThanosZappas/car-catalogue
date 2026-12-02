@@ -25,6 +25,8 @@ android {
         versionName = "0.1.0"
         // Device tests run on Kostas's real phone over adb (never an emulator); see tools/devicetest.
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        val photoBase = providers.gradleProperty("carCatalogue.photoBaseUrl").getOrElse("")
+        buildConfigField("String", "PHOTO_BASE_URL", "\"$photoBase\"")
     }
 
     signingConfigs {

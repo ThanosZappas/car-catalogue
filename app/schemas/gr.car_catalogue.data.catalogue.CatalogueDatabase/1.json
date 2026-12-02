@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "database": {
     "version": 1,
-    "identityHash": "0bb2888b53eb5fa2084c40ecf1855bb2",
+    "identityHash": "325798df7c714d9a7a3314b464ad1b9e",
     "entities": [
       {
         "tableName": "brand",
@@ -59,7 +59,7 @@
       },
       {
         "tableName": "model",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `brand_id` TEXT NOT NULL, `name` TEXT NOT NULL, `year_from` INTEGER NOT NULL, `year_to` INTEGER NOT NULL, `variant_count` INTEGER NOT NULL, `generation_count` INTEGER NOT NULL, `popularity` INTEGER NOT NULL, `car_gr_name` TEXT, PRIMARY KEY(`id`))",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `brand_id` TEXT NOT NULL, `name` TEXT NOT NULL, `year_from` INTEGER NOT NULL, `year_to` INTEGER NOT NULL, `variant_count` INTEGER NOT NULL, `generation_count` INTEGER NOT NULL, `popularity` INTEGER NOT NULL, `car_gr_name` TEXT, `image_path` TEXT, PRIMARY KEY(`id`))",
         "fields": [
           {
             "fieldPath": "id",
@@ -112,6 +112,11 @@
           {
             "fieldPath": "carGrName",
             "columnName": "car_gr_name",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "imagePath",
+            "columnName": "image_path",
             "affinity": "TEXT"
           }
         ],
@@ -705,7 +710,7 @@
     ],
     "setupQueries": [
       "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
-      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '0bb2888b53eb5fa2084c40ecf1855bb2')"
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '325798df7c714d9a7a3314b464ad1b9e')"
     ]
   }
 }

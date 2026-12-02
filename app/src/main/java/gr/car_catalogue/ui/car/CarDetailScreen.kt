@@ -68,7 +68,8 @@ import gr.car_catalogue.domain.tax.TaxResult
 import gr.car_catalogue.domain.tax.TaxService
 import gr.car_catalogue.domain.tax.UnavailableReason
 import gr.car_catalogue.ui.LocalAppContainer
-import gr.car_catalogue.ui.components.CarPlaceholder
+import gr.car_catalogue.ui.components.CarPhoto
+import gr.car_catalogue.ui.components.photoUrl
 import gr.car_catalogue.ui.components.EmptyState
 import gr.car_catalogue.ui.components.Fmt
 import gr.car_catalogue.ui.components.SpecChip
@@ -115,7 +116,12 @@ private fun Detail(d: CarDetail, tax: TaxService, onBack: () -> Unit, actions: @
         Column(Modifier.fillMaxSize().verticalScroll(scroll)) {
             // Hero
             Box(Modifier.fillMaxWidth().heightIn(min = 230.dp)) {
-                CarPlaceholder(Modifier.matchParentSize(), iconSize = 96.dp)
+                CarPhoto(
+                    d.image?.path,
+                    Modifier.matchParentSize(),
+                    iconSize = 96.dp,
+                    contentDescription = stringResource(R.string.photo_cd, d.brand.name, d.model.name),
+                )
                 Box(
                     Modifier.matchParentSize().background(
                         Brush.verticalGradient(0.45f to androidx.compose.ui.graphics.Color.Transparent, 1f to cs.background),
@@ -375,6 +381,14 @@ private fun Sources(d: CarDetail, prov: Map<String, String>) {
     val context = LocalContext.current
     SectionTitle(stringResource(R.string.section_sources))
     SpecGroup {
+        d.image?.takeIf { photoUrl(it.path) != null }?.let { img ->
+            TextButton(onClick = { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(img.sourceUrl))) }) {
+                Text(
+                    stringResource(R.string.photo_credit, img.author ?: stringResource(R.string.photo_unknown_author), img.license ?: ""),
+                    style = MaterialTheme.typography.bodySmall,
+                )
+            }
+        }
         d.sources.forEach { s ->
             Text(
                 stringResource(R.string.source_line, s.name, s.license ?: ""),

@@ -14,6 +14,8 @@ data class Settings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     /** Off by default: the app has its own palette; wallpaper colours are opt-in. */
     val dynamicColor: Boolean = false,
+    /** Download car photos (the only network use besides opening links). */
+    val photosEnabled: Boolean = true,
 )
 
 private val Context.dataStore by preferencesDataStore(name = "settings")
@@ -23,6 +25,7 @@ class SettingsRepository(private val context: Context) {
     private object Keys {
         val THEME = stringPreferencesKey("theme_mode")
         val DYNAMIC = booleanPreferencesKey("dynamic_color")
+        val PHOTOS = booleanPreferencesKey("photos_enabled")
     }
 
     val settings: Flow<Settings> = context.dataStore.data.map { p ->
@@ -30,11 +33,16 @@ class SettingsRepository(private val context: Context) {
             themeMode = p[Keys.THEME]?.let { runCatching { ThemeMode.valueOf(it) }.getOrNull() }
                 ?: ThemeMode.SYSTEM,
             dynamicColor = p[Keys.DYNAMIC] ?: false,
+            photosEnabled = p[Keys.PHOTOS] ?: true,
         )
     }
 
     suspend fun setThemeMode(mode: ThemeMode) {
         context.dataStore.edit { it[Keys.THEME] = mode.name }
+    }
+
+    suspend fun setPhotosEnabled(enabled: Boolean) {
+        context.dataStore.edit { it[Keys.PHOTOS] = enabled }
     }
 
     suspend fun setDynamicColor(enabled: Boolean) {

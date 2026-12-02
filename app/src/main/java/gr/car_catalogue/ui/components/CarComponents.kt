@@ -34,6 +34,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.layout.ContentScale
+import coil3.compose.SubcomposeAsyncImage
+import gr.car_catalogue.BuildConfig
 import gr.car_catalogue.R
 import gr.car_catalogue.data.catalogue.VariantRow
 
@@ -68,6 +72,34 @@ fun CarPlaceholder(modifier: Modifier = Modifier, iconSize: Dp = 48.dp) {
     }
 }
 
+/** Whether photos may be downloaded; provided at the app root from Settings. */
+val LocalPhotosEnabled = staticCompositionLocalOf { true }
+
+/** Full URL of a catalogue photo, or null when photos are off or no photo host is configured. */
+@Composable
+fun photoUrl(path: String?): String? {
+    val base = BuildConfig.PHOTO_BASE_URL
+    return if (path == null || base.isEmpty() || !LocalPhotosEnabled.current) null else base + path
+}
+
+/** A car photo, or the outline placeholder while loading, on error, or when there is no photo. */
+@Composable
+fun CarPhoto(path: String?, modifier: Modifier = Modifier, iconSize: Dp = 48.dp, contentDescription: String? = null) {
+    val url = photoUrl(path)
+    if (url == null) {
+        CarPlaceholder(modifier, iconSize)
+        return
+    }
+    SubcomposeAsyncImage(
+        model = url,
+        contentDescription = contentDescription,
+        contentScale = ContentScale.Crop,
+        modifier = modifier,
+        loading = { CarPlaceholder(Modifier.fillMaxSize(), iconSize) },
+        error = { CarPlaceholder(Modifier.fillMaxSize(), iconSize) },
+    )
+}
+
 /** One variant in a result list. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -79,7 +111,7 @@ fun VariantCard(row: VariantRow, onClick: () -> Unit, modifier: Modifier = Modif
         modifier = modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).clickable(role = Role.Button, onClick = onClick),
     ) {
         Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-            CarPlaceholder(Modifier.size(width = 76.dp, height = 56.dp).clip(RoundedCornerShape(10.dp)), iconSize = 30.dp)
+            CarPhoto(row.imagePath, Modifier.size(width = 76.dp, height = 56.dp).clip(RoundedCornerShape(10.dp)), iconSize = 30.dp)
             Spacer(Modifier.size(12.dp))
             Column(Modifier.weight(1f)) {
                 if (showBrand) {
