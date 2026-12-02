@@ -64,11 +64,26 @@ class DeviceTest {
             app.container.user.clearCompare(1)
             app.container.settings.setThemeMode(ThemeMode.SYSTEM)
         }
-        val ui = InstrumentationRegistry.getInstrumentation().uiAutomation
-        ui.executeShellCommand("am start -W --activity-clear-task -n gr.car_catalogue/.MainActivity").use { pfd ->
+        // Start through the shell, then wait for the first frame; start once more if it did not appear.
+        repeat(2) { attempt ->
+            shell("am start -W --activity-clear-task -n gr.car_catalogue/.MainActivity")
+            val deadline = System.currentTimeMillis() + 12_000
+            while (System.currentTimeMillis() < deadline) {
+                val shown = runCatching {
+                    rule.onAllNodesWithText("Every variant", substring = true).fetchSemanticsNodes().isNotEmpty()
+                }.getOrDefault(false) // no Compose hierarchy yet
+                if (shown) return
+                Thread.sleep(250)
+            }
+            Log.w("DeviceTest", "app not on screen after start attempt ${attempt + 1}")
+        }
+        error("Car Catalogue did not appear on screen")
+    }
+
+    private fun shell(cmd: String) {
+        InstrumentationRegistry.getInstrumentation().uiAutomation.executeShellCommand(cmd).use { pfd ->
             java.io.FileInputStream(pfd.fileDescriptor).readBytes()
         }
-        waitForText("Every variant", substring = true, timeout = 15_000)
     }
 
     // --- helpers --------------------------------------------------------------------------------

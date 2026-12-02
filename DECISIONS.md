@@ -218,3 +218,9 @@ Choices made while building Car Catalogue, newest last. "Kostas" = answered by t
     blocks shell taps, `pm clear` and an app starting its own screen from the background, so each test
     starts the app with a shell `am start` and drives it from inside. Screenshots are taken only while
     the app is in front.
+
+59. **Photo hosting changed from Cloudflare R2 to GitHub + jsDelivr** (Kostas, 2026-12-02: R2 asks for
+    a payment card). Photos and `CREDITS.md` live on the public repo's orphan `photos` branch; the app
+    loads them from `https://cdn.jsdelivr.net/gh/ThanosZappas/car-catalogue@<commit>/`, pinned to a
+    commit so cached copies never go stale. The set is re-encoded to stay under jsDelivr's ~50 MB
+    limit per repository version.

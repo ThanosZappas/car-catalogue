@@ -85,12 +85,16 @@ No app code changes are needed.
 ```bash
 python3 tools/pipeline/photos.py groups      # one photo group per model, body and type-approval family
 python3 tools/pipeline/photos.py select      # pick a Wikimedia Commons photo per group (resumable)
-tools/pipeline/upload_photos.sh              # upload to the Cloudflare R2 bucket (needs `npx wrangler login`)
+python3 tools/pipeline/publish_photos.py /tmp/photos-branch   # push them to the 'photos' branch
 ```
 
-Set the bucket's public URL as `carCatalogue.photoBaseUrl` in `gradle.properties`. Until then the app
-shows placeholders. Photos are downloaded on demand into a 150 MB cache; Settings → Photos turns
-downloads off or clears the cache. Every photo's author, licence and Commons page is shown on the car page.
+Photos are hosted for free on the repository's `photos` branch and served by the jsDelivr CDN.
+`publish_photos.py` prints the base URL (pinned to the pushed commit); put it in `gradle.properties`
+as `carCatalogue.photoBaseUrl` and rebuild. With an empty value the app shows placeholders.
+Photos are downloaded on demand into a 150 MB cache; Settings → Photos turns downloads off or clears
+the cache. Every photo's author, licence and Commons page is shown on the car page and listed in
+`CREDITS.md` on the `photos` branch. (`tools/pipeline/upload_photos.sh` is kept for a future move to
+Cloudflare R2.)
 
 ## Device tests
 

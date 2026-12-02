@@ -33,7 +33,8 @@ What the catalogue does not cover yet, and why. Each line is something a later p
 - Photos are chosen automatically from Wikimedia Commons by strict rules (brand, model and a year in
   the file title, open licence, no interiors/rear/details, no China-market versions). Some groups have
   no photo, and an occasional pick may show a different body style or facelift.
-- Photos need the Cloudflare R2 bucket and its public URL in `gradle.properties` (see README).
+- Photos are served by jsDelivr from the repository's `photos` branch (free; no service level). If jsDelivr
+  is unreachable the app keeps showing placeholders; everything else stays offline.
 
 ## Links
 
