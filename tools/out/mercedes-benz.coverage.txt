@@ -1,0 +1,9 @@
+Coverage — Mercedes-Benz
+  records (variant-years) kept : 52997
+  variants after merging       : 2241 in 42 models
+  missing required fields      : 3376 records (11665 cars)
+  out of scope (imports etc.)  : 31884 versions
+  expected models with no data : 190
+  optional fields (share of kept records):
+    horsepower 100% | drivetrain 90% | body 100% | CO2 NEDC 87% | CO2 WLTP 36% | consumption 80% | weight 100% | engine code 99% | generation 0% | photo 0%
+  transmission inferred from a sibling (pre-1998): 0 records

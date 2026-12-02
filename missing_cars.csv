@@ -904,3 +904,225 @@ Daihatsu,Terios,2001,transmission,RDW register; RDW EU type approvals,1,TERIOS
 Daihatsu,Valera,1997,"cc, transmission",RDW register; RDW EU type approvals,3,VALERA
 Daihatsu,Valera,1998,"cc, transmission",RDW register; RDW EU type approvals,4,VALERA
 Daihatsu,Feroza,,all (model not found in sources),RDW register; RDW EU type approvals,0,
+Mercedes-Benz,190,1990,transmission,RDW register; RDW EU type approvals,391,190E 1.8 U9; 190E U9; 190D; 190 U9
+Mercedes-Benz,190,1991,"cc, transmission",RDW register; RDW EU type approvals,2,190 1.8; 190 E 1.8
+Mercedes-Benz,190,1991,transmission,RDW register; RDW EU type approvals,447,190E 1.8 U9; 190 E 1.8; 190 E 2.0 U9; 190D
+Mercedes-Benz,190,1992,"cc, transmission",RDW register; RDW EU type approvals,5,190 E 1.8; 190 E 1.8 U9; 190E 1.8 U9; 190 E 2.0
+Mercedes-Benz,190,1992,transmission,RDW register; RDW EU type approvals,544,190E 1.8 U9; 190 E 2.0 U9; 190D; 190 E 1.8
+Mercedes-Benz,190,1993,"cc, transmission",RDW register; RDW EU type approvals,2,190 E 1.8 U9; 190 E ECE
+Mercedes-Benz,190,1993,transmission,RDW register; RDW EU type approvals,263,190E 1.8 U9; 190 E 1.8 U9; 190 E 2.0 U9; 190 E 1.8
+Mercedes-Benz,190,1994,transmission,RDW register; RDW EU type approvals,8,190 E 1.8 U9; 190 D; 190 D 2.5; 190E
+Mercedes-Benz,190,1995,transmission,RDW register; RDW EU type approvals,1,190 E 2.3 U9
+Mercedes-Benz,190,1996,transmission,RDW register; RDW EU type approvals,1,MERCEDES 190D
+Mercedes-Benz,A-Class,1997,"cc, transmission",RDW register; RDW EU type approvals,2,A 140
+Mercedes-Benz,A-Class,1997,transmission,RDW register; RDW EU type approvals,1,A 160
+Mercedes-Benz,A-Class,1998,"cc, transmission",RDW register; RDW EU type approvals,1,A 140
+Mercedes-Benz,A-Class,2000,transmission,RDW register; RDW EU type approvals,3,A 140; A 160
+Mercedes-Benz,A-Class,2021,transmission,RDW register; RDW EU type approvals,15,A 250; AMG A 35; A 200 D 4MATIC
+Mercedes-Benz,A-Class,2024,transmission,RDW register; RDW EU type approvals,8,A 250 4MATIC; AMG A 35 4MATIC; AMG A 45 S 4MATIC+; A 220 D
+Mercedes-Benz,A-Class,2025,transmission,RDW register; RDW EU type approvals,2,A 250 4MATIC; AMG A 35 4MATIC
+Mercedes-Benz,A-Class,2026,transmission,RDW register; RDW EU type approvals,15,A 180
+Mercedes-Benz,AMG GT,2021,transmission,RDW register; RDW EU type approvals,5,AMG GT 63 S 4MATIC+; AMG GT 43 4MATIC+; MERCEDES-AMG GT C
+Mercedes-Benz,AMG GT,2022,transmission,RDW register; RDW EU type approvals,2,AMG GT 43; AMG GT 53 4MATIC+
+Mercedes-Benz,AMG GT,2023,transmission,RDW register; RDW EU type approvals,2,AMG GT 53 4MATIC+; AMG GT 63 S 4MATIC+
+Mercedes-Benz,AMG GT,2024,transmission,RDW register; RDW EU type approvals,5,AMG GT 63 S E PERFORMANCE; AMG GT 43; AMG GT 53 4MATIC+
+Mercedes-Benz,AMG GT,2025,transmission,RDW register; RDW EU type approvals,2,AMG GT 63 PRO 4MATIC+
+Mercedes-Benz,AMG GT,2026,transmission,RDW register; RDW EU type approvals,2,AMG GT 63 4MATIC+; AMG GT 63 S E PERFORMANCE
+Mercedes-Benz,B-Class,2019,transmission,RDW register; RDW EU type approvals,2,B 180
+Mercedes-Benz,B-Class,2021,transmission,RDW register; RDW EU type approvals,3,B 160; B 200 4MATIC; B 250
+Mercedes-Benz,B-Class,2022,transmission,RDW register; RDW EU type approvals,1,B 250 4MATIC
+Mercedes-Benz,B-Class,2023,transmission,RDW register; RDW EU type approvals,5,B 180; B 200
+Mercedes-Benz,B-Class,2024,transmission,RDW register; RDW EU type approvals,7,B 200; B 180 D; B 220 4MATIC; B 250 4MATIC
+Mercedes-Benz,B-Class,2025,transmission,RDW register; RDW EU type approvals,10,B 200; B 250 E; B 250 4MATIC
+Mercedes-Benz,C-Class,1993,"cc, transmission",RDW register; RDW EU type approvals,1,C180 SEDAN I
+Mercedes-Benz,C-Class,1993,transmission,RDW register; RDW EU type approvals,122,C 180 E2; C 220 E2; C 180 SEDAN I; C 250 DIESEL OXYKAT
+Mercedes-Benz,C-Class,1994,"cc, transmission",RDW register; RDW EU type approvals,2,C 200 DIESEL OXYKAT; C 220 SEDAN
+Mercedes-Benz,C-Class,1994,transmission,RDW register; RDW EU type approvals,321,C 180 E2; C 180 SEDAN I; C 200 DIESEL OXYKAT; C 180
+Mercedes-Benz,C-Class,1995,"cc, transmission",RDW register; RDW EU type approvals,4,202 022; 202 028; 202 125; C280
+Mercedes-Benz,C-Class,1995,transmission,RDW register; RDW EU type approvals,345,C 180 E2; C 180; C 200; C 280 SEDAN
+Mercedes-Benz,C-Class,1996,"cc, transmission",RDW register; RDW EU type approvals,92,202 018; 202 078; 202 121; 202 188
+Mercedes-Benz,C-Class,1996,transmission,RDW register; RDW EU type approvals,231,C 180 E2; C 220 DIESEL OXYKAT; C 250 TURBODIESEL OXYKAT; C 180
+Mercedes-Benz,C-Class,1997,cc,RDW register; RDW EU type approvals,277,C 180; 202 018; 202 078; C 200
+Mercedes-Benz,C-Class,1997,transmission,RDW register; RDW EU type approvals,88,C 180; C 280; C 200; C 250 TURBODIESEL
+Mercedes-Benz,C-Class,1998,"cc, transmission",RDW register; RDW EU type approvals,27,C 180; C 200; C 240; 202 018
+Mercedes-Benz,C-Class,1998,transmission,RDW register; RDW EU type approvals,1,C 180
+Mercedes-Benz,C-Class,1999,"cc, transmission",RDW register; RDW EU type approvals,4,C 180; C 200
+Mercedes-Benz,C-Class,2021,transmission,RDW register; RDW EU type approvals,8,C 300 D 4MATIC; C 220 D; C 200; C 200 4MATIC
+Mercedes-Benz,C-Class,2022,transmission,RDW register; RDW EU type approvals,7,C 200; C 300 4MATIC; C 220 D; C 300
+Mercedes-Benz,C-Class,2023,transmission,RDW register; RDW EU type approvals,3,C 300 4MATIC; C 300 D 4MATIC; C 300 DE 4MATIC
+Mercedes-Benz,C-Class,2024,transmission,RDW register; RDW EU type approvals,10,C 200 D; C 220 D; C 300 D; AMG C 63 S E PERFORMANCE
+Mercedes-Benz,C-Class,2025,transmission,RDW register; RDW EU type approvals,14,AMG C 63 S E PERFORMANCE; C 220 D; C 300 DE 4MATIC; C 200
+Mercedes-Benz,C-Class,2026,transmission,RDW register; RDW EU type approvals,113,C 300 E; C 220 D; C 300 E PLUG-IN HYBRID; C 200
+Mercedes-Benz,CL,1994,transmission,RDW register; RDW EU type approvals,3,CL 500; CL 600 COUPE
+Mercedes-Benz,CL,1996,transmission,RDW register; RDW EU type approvals,6,CL 500 COUPE; CL 600 COUPE; CL 600
+Mercedes-Benz,CL,1997,"cc, transmission",RDW register; RDW EU type approvals,3,CL 420; CL 500; CL 600
+Mercedes-Benz,CL,1997,transmission,RDW register; RDW EU type approvals,10,CL 500 COUPE; CL 420 COUPE; CL 600; CL 600 COUPE
+Mercedes-Benz,CL,1998,"cc, transmission",RDW register; RDW EU type approvals,3,CL 600; CL 420
+Mercedes-Benz,CLA,2021,transmission,RDW register; RDW EU type approvals,9,AMG CLA 35; CLA 250 4MATIC; AMG CLA 45; CLA 200 4MATIC
+Mercedes-Benz,CLA,2022,transmission,RDW register; RDW EU type approvals,5,CLA 250 4MATIC; CLA 180 D; CLA 200; CLA 200 D 4MATIC
+Mercedes-Benz,CLA,2023,transmission,RDW register; RDW EU type approvals,4,AMG CLA 35 4MATIC; CLA 180 D
+Mercedes-Benz,CLA,2024,transmission,RDW register; RDW EU type approvals,4,CLA 200 D; AMG CLA 35 4MATIC; CLA 250 4MATIC
+Mercedes-Benz,CLA,2025,transmission,RDW register; RDW EU type approvals,3,CLA 200
+Mercedes-Benz,CLA,2026,transmission,RDW register; RDW EU type approvals,34,CLA 180; CLA 200; CLA 200 4MATIC; CLA 220 4MATIC
+Mercedes-Benz,CLE,2024,transmission,RDW register; RDW EU type approvals,5,AMG CLE 53 4MATIC; CLE 450 4MATIC; CLE 200 4MATIC
+Mercedes-Benz,CLE,2025,transmission,RDW register; RDW EU type approvals,7,AMG CLE 53 4MATIC; CLE 180
+Mercedes-Benz,CLE,2026,transmission,RDW register; RDW EU type approvals,3,AMG CLE 53 4MATIC; CLE 200; CLE 300 4MATIC
+Mercedes-Benz,CLK,1997,"cc, transmission",RDW register; RDW EU type approvals,58,CLK 200; CLK 230 KOMPRESSOR; CLK 320
+Mercedes-Benz,CLK,1997,transmission,RDW register; RDW EU type approvals,18,CLK 200; CLK 320; CLK230; CLK 230 KOMPRESSOR
+Mercedes-Benz,CLK,1998,"cc, transmission",RDW register; RDW EU type approvals,90,CLK 200; CLK 320; CLK 230 KOMPRESSOR
+Mercedes-Benz,CLK,1998,transmission,RDW register; RDW EU type approvals,17,CLK 320; CLK 200; CLK 230 KOMPRESSOR
+Mercedes-Benz,CLK,1999,"cc, transmission",RDW register; RDW EU type approvals,4,CLK 230 KOMPRESSOR; CLK 200 KOMPRESSOR; CLK 320
+Mercedes-Benz,CLS,2021,transmission,RDW register; RDW EU type approvals,4,CLS 350; CLS 400 D 4MATIC
+Mercedes-Benz,CLS,2022,transmission,RDW register; RDW EU type approvals,1,CLS 220 D
+Mercedes-Benz,Citan,2022,transmission,RDW register; RDW EU type approvals,1,CITAN
+Mercedes-Benz,E-Class,1990,"cc, transmission",RDW register; RDW EU type approvals,7,200 TD-I; 200 E; 208D; 260 TE - I
+Mercedes-Benz,E-Class,1990,transmission,RDW register; RDW EU type approvals,322,230 E U9; 300 CE U9; 200 D; 230 CE U9
+Mercedes-Benz,E-Class,1991,"cc, transmission",RDW register; RDW EU type approvals,8,260 TE LANG AMBULANCE; 208 D-XI; 260 E U9; 300 CE
+Mercedes-Benz,E-Class,1991,transmission,RDW register; RDW EU type approvals,385,200 E U9; 500 E U9; 300 D; 200 D
+Mercedes-Benz,E-Class,1992,"cc, transmission",RDW register; RDW EU type approvals,15,300 TD TURBO-I; 500 E U9; 230 E; 250 TD-I
+Mercedes-Benz,E-Class,1992,transmission,RDW register; RDW EU type approvals,514,300 CE-24 CABRIO U9; 500 E U9; 230 E U9; 300 CE U9
+Mercedes-Benz,E-Class,1993,"cc, transmission",RDW register; RDW EU type approvals,11,300 CE-24 CABRIO U9; 200 E E2; 250 TD-I; 280 TE KAT
+Mercedes-Benz,E-Class,1993,transmission,RDW register; RDW EU type approvals,452,300 CE-24 CABRIO U9; 200 E E2; 220 E E2; 280 E U9
+Mercedes-Benz,E-Class,1994,"cc, transmission",RDW register; RDW EU type approvals,4,208 D-XI; E 200 DIESEL SEDAN OXYKAT; E 250 DIESEL KOMBI OXYKAT; E320
+Mercedes-Benz,E-Class,1994,transmission,RDW register; RDW EU type approvals,414,E 250 DIESEL SEDAN OXYKAT; E 200 CABRIOLET; E 220 CABRIOLET E2; E 300 DIESEL SEDAN OXYKAT
+Mercedes-Benz,E-Class,1995,"cc, transmission",RDW register; RDW EU type approvals,11,208D-XII; 124 T; 210 020; 210 055
+Mercedes-Benz,E-Class,1995,transmission,RDW register; RDW EU type approvals,360,E 200 SEDAN; E 200 CABRIOLET; E 280 KOMBI; E 220 CABRIOLET
+Mercedes-Benz,E-Class,1996,"cc, transmission",RDW register; RDW EU type approvals,69,210 020; 210 004; 210 017; 210 072/AMG
+Mercedes-Benz,E-Class,1996,transmission,RDW register; RDW EU type approvals,274,E 200 CABRIOLET; E 300 DIESEL SEDAN; E 220 CABRIOLET; E 200 SEDAN
+Mercedes-Benz,E-Class,1997,"cc, transmission",RDW register; RDW EU type approvals,184,E 200; E 300 TURBODIESEL; E 230; 210 017
+Mercedes-Benz,E-Class,1997,transmission,RDW register; RDW EU type approvals,116,E 320; E 300 TURBODIESEL; E 230; E 280
+Mercedes-Benz,E-Class,1998,"cc, transmission",RDW register; RDW EU type approvals,46,E 300 TURBODIESEL; E 240; E 430; E 200
+Mercedes-Benz,E-Class,1998,transmission,RDW register; RDW EU type approvals,13,E 240; E 55 AMG; E 320; E 200
+Mercedes-Benz,E-Class,1999,"cc, transmission",RDW register; RDW EU type approvals,1,E 300 TURBODIESEL
+Mercedes-Benz,E-Class,1999,transmission,RDW register; RDW EU type approvals,2,208 D; E 230
+Mercedes-Benz,E-Class,2000,transmission,RDW register; RDW EU type approvals,3,E 55 AMG; 210 017
+Mercedes-Benz,E-Class,2001,transmission,RDW register; RDW EU type approvals,2,210 272; E 320 4-MATIC
+Mercedes-Benz,E-Class,2002,transmission,RDW register; RDW EU type approvals,4,E 200 KOMPRESSOR; E 200 CDI
+Mercedes-Benz,E-Class,2003,transmission,RDW register; RDW EU type approvals,35,E 200 KOMPRESSOR; E 200 CDI; E 240
+Mercedes-Benz,E-Class,2004,transmission,RDW register; RDW EU type approvals,18,E 200 KOMPRESSOR; E 200 CDI; E 240
+Mercedes-Benz,E-Class,2005,transmission,RDW register; RDW EU type approvals,10,E 200 CDI; E 200 KOMPRESSOR
+Mercedes-Benz,E-Class,2020,transmission,RDW register; RDW EU type approvals,1,E 200
+Mercedes-Benz,E-Class,2021,transmission,RDW register; RDW EU type approvals,10,E 450 4MATIC; E 300; E 200 4MATIC; E 220 D
+Mercedes-Benz,E-Class,2022,transmission,RDW register; RDW EU type approvals,16,AMG E 53 4MATIC; AMG E 63 S; E 300; E 300 D 4MATIC
+Mercedes-Benz,E-Class,2023,transmission,RDW register; RDW EU type approvals,12,AMG E 63 S; E 200; E 300; E 400 D 4MATIC
+Mercedes-Benz,E-Class,2024,transmission,RDW register; RDW EU type approvals,5,AMG E 63 S; E 220 D; E 220 D 4MATIC; E 450 4MATIC
+Mercedes-Benz,E-Class,2025,transmission,RDW register; RDW EU type approvals,19,E 200; E 300 DE; E 450 D 4MATIC; E 220 D
+Mercedes-Benz,E-Class,2026,transmission,RDW register; RDW EU type approvals,8,E 400 E 4MATIC; E 220 D; E 300DE 4MATIC ALLTERRAIN; E 450 D 4MATIC
+Mercedes-Benz,G-Class,1990,"cc, transmission",RDW register; RDW EU type approvals,1,230 GE STATIONWAGEN KORT
+Mercedes-Benz,G-Class,1990,transmission,RDW register; RDW EU type approvals,28,300 GE STATIONWAGEN KORT U9; 300 GE STATIONWAGEN LANG U9; 230 GE; 230 GE STATIONWAGEN KORT U9
+Mercedes-Benz,G-Class,1991,"cc, transmission",RDW register; RDW EU type approvals,2,300 GD; 300 GE STATIONWAGEN KORT U9
+Mercedes-Benz,G-Class,1991,transmission,RDW register; RDW EU type approvals,27,300 GE STATIONWAGEN LANG U9; 300 GE; 300 GE STATIONWAGEN KORT U9; 230 GE STATIONWAGEN KORT U9
+Mercedes-Benz,G-Class,1992,transmission,RDW register; RDW EU type approvals,24,350 GD TURBO STATIONWAGEN LANG; 300 GE STATIONWAGEN LANG U9; 230 GE STATIONWAGEN LANG U9; 250 GD/GELÄNDEWAGEN
+Mercedes-Benz,G-Class,1993,"cc, transmission",RDW register; RDW EU type approvals,2,230 GE; G 350 TURBODIESEL
+Mercedes-Benz,G-Class,1993,transmission,RDW register; RDW EU type approvals,22,500 GE STATIONWAGEN LANG U9; 350 GD TURBO STATIONWAGEN LANG; 500GE; 290GD
+Mercedes-Benz,G-Class,1994,transmission,RDW register; RDW EU type approvals,14,G 320 STATIONWAGEN LANG; 290 GD; 290GD; 290 GD STATIONWAGEN KORT
+Mercedes-Benz,G-Class,1995,transmission,RDW register; RDW EU type approvals,20,G 320 STATIONWAGEN LANG; G 320 STATIONWAGEN KORT; 290 GD; G320
+Mercedes-Benz,G-Class,1996,cc,RDW register; RDW EU type approvals,2,290 GD STATIONWAGON LANG; G300-AUT TURBO D
+Mercedes-Benz,G-Class,1996,transmission,RDW register; RDW EU type approvals,25,G 320 STATIONWAGEN LANG; G 320; G 300 TURBODIESEL STATIONWAGEN LANG; 290 GD
+Mercedes-Benz,G-Class,1997,transmission,RDW register; RDW EU type approvals,36,G 320 STATIONWAGEN LANG; G 300 TURBODIESEL STATIONWAGEN LANG; G320; 290 GD
+Mercedes-Benz,G-Class,1998,"cc, transmission",RDW register; RDW EU type approvals,2,G 300 TURBODIESEL; G 320
+Mercedes-Benz,G-Class,1998,transmission,RDW register; RDW EU type approvals,3,G 320; G 300 TURBODIESEL
+Mercedes-Benz,G-Class,2020,transmission,RDW register; RDW EU type approvals,1,G 350 D
+Mercedes-Benz,G-Class,2026,transmission,RDW register; RDW EU type approvals,2,G 450 D; G 500
+Mercedes-Benz,GLA,2021,transmission,RDW register; RDW EU type approvals,7,AMG GLA 45; GLA 250; AMG GLA 35; GLA 200 D
+Mercedes-Benz,GLA,2022,transmission,RDW register; RDW EU type approvals,5,GLA 250 4MATIC; AMG GLA 35; AMG GLA 45 S; GLA 200 4MATIC
+Mercedes-Benz,GLA,2024,transmission,RDW register; RDW EU type approvals,9,GLA 250 4MATIC; GLA 200 D; GLA 220 4MATIC
+Mercedes-Benz,GLA,2025,transmission,RDW register; RDW EU type approvals,3,AMG GLA 35 4MATIC; GLA 200; GLA 200 D
+Mercedes-Benz,GLA,2026,transmission,RDW register; RDW EU type approvals,352,GLA 250 E PLUG-IN HYBRID; GLA 200
+Mercedes-Benz,GLB,2021,transmission,RDW register; RDW EU type approvals,1,GLB 220 D
+Mercedes-Benz,GLB,2023,transmission,RDW register; RDW EU type approvals,5,GLB 200 D 4MATIC; GLB 220 D; GLB 220 D 4MATIC; GLB 250 4MATIC
+Mercedes-Benz,GLB,2024,transmission,RDW register; RDW EU type approvals,4,GLB 220 4MATIC; AMG GLB 35 4MATIC; GLB 200 D
+Mercedes-Benz,GLB,2025,transmission,RDW register; RDW EU type approvals,1,GLB 220 4MATIC
+Mercedes-Benz,GLB,2026,transmission,RDW register; RDW EU type approvals,16,GLB 200; GLB 180; GLB 200 4MATIC; GLB 180 D
+Mercedes-Benz,GLC,2022,transmission,RDW register; RDW EU type approvals,6,GLC 400 D 4MATIC; AMG GLC 43 4MATIC; AMG GLC 63 S 4MATIC+; GLC 200 D
+Mercedes-Benz,GLC,2023,transmission,RDW register; RDW EU type approvals,18,GLC 400 E 4MATIC; GLC 300 DE 4MATIC; GLC 200 D 4MATIC; GLC 300 D 4MATIC
+Mercedes-Benz,GLC,2024,transmission,RDW register; RDW EU type approvals,19,GLC 300 DE 4MATIC; GLC 220 D 4MATIC; GLC 300 D 4MATIC; AMG GLC 63S E PERFORMANCE
+Mercedes-Benz,GLC,2025,transmission,RDW register; RDW EU type approvals,29,GLC 200 4MATIC; GLC 400 E 4MATIC; GLC 220 D 4MATIC; GLC 300 DE 4MATIC
+Mercedes-Benz,GLC,2026,transmission,RDW register; RDW EU type approvals,19,GLC 400 E 4MATIC; GLC 300 DE 4MATIC; AMG GLC 43 4MATIC
+Mercedes-Benz,GLE,2024,transmission,RDW register; RDW EU type approvals,2,AMG GLE 53 4MATIC+ COUPE; AMG GLE 63 S 4MATIC+COUPE
+Mercedes-Benz,GLE,2025,transmission,RDW register; RDW EU type approvals,7,AMG GLE 53 HYBRID; AMG GLE 53 4MATIC+; GLE 450 D 4MATIC COUPE
+Mercedes-Benz,GLE,2026,transmission,RDW register; RDW EU type approvals,94,GLE 450 E 4MATIC; AMG GLE 53 HYBRID 4MATIC+; GLE 350 DE 4MATIC COUPE
+Mercedes-Benz,GLS,2021,transmission,RDW register; RDW EU type approvals,2,GLS 350 D 4MATIC
+Mercedes-Benz,GLS,2022,transmission,RDW register; RDW EU type approvals,1,GLS 350 D 4MATIC
+Mercedes-Benz,GLS,2023,transmission,RDW register; RDW EU type approvals,1,AMG GLS 63 4MATIC+
+Mercedes-Benz,GLS,2026,transmission,RDW register; RDW EU type approvals,6,GLS 450 4MATIC; AMG GLS 63 4MATIC+; GLS 450 D 4MATIC
+Mercedes-Benz,MB 100,1992,"cc, transmission",RDW register; RDW EU type approvals,1,MB 100 D
+Mercedes-Benz,MB 100,1994,transmission,RDW register; RDW EU type approvals,1,MB 100 D
+Mercedes-Benz,S-Class,1990,"cc, transmission",RDW register; RDW EU type approvals,2,500 SEL; 560 SEL
+Mercedes-Benz,S-Class,1990,transmission,RDW register; RDW EU type approvals,113,300 SE U9; 560 SEL U9; 260 SE U9; 560 SEC U9
+Mercedes-Benz,S-Class,1991,"cc, transmission",RDW register; RDW EU type approvals,1,420 SEC K6
+Mercedes-Benz,S-Class,1991,transmission,RDW register; RDW EU type approvals,110,300 SE U9; 300SE U9; 560 SEL U9; 560 SEL
+Mercedes-Benz,S-Class,1992,transmission,RDW register; RDW EU type approvals,134,300 SE U9; 600 SEL U9; 500 SE U9; 300SE U9
+Mercedes-Benz,S-Class,1993,transmission,RDW register; RDW EU type approvals,81,600 SEC U9; 300 SD OXYKAT; S 500 COUPE U9; 500 SEC U9
+Mercedes-Benz,S-Class,1994,"cc, transmission",RDW register; RDW EU type approvals,1,S 500 COUPE U9
+Mercedes-Benz,S-Class,1994,transmission,RDW register; RDW EU type approvals,83,S 280 SEDAN; S 350 TURBODIESEL; S 320 SEDAN; S 350 TURBODIESEL OXYKAT
+Mercedes-Benz,S-Class,1995,"cc, transmission",RDW register; RDW EU type approvals,1,S 500 COUPE
+Mercedes-Benz,S-Class,1995,transmission,RDW register; RDW EU type approvals,92,S 350 TURBODIESEL; S 600 SEDAN LANG; S 280 SEDAN; S 320 SEDAN
+Mercedes-Benz,S-Class,1996,transmission,RDW register; RDW EU type approvals,69,S 600 SEDAN LANG; S 500 SEDAN; S 350 TURBODIESEL; S 320 SEDAN
+Mercedes-Benz,S-Class,1997,"cc, transmission",RDW register; RDW EU type approvals,7,S 280; S 320; S 500; S 600
+Mercedes-Benz,S-Class,1997,transmission,RDW register; RDW EU type approvals,44,S 300 TURBODIESEL; S 320; S 280 SEDAN; S 600 SEDAN LANG
+Mercedes-Benz,S-Class,1998,"cc, transmission",RDW register; RDW EU type approvals,15,S 300 TURBODIESEL; S 420; S 600; S 280
+Mercedes-Benz,S-Class,1998,transmission,RDW register; RDW EU type approvals,1,S 280
+Mercedes-Benz,S-Class,1999,transmission,RDW register; RDW EU type approvals,1,S 300 TURBODIESEL
+Mercedes-Benz,S-Class,2015,fuel,RDW register; RDW EU type approvals,1,S63 AMG 4MATIC
+Mercedes-Benz,S-Class,2016,fuel,RDW register; RDW EU type approvals,1,S 300 H
+Mercedes-Benz,S-Class,2021,transmission,RDW register; RDW EU type approvals,8,S 350 D 4MATIC; S 450 4MATIC; S 500 4MATIC; S 400 D 4MATIC
+Mercedes-Benz,S-Class,2022,transmission,RDW register; RDW EU type approvals,9,S 350 D 4MATIC; S 450; S 450 4MATIC; S 580 4MATIC
+Mercedes-Benz,S-Class,2023,transmission,RDW register; RDW EU type approvals,7,S 450 E; S 350 D 4MATIC; S 580 4MATIC; S 580 E
+Mercedes-Benz,S-Class,2024,transmission,RDW register; RDW EU type approvals,13,S 450 4MATIC; S 580 E; S 450 E; S 580 E MAYBACH
+Mercedes-Benz,S-Class,2025,transmission,RDW register; RDW EU type approvals,12,S 450 D 4MATIC; S 580 4MATIC; S 350 D 4MATIC; S 450 4MATIC
+Mercedes-Benz,S-Class,2026,transmission,RDW register; RDW EU type approvals,10,S 450 D 4MATIC; MERCEDES-MAYBACH S 580; MERCEDES-MAYBACH S 580 E; S 350 D 4MATIC
+Mercedes-Benz,SL,1990,"cc, transmission",RDW register; RDW EU type approvals,2,300SL CABRIOLET; 500 SL
+Mercedes-Benz,SL,1990,transmission,RDW register; RDW EU type approvals,174,300 SL U9; 500 SL U9; 300 SL-24 U9; 500 SL
+Mercedes-Benz,SL,1991,"cc, transmission",RDW register; RDW EU type approvals,3,300 SL U9; 300 SL U9 CABRIOLET; 500 SL U9
+Mercedes-Benz,SL,1991,transmission,RDW register; RDW EU type approvals,196,500 SL U9; 300 SL-24 U9; 300 SL U9; 500 SL
+Mercedes-Benz,SL,1992,"cc, transmission",RDW register; RDW EU type approvals,7,300 SL-24 U9; 500 SL U9; 300 SL-24 CABRIOLET; 300 SL U9
+Mercedes-Benz,SL,1992,transmission,RDW register; RDW EU type approvals,295,500 SL U9; 300 SL-24 U9; 300 SL U9; 500 SL
+Mercedes-Benz,SL,1993,"cc, transmission",RDW register; RDW EU type approvals,2,300 SL; 300 SL U9
+Mercedes-Benz,SL,1993,transmission,RDW register; RDW EU type approvals,200,300 SL-24 U9; 300 SL U9; SL 320 ROADSTER U9; 500 SL U9
+Mercedes-Benz,SL,1994,"cc, transmission",RDW register; RDW EU type approvals,2,320 SL; 350 SL
+Mercedes-Benz,SL,1994,transmission,RDW register; RDW EU type approvals,140,SL 320 ROADSTER; SL 320 ROADSTER U9; SL 280 ROADSTER U9; SL 280 ROADSTER
+Mercedes-Benz,SL,1995,"cc, transmission",RDW register; RDW EU type approvals,2,SL 280 ROADSTER
+Mercedes-Benz,SL,1995,transmission,RDW register; RDW EU type approvals,117,SL 320 ROADSTER; SL 280 ROADSTER; SL 500 ROADSTER; SL 320
+Mercedes-Benz,SL,1996,"cc, transmission",RDW register; RDW EU type approvals,1,SL 60 AMG ROADSTER
+Mercedes-Benz,SL,1996,transmission,RDW register; RDW EU type approvals,121,SL 320 ROADSTER; SL 500 ROADSTER; SL 280 ROADSTER; SL 600 ROADSTER
+Mercedes-Benz,SL,1997,"cc, transmission",RDW register; RDW EU type approvals,8,SL 320; SL 280; SL 280 ROADSTER; SL 500
+Mercedes-Benz,SL,1997,transmission,RDW register; RDW EU type approvals,98,SL 320 ROADSTER; SL 280 ROADSTER; SL 320; SL 500 ROADSTER
+Mercedes-Benz,SL,1998,"cc, transmission",RDW register; RDW EU type approvals,6,SL 320; SL 600; SL 500
+Mercedes-Benz,SL,1998,transmission,RDW register; RDW EU type approvals,5,SL 320; SL 280; SL 600
+Mercedes-Benz,SL,2005,transmission,RDW register; RDW EU type approvals,1,SL 350
+Mercedes-Benz,SL,2026,transmission,RDW register; RDW EU type approvals,1,AMG SL 63 S E PERFORMANCE
+Mercedes-Benz,SLK,1996,"cc, transmission",RDW register; RDW EU type approvals,60,170 447; 170 435; SLK CABRIOLET
+Mercedes-Benz,SLK,1996,transmission,RDW register; RDW EU type approvals,22,170 435; 170 447; SLK 200; MERCEDES SLK200
+Mercedes-Benz,SLK,1997,"cc, transmission",RDW register; RDW EU type approvals,521,SLK 230 KOMPRESSOR; SLK 200; 170 447; 170 435
+Mercedes-Benz,SLK,1997,transmission,RDW register; RDW EU type approvals,355,SLK 230 KOMPRESSOR; SLK 200; SLK 230; 170 435
+Mercedes-Benz,SLK,1998,"cc, transmission",RDW register; RDW EU type approvals,361,SLK 230 KOMPRESSOR; SLK 200; 170 447; 170 435
+Mercedes-Benz,SLK,1998,transmission,RDW register; RDW EU type approvals,157,SLK 230 KOMPRESSOR; SLK 200; SLK 200 KOMPRESSOR; 170 435
+Mercedes-Benz,SLK,1999,"cc, transmission",RDW register; RDW EU type approvals,9,SLK 230 KOMPRESSOR; SLK 200; 170 447
+Mercedes-Benz,SLK,1999,transmission,RDW register; RDW EU type approvals,3,SLK 230 KOMPRESSOR; 170 447
+Mercedes-Benz,SLK,2000,"cc, transmission",RDW register; RDW EU type approvals,1,SLK 230 KOMPRESSOR
+Mercedes-Benz,SLK,2003,transmission,RDW register; RDW EU type approvals,1,SLK 230 KOMPRESSOR
+Mercedes-Benz,Sprinter,1997,transmission,RDW register; RDW EU type approvals,1,SPRINTER
+Mercedes-Benz,Sprinter,2000,cc,RDW register; RDW EU type approvals,1,208 CDI
+Mercedes-Benz,Sprinter,2001,cc,RDW register; RDW EU type approvals,1,316 CDI
+Mercedes-Benz,Sprinter,2016,fuel,RDW register; RDW EU type approvals,2,SPRINTER
+Mercedes-Benz,Sprinter,2021,transmission,RDW register; RDW EU type approvals,3,SPRINTER
+Mercedes-Benz,Sprinter,2023,transmission,RDW register; RDW EU type approvals,1,SPRINTER
+Mercedes-Benz,Sprinter,2024,transmission,RDW register; RDW EU type approvals,1,SPRINTER
+Mercedes-Benz,V-Class,1997,"cc, transmission",RDW register; RDW EU type approvals,1,V230 TD
+Mercedes-Benz,V-Class,2020,transmission,RDW register; RDW EU type approvals,1,V-KLASSE
+Mercedes-Benz,V-Class,2022,transmission,RDW register; RDW EU type approvals,2,V-KLASSE
+Mercedes-Benz,V-Class,2025,transmission,RDW register; RDW EU type approvals,6,V-KLASSE
+Mercedes-Benz,V-Class,2026,transmission,RDW register; RDW EU type approvals,5,V-KLASSE
+Mercedes-Benz,Vito Tourer,1996,transmission,RDW register; RDW EU type approvals,1,VITO 113
+Mercedes-Benz,Vito Tourer,1997,"cc, transmission",RDW register; RDW EU type approvals,2,VITO 108 D; VITO 110 D
+Mercedes-Benz,Vito Tourer,1997,transmission,RDW register; RDW EU type approvals,1,"VITO,113"
+Mercedes-Benz,Vito Tourer,1999,"cc, transmission",RDW register; RDW EU type approvals,1,VITO 113
+Mercedes-Benz,Vito Tourer,2020,transmission,RDW register; RDW EU type approvals,2,VITO TOURER
+Mercedes-Benz,Vito Tourer,2021,transmission,RDW register; RDW EU type approvals,1,VITO TOURER
+Mercedes-Benz,Vito Tourer,2022,transmission,RDW register; RDW EU type approvals,4,VITO TOURER
+Mercedes-Benz,Vito Tourer,2023,transmission,RDW register; RDW EU type approvals,32,VITO TOURER
+Mercedes-Benz,Vito Tourer,2024,transmission,RDW register; RDW EU type approvals,13,VITO TOURER
+Mercedes-Benz,Vito Tourer,2025,transmission,RDW register; RDW EU type approvals,1,VITO TOURER
+Mercedes-Benz,Vito Tourer,2026,transmission,RDW register; RDW EU type approvals,5,VITO TOURER
+Mercedes-Benz,190,,all (model not found in sources),RDW register; RDW EU type approvals,0,

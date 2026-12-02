@@ -376,3 +376,87 @@
 | Daihatsu | 2024 | 0 | 0 | 0 |
 | Daihatsu | 2025 | 0 | 0 | 0 |
 | Daihatsu | 2026 | 0 | 0 | 0 |
+
+### Mercedes-Benz — built 2026-12-02 08:36
+
+| Brand | Year | records kept | records missing required fields | versions out of scope |
+|---|---|---|---|---|
+| Mercedes-Benz | 1990 | 0 | 276 | 360 |
+| Mercedes-Benz | 1991 | 0 | 282 | 359 |
+| Mercedes-Benz | 1992 | 0 | 348 | 358 |
+| Mercedes-Benz | 1993 | 0 | 373 | 321 |
+| Mercedes-Benz | 1994 | 0 | 296 | 297 |
+| Mercedes-Benz | 1995 | 0 | 248 | 320 |
+| Mercedes-Benz | 1996 | 0 | 224 | 481 |
+| Mercedes-Benz | 1997 | 14 | 470 | 557 |
+| Mercedes-Benz | 1998 | 327 | 149 | 797 |
+| Mercedes-Benz | 1999 | 645 | 20 | 851 |
+| Mercedes-Benz | 2000 | 654 | 4 | 918 |
+| Mercedes-Benz | 2001 | 690 | 1 | 1097 |
+| Mercedes-Benz | 2002 | 659 | 3 | 1049 |
+| Mercedes-Benz | 2003 | 875 | 11 | 1061 |
+| Mercedes-Benz | 2004 | 971 | 14 | 1294 |
+| Mercedes-Benz | 2005 | 1141 | 8 | 1354 |
+| Mercedes-Benz | 2006 | 1248 | 0 | 1577 |
+| Mercedes-Benz | 2007 | 1222 | 0 | 1891 |
+| Mercedes-Benz | 2008 | 1726 | 0 | 1942 |
+| Mercedes-Benz | 2009 | 1586 | 0 | 1732 |
+| Mercedes-Benz | 2010 | 1712 | 0 | 1727 |
+| Mercedes-Benz | 2011 | 1850 | 0 | 2491 |
+| Mercedes-Benz | 2012 | 2222 | 0 | 3020 |
+| Mercedes-Benz | 2013 | 2301 | 0 | 2970 |
+| Mercedes-Benz | 2014 | 2475 | 0 | 3303 |
+| Mercedes-Benz | 2015 | 2635 | 1 | 3778 |
+| Mercedes-Benz | 2016 | 3005 | 2 | 3965 |
+| Mercedes-Benz | 2017 | 3288 | 0 | 3760 |
+| Mercedes-Benz | 2018 | 3019 | 0 | 3754 |
+| Mercedes-Benz | 2019 | 3314 | 2 | 4938 |
+| Mercedes-Benz | 2020 | 3123 | 4 | 3991 |
+| Mercedes-Benz | 2021 | 2493 | 52 | 3543 |
+| Mercedes-Benz | 2022 | 2536 | 51 | 3324 |
+| Mercedes-Benz | 2023 | 2242 | 44 | 2951 |
+| Mercedes-Benz | 2024 | 2104 | 78 | 3863 |
+| Mercedes-Benz | 2025 | 1513 | 93 | 860 |
+| Mercedes-Benz | 2026 | 880 | 96 | 872 |
+
+### Mercedes-Benz — built 2026-12-02 08:37
+
+| Brand | Year | records kept | records missing required fields | versions out of scope |
+|---|---|---|---|---|
+| Mercedes-Benz | 1990 | 0 | 276 | 360 |
+| Mercedes-Benz | 1991 | 0 | 282 | 359 |
+| Mercedes-Benz | 1992 | 0 | 348 | 358 |
+| Mercedes-Benz | 1993 | 0 | 376 | 318 |
+| Mercedes-Benz | 1994 | 0 | 297 | 296 |
+| Mercedes-Benz | 1995 | 0 | 264 | 304 |
+| Mercedes-Benz | 1996 | 0 | 336 | 369 |
+| Mercedes-Benz | 1997 | 14 | 543 | 484 |
+| Mercedes-Benz | 1998 | 327 | 154 | 792 |
+| Mercedes-Benz | 1999 | 645 | 22 | 849 |
+| Mercedes-Benz | 2000 | 660 | 6 | 910 |
+| Mercedes-Benz | 2001 | 700 | 3 | 1085 |
+| Mercedes-Benz | 2002 | 671 | 3 | 1037 |
+| Mercedes-Benz | 2003 | 889 | 11 | 1047 |
+| Mercedes-Benz | 2004 | 987 | 14 | 1278 |
+| Mercedes-Benz | 2005 | 1157 | 8 | 1338 |
+| Mercedes-Benz | 2006 | 1274 | 0 | 1551 |
+| Mercedes-Benz | 2007 | 1250 | 0 | 1863 |
+| Mercedes-Benz | 2008 | 1754 | 0 | 1914 |
+| Mercedes-Benz | 2009 | 1587 | 0 | 1731 |
+| Mercedes-Benz | 2010 | 1712 | 0 | 1727 |
+| Mercedes-Benz | 2011 | 1850 | 0 | 2491 |
+| Mercedes-Benz | 2012 | 2222 | 0 | 3020 |
+| Mercedes-Benz | 2013 | 2301 | 0 | 2970 |
+| Mercedes-Benz | 2014 | 2475 | 0 | 3303 |
+| Mercedes-Benz | 2015 | 2646 | 1 | 3767 |
+| Mercedes-Benz | 2016 | 3010 | 2 | 3960 |
+| Mercedes-Benz | 2017 | 3294 | 0 | 3754 |
+| Mercedes-Benz | 2018 | 3060 | 0 | 3713 |
+| Mercedes-Benz | 2019 | 3364 | 2 | 4888 |
+| Mercedes-Benz | 2020 | 3141 | 4 | 3973 |
+| Mercedes-Benz | 2021 | 2496 | 52 | 3540 |
+| Mercedes-Benz | 2022 | 2540 | 51 | 3320 |
+| Mercedes-Benz | 2023 | 2259 | 44 | 2934 |
+| Mercedes-Benz | 2024 | 2188 | 81 | 3776 |
+| Mercedes-Benz | 2025 | 1602 | 97 | 767 |
+| Mercedes-Benz | 2026 | 922 | 99 | 827 |

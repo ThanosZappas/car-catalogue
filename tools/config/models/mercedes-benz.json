@@ -6,7 +6,7 @@
     "MERCEDES "
   ],
   "designation": {
-    "regex": "^(AMG |MERCEDES-AMG |MAYBACH |MERCEDES-MAYBACH )?(EQ[ABCESV]|GL[ABCEKS]|GL|CL[ACKS]|CL|SL[CKRS]|SL|ML|[ABCEGRSTVX])[ -]?(\\d{2,3})(\\+?)(?:\\s?(D|E|H|CDI|CGI|BLUETEC|HYBRID|KOMPRESSOR|TURBO|AMG)\\b)?",
+    "regex": "^(AMG |MERCEDES-AMG |MAYBACH |MERCEDES-MAYBACH )?(EQ[ABCESTV]|GL[ABCEKS]|GL|CL[ACEKS]|CL|SL[CKRS]|SL|ML|[ABCEGRSTVX])[ -]?(\\d{2,3})(\\+?)(?:\\s?(D|E|H|CDI|CGI|BLUETEC|HYBRID|KOMPRESSOR|TURBO|AMG)\\b)?",
     "format": "{1:map} {2} {3}{4} {5:map}",
     "map": {
       "AMG": "AMG",
@@ -80,6 +80,13 @@
       ]
     },
     {
+      "name": "EQT",
+      "match": [
+        "re:EQT"
+      ],
+      "body": "MPV"
+    },
+    {
       "name": "EQV",
       "match": [
         "re:EQV"
@@ -151,6 +158,12 @@
       ]
     },
     {
+      "name": "CLE",
+      "match": [
+        "re:(?:MERCEDES-AMG |AMG )?CLE"
+      ]
+    },
+    {
       "name": "CLC",
       "match": [
         "re:CLC"
@@ -160,7 +173,8 @@
     {
       "name": "CLK",
       "match": [
-        "re:(?:MERCEDES-AMG |AMG )?CLK"
+        "re:(?:MERCEDES-AMG |AMG )?CLK",
+        "re:20[89] \\d{3}"
       ]
     },
     {
@@ -187,7 +201,8 @@
     {
       "name": "SLK",
       "match": [
-        "re:(?:MERCEDES-AMG |AMG )?SLK"
+        "re:(?:MERCEDES-AMG |AMG )?SLK",
+        "re:17[01] \\d{3}"
       ],
       "body": "CONVERTIBLE"
     },
@@ -196,7 +211,8 @@
       "match": [
         "re:(?:MERCEDES-AMG |AMG )?SL ?\\d",
         "re:\\d{3} ?SL\\b",
-        "SL-KLASSE"
+        "SL-KLASSE",
+        "re:(?:129|230) \\d{3}"
       ],
       "body": "CONVERTIBLE"
     },
@@ -204,7 +220,8 @@
       "name": "M-Class",
       "match": [
         "re:(?:MERCEDES-AMG |AMG )?ML ?\\d",
-        "M-KLASSE"
+        "M-KLASSE",
+        "re:16[34] \\d{3}"
       ],
       "body": "SUV"
     },
@@ -221,7 +238,9 @@
       "match": [
         "re:(?:MERCEDES-AMG |AMG )?G ?\\d",
         "G-KLASSE",
-        "re:\\d{3} ?G[ED]\\b"
+        "re:\\d{3} ?G[ED]\\b",
+        "G-CLASS",
+        "re:46[13] \\d{3}"
       ],
       "body": "SUV",
       "four_by_four": true
@@ -230,14 +249,18 @@
       "name": "A-Class",
       "match": [
         "re:(?:MERCEDES-AMG |AMG )?A ?\\d",
-        "A-KLASSE"
+        "A-KLASSE",
+        "A-CLASS",
+        "re:16[89] \\d{3}"
       ]
     },
     {
       "name": "B-Class",
       "match": [
         "re:B ?\\d",
-        "B-KLASSE"
+        "B-KLASSE",
+        "B-CLASS",
+        "ELECTRIC DRIVE"
       ],
       "body": "MPV"
     },
@@ -252,7 +275,9 @@
       "name": "C-Class",
       "match": [
         "re:(?:MERCEDES-AMG |AMG )?C ?\\d",
-        "C-KLASSE"
+        "C-KLASSE",
+        "C-CLASS",
+        "re:20[234] \\d{3}"
       ]
     },
     {
@@ -260,7 +285,9 @@
       "match": [
         "re:(?:MERCEDES-AMG |AMG )?E ?\\d",
         "E-KLASSE",
-        "re:\\d{3} ?(?:E|D|TE|TD|CE|CD|T|E-24|TE-24|CE-24)\\b"
+        "re:\\d{3} ?(?:E|D|TE|TD|CE|CD|T|E-24|TE-24|CE-24)\\b",
+        "E-CLASS",
+        "re:(?:124|210|211|212) \\d{3}"
       ]
     },
     {
@@ -268,14 +295,17 @@
       "match": [
         "re:(?:MERCEDES-AMG |AMG |MAYBACH |MERCEDES-MAYBACH )?S ?\\d",
         "S-KLASSE",
-        "re:\\d{3} ?(?:SE|SEL|SEC|SD|SDL)\\b"
+        "re:\\d{3} ?(?:SE|SEL|SEC|SD|SDL)\\b",
+        "S-CLASS",
+        "re:(?:140|220|221) \\d{3}"
       ]
     },
     {
       "name": "T-Class",
       "match": [
         "re:T ?\\d{3}",
-        "T-KLASSE"
+        "T-KLASSE",
+        "T-CLASS"
       ],
       "body": "MPV"
     },
@@ -284,7 +314,8 @@
       "match": [
         "re:V ?\\d",
         "V-KLASSE",
-        "VIANO"
+        "VIANO",
+        "V-CLASS"
       ],
       "body": "VAN"
     },
@@ -300,7 +331,9 @@
       "name": "Citan",
       "match": [
         "CITAN",
-        "CITAN TOURER"
+        "CITAN TOURER",
+        "ECITAN",
+        "E-CITAN"
       ],
       "body": "VAN"
     },
@@ -314,7 +347,11 @@
     {
       "name": "Sprinter",
       "match": [
-        "SPRINTER"
+        "SPRINTER",
+        "ESPRINTER",
+        "E-SPRINTER",
+        "re:9\\d\\d ",
+        "re:[2-5]\\d\\d CDI"
       ],
       "body": "VAN"
     },
