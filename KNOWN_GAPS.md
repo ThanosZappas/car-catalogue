@@ -45,4 +45,6 @@ What the catalogue does not cover yet, and why. Each line is something a later p
 ## App
 
 - English only; all text is in string resources, ready for a Greek translation.
-- Final colour palette and app logo will come from Kostas; the current ones are placeholders.
+- **App icon artwork rights:** the icon and its Impreza alternatives are made from car images Kostas
+  supplied (they appear to be other artists' illustrations and show makers' marks such as the Type R
+  badge). Confirm the right to use them before publishing the app outside personal use.

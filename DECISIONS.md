@@ -233,3 +233,8 @@ Choices made while building Car Catalogue, newest last. "Kostas" = answered by t
     Default: Sport, matching the black-and-yellow direction Kostas asked for the icon. In Sport light
     mode yellow stays on buttons and tiles but yellow text becomes dark gold (#7A5A00) for contrast;
     in Grape dark mode grape text uses a lighter tint (#DB86C4). "Use wallpaper colours" overrides both.
+61. **App icon:** Kostas's Civic Type R (EK9) image, cut out and only recoloured to racing yellow, above
+    the word CATALOGUE (Inter Display SemiBold, tracked to the car's body length, chalk on a carbon
+    gradient). Adaptive icon with foreground, background and monochrome (themed icon) layers.
+    Alternatives kept in `design/app-icons/`: Impreza in racing yellow and in its original blue.
+    Generator: `tools/icon/make_icon.py`.

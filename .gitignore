@@ -21,3 +21,6 @@ __pycache__/
 # Intermediate pipeline output: keep only the coverage reports
 tools/out/*
 !tools/out/*.coverage.txt
+
+# Icon candidate renders (the comparison pages in design/ embed them)
+design/icon-candidates/
