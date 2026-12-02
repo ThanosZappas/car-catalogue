@@ -34,7 +34,7 @@ class MainActivity : ComponentActivity() {
                 onDispose {}
             }
 
-            CarCatalogueTheme(darkTheme = dark, dynamicColor = settings.dynamicColor) {
+            CarCatalogueTheme(darkTheme = dark, palette = settings.palette, dynamicColor = settings.dynamicColor) {
                 AppRoot(container)
             }
         }

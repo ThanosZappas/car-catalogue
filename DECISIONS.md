@@ -224,3 +224,12 @@ Choices made while building Car Catalogue, newest last. "Kostas" = answered by t
     loads them from `https://cdn.jsdelivr.net/gh/ThanosZappas/car-catalogue@<commit>/`, pinned to a
     commit so cached copies never go stale. The set is re-encoded to stay under jsDelivr's ~50 MB
     limit per repository version.
+
+## Look and feel (Kostas, 2026-12-02)
+
+60. **Two palettes, switchable in Settings → Colours:** *Sport* (asphalt/carbon greys, steel, chalk,
+    racing yellow #FFC20E; the agent's proposal) and *Grape* (coffee bean, midnight violet, deep
+    purple, grape soda, with lilac #EDE4F5 in place of honeydew). Both have light and dark schemes.
+    Default: Sport, matching the black-and-yellow direction Kostas asked for the icon. In Sport light
+    mode yellow stays on buttons and tiles but yellow text becomes dark gold (#7A5A00) for contrast;
+    in Grape dark mode grape text uses a lighter tint (#DB86C4). "Use wallpaper colours" overrides both.

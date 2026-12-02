@@ -66,6 +66,7 @@ class DeviceTest {
             app.container.user.clearCompare(0)
             app.container.user.clearCompare(1)
             app.container.settings.setThemeMode(ThemeMode.SYSTEM)
+            app.container.settings.setPalette(gr.car_catalogue.data.settings.AppPalette.SPORT)
         }
         // Start through the shell, then wait for the first frame; start once more if it did not appear.
         repeat(2) { attempt ->
@@ -161,6 +162,9 @@ class DeviceTest {
         rule.onNodeWithText("Light").performClick()
         rule.waitUntil(5_000) { runBlocking { app.container.settings.settings.first().themeMode == ThemeMode.LIGHT } }
         shot("m1_06_settings_light")
+        rule.onNodeWithText("Grape: grape and lilac").performClick()
+        rule.waitUntil(5_000) { runBlocking { app.container.settings.settings.first().palette == gr.car_catalogue.data.settings.AppPalette.GRAPE } }
+        shot("m1_07_settings_grape")
         waitForText("Catalogue data: 2026", substring = true)
     }
 

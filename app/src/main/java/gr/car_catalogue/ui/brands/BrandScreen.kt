@@ -49,6 +49,7 @@ import gr.car_catalogue.data.catalogue.ModelEntity
 import gr.car_catalogue.data.catalogue.VariantRow
 import gr.car_catalogue.ui.LocalAppContainer
 import gr.car_catalogue.ui.components.BrandMark
+import gr.car_catalogue.ui.theme.LocalExtraColors
 import gr.car_catalogue.ui.components.CarPhoto
 import gr.car_catalogue.ui.components.Fmt
 import gr.car_catalogue.ui.components.VariantCard
@@ -72,7 +73,7 @@ fun BrandScreen(brandId: String, onBack: () -> Unit, onSearchBrand: () -> Unit, 
             Column(
                 Modifier
                     .fillMaxWidth()
-                    .background(Brush.radialGradient(listOf(cs.primaryContainer, cs.background), radius = 900f))
+                    .background(Brush.radialGradient(listOf(LocalExtraColors.current.glow, cs.background), radius = 900f))
                     .statusBarsPadding(),
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {

@@ -38,7 +38,17 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import gr.car_catalogue.BuildConfig
 import gr.car_catalogue.R
+import gr.car_catalogue.data.settings.AppPalette
 import gr.car_catalogue.data.settings.Settings
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import gr.car_catalogue.data.settings.ThemeMode
 import gr.car_catalogue.ui.LocalAppContainer
 import kotlinx.coroutines.launch
@@ -64,6 +74,30 @@ fun SettingsScreen(onBack: () -> Unit) {
         },
     ) { inner ->
         Column(Modifier.fillMaxSize().padding(inner).verticalScroll(rememberScrollState())) {
+            SectionTitle(stringResource(R.string.settings_palette))
+            Column(Modifier.selectableGroup()) {
+                listOf(
+                    Triple(AppPalette.SPORT, R.string.palette_sport, listOf(0xFF0C0D0F, 0xFF2B2E34, 0xFFFFC20E, 0xFFF4F2EC)),
+                    Triple(AppPalette.GRAPE, R.string.palette_grape, listOf(0xFF170F11, 0xFF5C164E, 0xFF9B287B, 0xFFEDE4F5)),
+                ).forEach { (palette, label, swatches) ->
+                    ListItem(
+                        headlineContent = { Text(stringResource(label)) },
+                        leadingContent = { RadioButton(selected = settings.palette == palette, onClick = null) },
+                        trailingContent = {
+                            Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                                swatches.forEach { c ->
+                                    Box(Modifier.size(18.dp).clip(CircleShape).background(Color(c)).border(1.dp, MaterialTheme.colorScheme.outlineVariant, CircleShape))
+                                }
+                            }
+                        },
+                        modifier = Modifier.selectable(
+                            selected = settings.palette == palette,
+                            role = Role.RadioButton,
+                            onClick = { scope.launch { repo.setPalette(palette) } },
+                        ),
+                    )
+                }
+            }
             SectionTitle(stringResource(R.string.settings_theme))
             Column(Modifier.selectableGroup()) {
                 listOf(

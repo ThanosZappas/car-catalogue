@@ -26,6 +26,7 @@ import androidx.compose.material.icons.automirrored.outlined.PlaylistAdd
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.outlined.FavoriteBorder
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalIconButton
@@ -59,6 +60,7 @@ import gr.car_catalogue.R
 import gr.car_catalogue.data.catalogue.CarDetail
 import gr.car_catalogue.data.user.SavedCar
 import gr.car_catalogue.domain.links.CarGr
+import gr.car_catalogue.ui.theme.LocalExtraColors
 import gr.car_catalogue.ui.LocalAppContainer
 import kotlinx.coroutines.launch
 
@@ -183,6 +185,7 @@ private fun FindUsedButton(d: CarDetail, onNoBrowser: () -> Unit) {
             }
         },
         modifier = Modifier.heightIn(min = 48.dp),
+        colors = ButtonDefaults.buttonColors(containerColor = LocalExtraColors.current.cta, contentColor = LocalExtraColors.current.onCta),
     ) {
         Icon(Icons.AutoMirrored.Outlined.OpenInNew, null, Modifier.size(18.dp))
         Spacer(Modifier.size(8.dp))

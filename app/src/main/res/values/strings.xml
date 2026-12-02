@@ -34,7 +34,7 @@
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
     <string name="settings_dynamic_color">Use wallpaper colours</string>
-    <string name="settings_dynamic_color_desc">Android 12 and later. Off keeps the Car Catalogue palette.</string>
+    <string name="settings_dynamic_color_desc">Android 12 and later. Replaces the palette above with colours from your wallpaper.</string>
     <string name="settings_about">About</string>
     <string name="settings_data_version">Catalogue data: %1$s</string>
     <string name="settings_app_version">App version: %1$s</string>
@@ -210,4 +210,7 @@
     <string name="settings_photos_download_desc">Photos are fetched once and kept in a cache of up to 150 MB. Everything else works offline.</string>
     <string name="settings_photos_cache">Photo cache: %1$s</string>
     <string name="settings_photos_clear">Clear</string>
+    <string name="settings_palette">Colours</string>
+    <string name="palette_sport">Sport: black and racing yellow</string>
+    <string name="palette_grape">Grape: grape and lilac</string>
 </resources>

@@ -55,6 +55,7 @@ import gr.car_catalogue.data.catalogue.ModelEntity
 import gr.car_catalogue.ui.LocalAppContainer
 import gr.car_catalogue.ui.brands.ModelCard
 import gr.car_catalogue.ui.components.BrandMark
+import gr.car_catalogue.ui.theme.LocalExtraColors
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
@@ -133,7 +134,7 @@ private fun Hero(onOpenSettings: () -> Unit, onSearch: (Boolean) -> Unit) {
     Box(
         Modifier
             .fillMaxWidth()
-            .background(Brush.radialGradient(listOf(cs.primaryContainer, cs.background), center = Offset(900f, 0f), radius = 1100f))
+            .background(Brush.radialGradient(listOf(LocalExtraColors.current.glow, cs.background), center = Offset(900f, 0f), radius = 1100f))
             .statusBarsPadding()
             .padding(start = 20.dp, end = 8.dp, bottom = 20.dp),
     ) {
@@ -178,9 +179,9 @@ private fun SearchPill(onSearch: (Boolean) -> Unit, modifier: Modifier = Modifie
         Text(hint, color = cs.onSurfaceVariant, modifier = Modifier.weight(1f).padding(horizontal = 12.dp), maxLines = 1)
         IconButton(
             onClick = { onSearch(true) },
-            modifier = Modifier.size(44.dp).clip(CircleShape).background(cs.primary),
+            modifier = Modifier.size(44.dp).clip(CircleShape).background(LocalExtraColors.current.cta),
         ) {
-            Icon(Icons.Outlined.Tune, contentDescription = stringResource(R.string.action_filters), tint = cs.onPrimary)
+            Icon(Icons.Outlined.Tune, contentDescription = stringResource(R.string.action_filters), tint = LocalExtraColors.current.onCta)
         }
     }
 }
