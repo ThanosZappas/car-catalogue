@@ -11,6 +11,10 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -125,7 +129,8 @@ private fun AddToListSheet(car: SavedCar, onDismiss: () -> Unit) {
     var newName by remember { mutableStateOf("") }
 
     ModalBottomSheet(onDismissRequest = onDismiss) {
-        Column(Modifier.padding(bottom = 16.dp)) {
+        // imePadding keeps the name field and its button above the keyboard.
+        Column(Modifier.imePadding().padding(bottom = 16.dp)) {
             Text(stringResource(R.string.add_to_list), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(horizontal = 20.dp))
             Spacer(Modifier.height(8.dp))
             lists.forEach { l ->
@@ -140,18 +145,21 @@ private fun AddToListSheet(car: SavedCar, onDismiss: () -> Unit) {
             }
             if (lists.isNotEmpty()) HorizontalDivider(Modifier.padding(vertical = 8.dp))
             Row(Modifier.padding(horizontal = 20.dp), verticalAlignment = Alignment.CenterVertically) {
+                val create = {
+                    val name = newName.trim()
+                    if (name.isNotEmpty()) scope.launch { val id = user.createList(name); user.addToList(id, car); newName = "" }
+                }
                 OutlinedTextField(
                     value = newName,
                     onValueChange = { newName = it.take(60) },
                     label = { Text(stringResource(R.string.new_list_name)) },
                     singleLine = true,
+                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+                    keyboardActions = KeyboardActions(onDone = { create() }),
                     modifier = Modifier.weight(1f),
                 )
                 TextButton(
-                    onClick = {
-                        val name = newName.trim()
-                        scope.launch { val id = user.createList(name); user.addToList(id, car); newName = "" }
-                    },
+                    onClick = { create() },
                     enabled = newName.isNotBlank(),
                     modifier = Modifier.heightIn(min = 48.dp),
                 ) { Text(stringResource(R.string.create_and_add)) }

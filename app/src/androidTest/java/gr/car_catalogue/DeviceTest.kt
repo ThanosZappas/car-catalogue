@@ -12,15 +12,18 @@ import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performImeAction
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.test.core.app.ApplicationProvider
+import androidx.test.espresso.Espresso.closeSoftKeyboard
 import androidx.test.espresso.Espresso.pressBack
 import androidx.test.espresso.intent.Intents
 import androidx.test.espresso.intent.Intents.intended
@@ -111,6 +114,24 @@ class DeviceTest {
         waitForText(expect)
         rule.onAllNodesWithText(expect).onFirst().performClick()
         waitForText("Road tax", substring = true)
+        // The keyboard from the search field is still sliding away; taps on the bottom bar would hit it.
+        closeSoftKeyboard()
+        waitForKeyboardGone()
+    }
+
+    /** Waits until no input-method window is on screen (its exit animation outlives closeSoftKeyboard). */
+    private fun waitForKeyboardGone(timeoutMs: Long = 4_000) {
+        val ui = InstrumentationRegistry.getInstrumentation().uiAutomation
+        ui.serviceInfo = ui.serviceInfo.apply {
+            flags = flags or android.accessibilityservice.AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS
+        }
+        val deadline = System.currentTimeMillis() + timeoutMs
+        while (System.currentTimeMillis() < deadline) {
+            if (ui.windows.none { it.type == android.view.accessibility.AccessibilityWindowInfo.TYPE_INPUT_METHOD }) break
+            Thread.sleep(100)
+        }
+        Thread.sleep(300)
+        rule.waitForIdle()
     }
 
     // --- M1 -------------------------------------------------------------------------------------
@@ -220,7 +241,8 @@ class DeviceTest {
         rule.onNodeWithContentDescription("Add to list").performClick()
         waitForText("List name")
         rule.onNode(hasSetTextAction()).performTextInput("Device test list")
-        rule.onNodeWithText("Create and add").performClick()
+        rule.onNode(hasSetTextAction()).performImeAction()   // keyboard "Done" creates the list
+        waitForText("Device test list")
         shot("m6_01_add_to_list")
         pressBack(); pressBack(); pressBack()
         tab("Lists")
@@ -261,6 +283,32 @@ class DeviceTest {
         val back = user.lists().first().first { it.name == "Round trip" }
         assertEquals(1, back.itemCount)
         user.deleteList(back.id)
+    }
+
+    // --- M9 -------------------------------------------------------------------------------------
+
+    @Test
+    fun m9_carPageShowsPhotoAndCredit() {
+        openFirstCar("corolla 1.8 hybrid", "Corolla 1.8 Hybrid")
+        // The photo comes from the CDN; give the first download a moment.
+        rule.waitUntil(15_000) {
+            rule.onAllNodesWithContentDescription("Photo of a Toyota Corolla", substring = true).fetchSemanticsNodes().isNotEmpty()
+        }
+        Thread.sleep(1_500)
+        shot("m9_01_car_photo")
+        rule.onNodeWithText("Photo:", substring = true).performScrollTo()
+        shot("m9_02_photo_credit")
+    }
+
+    @Test
+    fun m9_photoSettings() {
+        tab("Brands"); waitForText("Toyota"); Thread.sleep(1_500); shot("m9_03_brands")
+        tab("Explore")
+        rule.onNodeWithContentDescription("Settings").performClick()
+        waitForText("Download car photos")
+        rule.onNodeWithText("Photo cache", substring = true).performScrollTo()
+        shot("m9_04_photo_settings")
+        rule.onNodeWithText("Clear").performClick()
     }
 
     // --- M7 -------------------------------------------------------------------------------------
