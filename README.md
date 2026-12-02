@@ -1,15 +1,52 @@
-# Car Catalogue
+<p align="center">
+  <img src="docs/images/icon.png" width="112" alt="Car Catalogue app icon">
+</p>
 
-Offline-first Android catalogue of car variants sold in Europe, model years 1990–2026, with specs,
-the Greek annual road tax (τέλος κυκλοφορίας, estimate), favourites and lists, a two-car compare,
-and a link to used listings on car.gr. No ads, no login, no analytics. Open source, non-commercial.
+<h1 align="center">Car Catalogue</h1>
 
-Brands: Toyota, Lexus, Honda, Nissan, Mazda, Mitsubishi, Subaru, Suzuki, Daihatsu, Mercedes-Benz —
-about 5,600 variants in 249 models. Adding a brand is configuration only (see below).
+<p align="center">
+  An offline Android catalogue of 5,600 car variants sold in Europe from 1990 to 2026:<br>
+  specs, the Greek road tax, favourites and lists, and a side-by-side compare.<br>
+  No ads, no login, no analytics.
+</p>
+
+<p align="center">
+  <img src="docs/images/screens/01_explore.webp" width="180" alt="Explore">
+  <img src="docs/images/screens/04_car.webp" width="180" alt="A car's page with photo and key figures">
+  <img src="docs/images/screens/05_car_specs.webp" width="180" alt="Greek road tax and specs">
+  <img src="docs/images/screens/06_compare.webp" width="180" alt="Two cars compared">
+</p>
+<p align="center">
+  <img src="docs/images/screens/03_brand.webp" width="180" alt="A brand's models">
+  <img src="docs/images/screens/07_search.webp" width="180" alt="Search results">
+  <img src="docs/images/screens/09_settings_grape.webp" width="180" alt="Settings in the Grape theme">
+  <img src="docs/images/screens/10_explore_light.webp" width="180" alt="Light mode">
+</p>
+
+## Features
+
+- **About 5,600 variants in 249 models** from Toyota, Lexus, Honda, Nissan, Mazda, Mitsubishi, Subaru,
+  Suzuki, Daihatsu and Mercedes-Benz, model years 1990–2026, including vans and pickups.
+- **Search** by model, engine size, engine code or power, and filter by brand, years, fuel, gearbox,
+  body, drive, engine size and power.
+- **Specs from official registers**: engine size, power, fuel, gearbox, drive, CO₂ (NEDC and WLTP),
+  consumption, weight and engine code. Nothing is guessed; a value the sources don't have stays empty.
+- **Greek road tax** (τέλος κυκλοφορίας): an estimate for each registration year, by engine size or
+  CO₂, from the official AADE tariffs.
+- **Favourites and lists**, with export to a file and import back.
+- **Compare** two cars side by side, with the better value in each row highlighted.
+- **Find used**: opens the model's used-car listings on car.gr.
+- **Photos** from Wikimedia Commons, with author and licence on every car page. They can be turned off.
+- **Two colour themes**, Sport (black and racing yellow) and Grape, each in light and dark.
+- **Works offline.** The catalogue is inside the app; the internet is used only for photos.
+  No ads, no account, no analytics, and the only permission is internet access.
+
+Open source and non-commercial.
 
 - Choices and their reasons: [`DECISIONS.md`](DECISIONS.md)
 - What is not covered yet: [`KNOWN_GAPS.md`](KNOWN_GAPS.md)
 - Cars the sources could not complete: [`missing_cars.csv`](missing_cars.csv)
+- Adding a brand is configuration only (see [Adding a brand](#adding-a-brand)).
 
 ## Build the app
 
@@ -105,7 +142,16 @@ tools/devicetest/run.sh "" /tmp/shots        # all tests; screenshots are pulled
 tools/devicetest/run.sh m5 /tmp/shots        # only the M5 tests
 ```
 
-They take over the phone's screen for a few minutes. On MIUI phones, scripted taps and `pm clear` are
+The README screenshots come from the same phone:
+
+```bash
+tools/devicetest/readme_shots.sh             # 10 screens into docs/images/screens/
+```
+
+It signs the test build with the release key, so it installs over the installed app without wiping its
+data, captures only the app's own window, and puts the release build back afterwards.
+
+The tests take over the phone's screen for a few minutes. On MIUI phones, scripted taps and `pm clear` are
 blocked unless "USB debugging (Security settings)" is on; the instrumented tests work without it.
 
 ## Licence

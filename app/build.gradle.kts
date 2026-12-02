@@ -47,6 +47,14 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.findByName("release")
         }
+        debug {
+            // Opt-in (-PcarCatalogue.signDebugWithReleaseKey=true): sign the debug and test APKs with the
+            // release key, so they install over the release build on a phone without wiping its data.
+            // Used by tools/devicetest/readme_shots.sh.
+            if (providers.gradleProperty("carCatalogue.signDebugWithReleaseKey").orNull == "true") {
+                signingConfigs.findByName("release")?.let { signingConfig = it }
+            }
+        }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

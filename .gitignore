@@ -24,3 +24,6 @@ tools/out/*
 
 # Icon candidate renders (the comparison pages in design/ embed them)
 design/icon-candidates/
+
+# Full-size phone captures for the README (tools/devicetest/readme_shots.sh)
+tools/devicetest/readme-raw/

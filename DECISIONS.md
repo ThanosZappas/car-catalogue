@@ -238,3 +238,10 @@ Choices made while building Car Catalogue, newest last. "Kostas" = answered by t
     gradient). Adaptive icon with foreground, background and monochrome (themed icon) layers.
     Alternatives kept in `design/app-icons/`: Impreza in racing yellow and in its original blue.
     Generator: `tools/icon/make_icon.py`.
+62. **README screenshots from the real phone:** `tools/devicetest/readme_shots.sh` runs an instrumented
+    tour (`ReadmeScreenshots`) that captures only the app's own window (no status bar, notifications
+    or other apps' chat bubbles), so private content cannot end up in the repository. For that run the
+    debug and test APKs are signed with the release key (opt-in Gradle property
+    `carCatalogue.signDebugWithReleaseKey`), so they install over the release build without wiping
+    Kostas's data; the tour restores the settings and compare slots it changes, and the script puts
+    the release build back. Images: 540 px WebP with rounded corners in `docs/images/screens/`.
