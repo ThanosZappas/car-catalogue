@@ -234,9 +234,23 @@ class DeviceTest {
 
     // --- M6 -------------------------------------------------------------------------------------
 
+    /** Opens a car through Brands -> brand -> model, without the search keyboard. */
+    private fun openCarViaBrand(brand: String, model: String, variant: String) {
+        tab("Brands")
+        waitForText(brand)
+        rule.onNodeWithText(brand).performClick()
+        waitForText(brand)
+        rule.onNode(hasScrollAction()).performScrollToNode(hasText(model))
+        rule.onAllNodesWithText(model).onFirst().performClick()
+        waitForText(variant)
+        rule.onAllNodesWithText(variant).onFirst().performClick()
+        waitForText("Road tax", substring = true)
+        rule.waitForIdle()
+    }
+
     @Test
     fun m6_favouriteAndListFromCarPage() {
-        openFirstCar("prius", "Prius 1.8 Hybrid")
+        openCarViaBrand("Toyota", "Prius", "Prius 1.8 Hybrid")
         rule.onNodeWithContentDescription("Save to favourites").performClick()
         rule.onNodeWithContentDescription("Add to list").performClick()
         waitForText("List name")
@@ -244,7 +258,10 @@ class DeviceTest {
         rule.onNode(hasSetTextAction()).performImeAction()   // keyboard "Done" creates the list
         waitForText("Device test list")
         shot("m6_01_add_to_list")
-        pressBack(); pressBack(); pressBack()
+        closeSoftKeyboard()
+        pressBack()                       // close the sheet
+        waitForKeyboardGone()
+        pressBack(); pressBack(); pressBack()   // car -> model -> brand -> Brands tab
         tab("Lists")
         waitForText("Device test list")
         shot("m6_02_lists")
