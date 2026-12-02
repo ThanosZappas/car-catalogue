@@ -29,6 +29,10 @@ class CatalogueRepository(private val db: CatalogueDatabase) {
 
     suspend fun count(text: String, filters: SearchFilters): Int = dao.count(SearchSql.count(text, filters))
 
+    /** Most common variant matching [text], or null. */
+    suspend fun firstMatch(text: String): VariantRow? =
+        dao.searchList(SearchSql.rows(text, SearchFilters(), SortOrder.POPULAR, limit = 1)).firstOrNull()
+
     fun models(brandId: String): Flow<List<ModelEntity>> = dao.modelsOfBrand(brandId)
 
     fun popularModels(limit: Int = 12): Flow<List<ModelEntity>> = dao.popularModels(limit)

@@ -16,6 +16,9 @@ interface CatalogueDao {
     @RawQuery
     suspend fun count(query: SupportSQLiteQuery): Int
 
+    @RawQuery
+    suspend fun searchList(query: SupportSQLiteQuery): List<VariantRow>
+
     @Query("SELECT * FROM model WHERE brand_id = :brandId ORDER BY name COLLATE NOCASE")
     fun modelsOfBrand(brandId: String): Flow<List<ModelEntity>>
 

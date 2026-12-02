@@ -1,6 +1,6 @@
 Coverage — Lexus
   records (variant-years) kept : 1482
-  variants after merging       : 98 in 14 models
+  variants after merging       : 128 in 14 models
   missing required fields      : 74 records (150 cars)
   out of scope (imports etc.)  : 627 versions
   expected models with no data : none

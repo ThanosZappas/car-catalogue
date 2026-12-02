@@ -1,8 +1,8 @@
 Coverage — Nissan
   records (variant-years) kept : 5453
-  variants after merging       : 394 in 38 models
+  variants after merging       : 431 in 38 models
   missing required fields      : 582 records (8833 cars)
-  out of scope (imports etc.)  : 3433 versions
+  out of scope (imports etc.)  : 3435 versions
   expected models with no data : none
   optional fields (share of kept records):
     horsepower 99% | drivetrain 74% | body 100% | CO2 NEDC 86% | CO2 WLTP 19% | consumption 80% | weight 100% | engine code 94% | generation 0% | photo 0%

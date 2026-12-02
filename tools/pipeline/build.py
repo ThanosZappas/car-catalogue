@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import collections
 import datetime as dt
+import hashlib
 import json
 import math
 import re
@@ -242,7 +243,12 @@ def resolve(g: dict, fuel_rows: list[dict], t: dict, model_cfg: dict, var_gearbo
     if body is None:
         codes_b = {r.get("codecarrosserietype") for r in t.get("body", [])} - {None}
         mapped = {TGK_BODY[c] for c in codes_b if c in TGK_BODY}
-        body = mapped.pop() if len(mapped) == 1 else INRICHTING_BODY.get(g.get("inrichting"))
+        registered = INRICHTING_BODY.get(g.get("inrichting"))
+        if mapped == {"MPV"} and registered in ("HATCHBACK", "SEDAN", "WAGON", "SUV"):
+            # EU code AF ("multi-purpose") is also used for tall hatchbacks; the register says which.
+            body = registered
+        else:
+            body = mapped.pop() if len(mapped) == 1 else registered
 
     co2_nedc = co2_wltp = cons_nedc = cons_wltp = None
     if comb:
@@ -285,7 +291,8 @@ def resolve(g: dict, fuel_rows: list[dict], t: dict, model_cfg: dict, var_gearbo
 
 # --- variants -------------------------------------------------------------------------------------
 
-KEY = ("model", "cc", "fuel", "transmission", "kw", "drivetrain", "body")
+# "family" = EU type-approval number without its revision: a new generation gets a new one.
+KEY = ("model", "cc", "fuel", "transmission", "kw", "drivetrain", "body", "family")
 TAILGATE = {"HATCHBACK", "WAGON", "SUV", "MPV"}  # RDW counts side doors only
 KW_TOLERANCE = 2          # versions within 2 kW are the same engine tune (revision rounding)
 NATIONAL_MIN_CARS = 3     # pre-1998 versions with fewer cars are treated as imports or data errors
@@ -323,6 +330,7 @@ def trim_years(by_year: dict[int, int]) -> list[list[int]]:
 def merge_variants(brand: dict, records: list[dict], dropped: list[dict]) -> list[dict]:
     for r in records:
         r["kw"] = int(round(r["kw"])) if r["kw"] else None
+        r["family"] = r["approval"].rsplit("*", 1)[0] if (r["approval"] or "").startswith("e") else None
     groups: dict[tuple, list[dict]] = collections.defaultdict(list)
     for r in records:
         groups[tuple(r[k] for k in KEY)].append(r)
@@ -333,12 +341,12 @@ def merge_variants(brand: dict, records: list[dict], dropped: list[dict]) -> lis
         if k not in groups or k[4] is None:
             continue
         near = [o for o in groups if o != k and o[4] is not None and abs(o[4] - k[4]) <= KW_TOLERANCE
-                and o[:4] == k[:4] and o[5:] == k[5:] and pop(o) >= pop(k)]
+                and o[:4] == k[:4] and o[5:] == k[5:] and pop(o) >= pop(k)]  # same family (k[7]) only
         if near:
             groups[max(near, key=pop)].extend(groups.pop(k))
     # 2. Records with unknown power/drive/body join the most common sibling that matches the rest.
-    for k in sorted([k for k in groups if any(v is None for v in k[4:])], key=pop):
-        sib = [o for o in groups if o != k and all(a == b or a is None for a, b in zip(k, o))]
+    for k in sorted([k for k in groups if any(v is None for v in k[4:7])], key=pop):
+        sib = [o for o in groups if o != k and o[7] == k[7] and all(a == b or a is None for a, b in zip(k[:7], o[:7]))]
         if sib:
             groups[max(sib, key=pop)].extend(groups.pop(k))
     variants = []
@@ -364,7 +372,7 @@ def _rng(values):
 
 
 def make_variant(brand: dict, k: tuple, span: list[int], rs: list[dict]) -> dict:
-    model, cc, fuel, trans, kw, drive, body = k
+    model, cc, fuel, trans, kw, drive, body, family = k
     gearboxes = collections.Counter(r["gearbox"] for r in rs if r["gearbox"])
     gearbox = gearboxes.most_common(1)[0][0] if gearboxes else None
     door_counts = collections.Counter(r["doors"] for r in rs if r["doors"])
@@ -385,7 +393,7 @@ def make_variant(brand: dict, k: tuple, span: list[int], rs: list[dict]) -> dict
     name = desig.most_common(1)[0][0] if desig else display_name(model, cc, fuel)
     vid = "/".join([brand["id"], slug(model), "-".join(str(x) for x in [
         f"{cc}cc" if cc else "ev", slug(fuel), slug(trans), f"{kw}kw" if kw else "xkw",
-        slug(drive or "x"), slug(body or "x"), span[0]])])
+        slug(drive or "x"), slug(body or "x"), span[0]] + ([hashlib.sha1(family.encode()).hexdigest()[:6]] if family else []))])
     return {
         "id": vid, "brand_id": brand["id"], "model": model, "name": name,
         "year_from": span[0], "year_to": span[-1], "engine_cc": cc, "fuel": fuel,

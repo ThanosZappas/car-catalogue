@@ -1,8 +1,8 @@
 Coverage — Mitsubishi
   records (variant-years) kept : 3136
-  variants after merging       : 275 in 21 models
+  variants after merging       : 303 in 21 models
   missing required fields      : 499 records (1403 cars)
-  out of scope (imports etc.)  : 1965 versions
+  out of scope (imports etc.)  : 1968 versions
   expected models with no data : none
   optional fields (share of kept records):
     horsepower 99% | drivetrain 73% | body 100% | CO2 NEDC 85% | CO2 WLTP 19% | consumption 84% | weight 100% | engine code 95% | generation 0% | photo 0%

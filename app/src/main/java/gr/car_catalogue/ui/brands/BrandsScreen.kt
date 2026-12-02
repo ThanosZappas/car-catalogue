@@ -43,7 +43,7 @@ fun BrandsScreen(onOpenBrand: (String) -> Unit) {
             modifier = Modifier.padding(horizontal = 20.dp, vertical = 16.dp),
         )
         LazyVerticalGrid(
-            columns = GridCells.Adaptive(minSize = 104.dp),
+            columns = GridCells.Adaptive(minSize = 108.dp),
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -59,7 +59,13 @@ fun BrandsScreen(onOpenBrand: (String) -> Unit) {
                     ) {
                         BrandMark(brand.name, size = 56.dp, logoAsset = brand.logoAsset)
                         Spacer(Modifier.height(8.dp))
-                        Text(brand.name, style = MaterialTheme.typography.labelLarge, textAlign = TextAlign.Center)
+                        Text(
+                            brand.name,
+                            style = MaterialTheme.typography.labelMedium,
+                            textAlign = TextAlign.Center,
+                            maxLines = 1,
+                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                        )
                     }
                 }
             }

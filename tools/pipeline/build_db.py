@@ -32,6 +32,8 @@ SOURCES = [
      "url": "https://opendata.rdw.nl/", "license": "CC0 1.0", "retrieved": TODAY},
     {"id": "wikipedia-en", "name": "English Wikipedia (curated facts, URL per field in provenance)",
      "url": "https://en.wikipedia.org/", "license": "CC BY-SA 4.0", "retrieved": TODAY},
+    {"id": "commons", "name": "Wikimedia Commons (photos; author and licence per photo)",
+     "url": "https://commons.wikimedia.org/", "license": "per photo", "retrieved": TODAY},
 ]
 FUEL_WORDS = {
     "PETROL": "petrol gasoline benzine", "DIESEL": "diesel", "HYBRID": "hybrid hev",
@@ -65,8 +67,23 @@ def load_brands() -> list[dict]:
     return sorted(json.loads((CONFIG / "brands.json").read_text())["brands"], key=lambda b: b["order"])
 
 
+PHOTOS_META = ROOT / "tools" / "raw" / "photos" / "photos.json"
+PHOTO_PREFIX = "v1/"  # path prefix on the photo host; bump when photos are re-encoded
+
+
+def load_photo_groups() -> tuple[dict[str, dict], dict[str, dict]]:
+    """(variant id -> photo group, group id -> photo metadata or missing)."""
+    gpath = OUT / "photo_groups.json"
+    groups = json.loads(gpath.read_text()) if gpath.exists() else []
+    meta = json.loads(PHOTOS_META.read_text()) if PHOTOS_META.exists() else {}
+    by_variant = {vid: g for g in groups for vid in g["variant_ids"]}
+    return by_variant, {gid: m for gid, m in meta.items() if m}
+
+
 def main() -> None:
     schema = roomdb.latest_schema()
+    group_of, photos = load_photo_groups()
+    generation_rows, image_rows = {}, []
     db_path = ASSET_DIR / "catalogue.db"
     con = roomdb.create(db_path, schema)
     brands = load_brands()
@@ -96,10 +113,31 @@ def main() -> None:
                 "popularity": sum(v["popularity"] for v in vs),
                 "car_gr_name": mcfg.get(model, {}).get("car_gr"),
             })
+            best_photo = None
+            for v in sorted(vs, key=lambda v: -v["popularity"]):
+                g = group_of.get(v["id"])
+                if g and g["id"] in photos and best_photo is None:
+                    best_photo = PHOTO_PREFIX + photos[g["id"]]["file"]
+            models_rows[-1]["image_path"] = best_photo
             for v in vs:
                 prov = v.get("provenance") or {}
+                g = group_of.get(v["id"])
+                if g and g["id"] not in generation_rows:
+                    generation_rows[g["id"]] = {
+                        "id": g["id"], "model_id": mid, "brand_id": b["id"], "code": None,
+                        "name": f"{model} ({g['year_from']}–{g['year_to']})" if g["year_from"] != g["year_to"] else f"{model} ({g['year_from']})",
+                        "year_from": g["year_from"], "year_to": g["year_to"],
+                    }
+                    m = photos.get(g["id"])
+                    if m:
+                        image_rows.append({
+                            "id": g["id"], "generation_id": g["id"], "body_type": None if g["body"] == "ANY" else g["body"],
+                            "path": PHOTO_PREFIX + m["file"], "width": m["width"], "height": m["height"],
+                            "author": m.get("author") or None, "license": m.get("license") or None,
+                            "license_url": m.get("license_url"), "source_url": m["source_url"],
+                        })
                 variant_rows.append({
-                    "id": v["id"], "brand_id": b["id"], "model_id": mid, "generation_id": None,
+                    "id": v["id"], "brand_id": b["id"], "model_id": mid, "generation_id": g["id"] if g else None,
                     "name": v["name"], "year_from": v["year_from"], "year_to": v["year_to"],
                     "engine_cc": v["engine_cc"], "fuel": v["fuel"], "fuel_detail": v["fuel_detail"],
                     "transmission": v["transmission"], "gearbox": v["gearbox"],
@@ -136,13 +174,16 @@ def main() -> None:
                 missing_rows.append([b["name"], m, "", "all (model not found in sources)", "RDW register; RDW EU type approvals", 0, ""])
 
     roomdb.insert(con, schema, "model", models_rows)
+    roomdb.insert(con, schema, "generation", list(generation_rows.values()))
     roomdb.insert(con, schema, "variant", variant_rows)
+    roomdb.insert(con, schema, "image", image_rows)
     roomdb.insert(con, schema, "source", SOURCES)
     con.execute("INSERT INTO variant_fts(variant_fts) VALUES('rebuild')")
     roomdb.insert(con, schema, "meta", [
         {"key": "built", "value": TODAY},
         {"key": "variant_count", "value": str(len(variant_rows))},
         {"key": "model_count", "value": str(len(models_rows))},
+        {"key": "photo_count", "value": str(len(image_rows))},
     ])
     con.commit()
     digest = content_hash(con)

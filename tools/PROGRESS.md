@@ -1,5 +1,5 @@
 
-### Toyota — built 2026-12-01 22:50
+### Toyota — built 2026-12-02 09:00
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@
 | Toyota | 2025 | 314 | 0 | 170 |
 | Toyota | 2026 | 240 | 38 | 153 |
 
-### Lexus — built 2026-12-01 22:50
+### Lexus — built 2026-12-02 09:00
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@
 | Lexus | 2025 | 85 | 0 | 3 |
 | Lexus | 2026 | 68 | 7 | 5 |
 
-### Honda — built 2026-12-01 22:50
+### Honda — built 2026-12-02 09:00
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -125,7 +125,7 @@
 | Honda | 2025 | 32 | 0 | 8 |
 | Honda | 2026 | 40 | 0 | 12 |
 
-### Nissan — built 2026-12-01 22:50
+### Nissan — built 2026-12-02 09:01
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -167,7 +167,7 @@
 | Nissan | 2025 | 88 | 48 | 52 |
 | Nissan | 2026 | 73 | 42 | 36 |
 
-### Mazda — built 2026-12-01 22:50
+### Mazda — built 2026-12-02 09:01
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -209,7 +209,7 @@
 | Mazda | 2025 | 230 | 5 | 7 |
 | Mazda | 2026 | 179 | 19 | 10 |
 
-### Mitsubishi — built 2026-12-01 22:50
+### Mitsubishi — built 2026-12-02 09:01
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -251,7 +251,7 @@
 | Mitsubishi | 2025 | 83 | 0 | 3 |
 | Mitsubishi | 2026 | 51 | 4 | 1 |
 
-### Subaru — built 2026-12-01 22:50
+### Subaru — built 2026-12-02 09:01
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -293,7 +293,7 @@
 | Subaru | 2025 | 17 | 0 | 6 |
 | Subaru | 2026 | 21 | 0 | 1 |
 
-### Suzuki — built 2026-12-01 22:50
+### Suzuki — built 2026-12-02 09:01
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -335,7 +335,7 @@
 | Suzuki | 2025 | 52 | 0 | 9 |
 | Suzuki | 2026 | 26 | 0 | 3 |
 
-### Daihatsu — built 2026-12-01 22:50
+### Daihatsu — built 2026-12-02 09:01
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|
@@ -377,49 +377,7 @@
 | Daihatsu | 2025 | 0 | 0 | 0 |
 | Daihatsu | 2026 | 0 | 0 | 0 |
 
-### Mercedes-Benz — built 2026-12-02 08:36
-
-| Brand | Year | records kept | records missing required fields | versions out of scope |
-|---|---|---|---|---|
-| Mercedes-Benz | 1990 | 0 | 276 | 360 |
-| Mercedes-Benz | 1991 | 0 | 282 | 359 |
-| Mercedes-Benz | 1992 | 0 | 348 | 358 |
-| Mercedes-Benz | 1993 | 0 | 373 | 321 |
-| Mercedes-Benz | 1994 | 0 | 296 | 297 |
-| Mercedes-Benz | 1995 | 0 | 248 | 320 |
-| Mercedes-Benz | 1996 | 0 | 224 | 481 |
-| Mercedes-Benz | 1997 | 14 | 470 | 557 |
-| Mercedes-Benz | 1998 | 327 | 149 | 797 |
-| Mercedes-Benz | 1999 | 645 | 20 | 851 |
-| Mercedes-Benz | 2000 | 654 | 4 | 918 |
-| Mercedes-Benz | 2001 | 690 | 1 | 1097 |
-| Mercedes-Benz | 2002 | 659 | 3 | 1049 |
-| Mercedes-Benz | 2003 | 875 | 11 | 1061 |
-| Mercedes-Benz | 2004 | 971 | 14 | 1294 |
-| Mercedes-Benz | 2005 | 1141 | 8 | 1354 |
-| Mercedes-Benz | 2006 | 1248 | 0 | 1577 |
-| Mercedes-Benz | 2007 | 1222 | 0 | 1891 |
-| Mercedes-Benz | 2008 | 1726 | 0 | 1942 |
-| Mercedes-Benz | 2009 | 1586 | 0 | 1732 |
-| Mercedes-Benz | 2010 | 1712 | 0 | 1727 |
-| Mercedes-Benz | 2011 | 1850 | 0 | 2491 |
-| Mercedes-Benz | 2012 | 2222 | 0 | 3020 |
-| Mercedes-Benz | 2013 | 2301 | 0 | 2970 |
-| Mercedes-Benz | 2014 | 2475 | 0 | 3303 |
-| Mercedes-Benz | 2015 | 2635 | 1 | 3778 |
-| Mercedes-Benz | 2016 | 3005 | 2 | 3965 |
-| Mercedes-Benz | 2017 | 3288 | 0 | 3760 |
-| Mercedes-Benz | 2018 | 3019 | 0 | 3754 |
-| Mercedes-Benz | 2019 | 3314 | 2 | 4938 |
-| Mercedes-Benz | 2020 | 3123 | 4 | 3991 |
-| Mercedes-Benz | 2021 | 2493 | 52 | 3543 |
-| Mercedes-Benz | 2022 | 2536 | 51 | 3324 |
-| Mercedes-Benz | 2023 | 2242 | 44 | 2951 |
-| Mercedes-Benz | 2024 | 2104 | 78 | 3863 |
-| Mercedes-Benz | 2025 | 1513 | 93 | 860 |
-| Mercedes-Benz | 2026 | 880 | 96 | 872 |
-
-### Mercedes-Benz — built 2026-12-02 08:37
+### Mercedes-Benz — built 2026-12-02 09:01
 
 | Brand | Year | records kept | records missing required fields | versions out of scope |
 |---|---|---|---|---|

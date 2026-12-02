@@ -47,6 +47,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
@@ -89,6 +90,7 @@ fun SearchScreen(
     var showFilters by rememberSaveable { mutableStateOf(openFilters) }
     val focus = remember { FocusRequester() }
     val focusManager = LocalFocusManager.current
+    val keyboard = LocalSoftwareKeyboardController.current
     val listState = rememberLazyListState()
     val scope = rememberCoroutineScope()
 
@@ -152,7 +154,11 @@ fun SearchScreen(
                 ) {
                     items(items.itemCount, key = items.itemKey { it.id }) { i ->
                         val row = items[i]
-                        if (row != null) VariantCard(row, onClick = { onOpenCar(row.id) }) else VariantCardSkeleton()
+                        if (row != null) {
+                            VariantCard(row, onClick = { focusManager.clearFocus(); keyboard?.hide(); onOpenCar(row.id) })
+                        } else {
+                            VariantCardSkeleton()
+                        }
                     }
                 }
             }

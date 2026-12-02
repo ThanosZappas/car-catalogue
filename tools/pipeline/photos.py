@@ -28,6 +28,7 @@ OUT = ROOT / "tools" / "out"
 PHOTOS = ROOT / "tools" / "raw" / "photos"
 API = "https://commons.wikimedia.org/w/api.php"
 WIDTH = 1024
+MAX_SPAN = 6  # years: longer photo groups are split
 
 BODY_WORDS = {
     "WAGON": r"estate|touring|wagon|kombi|tourer|break|sportswagon|sports tourer|\bsw\b|avant",
@@ -89,7 +90,19 @@ def build_groups() -> list[dict]:
             clusters = collections.defaultdict(list)
             for i in range(len(vs)):
                 clusters[find(i)].append(vs[i])
+            chunks = []
             for members in clusters.values():
+                # Type-approval families can outlive a generation: split long groups by start year.
+                cur, start = [], None
+                for v in sorted(members, key=lambda v: v["year_from"]):
+                    if cur and v["year_from"] >= start + MAX_SPAN:
+                        chunks.append(cur)
+                        cur = []
+                    if not cur:
+                        start = v["year_from"]
+                    cur.append(v)
+                chunks.append(cur)
+            for members in chunks:
                 y1 = min(v["year_from"] for v in members)
                 y2 = max(v["year_to"] for v in members)
                 gid = f"{bid}/{re.sub(r'[^a-z0-9]+', '-', model.lower()).strip('-')}/{body.lower()}-{y1}"

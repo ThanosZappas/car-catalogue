@@ -1,6 +1,6 @@
 Coverage — Daihatsu
   records (variant-years) kept : 934
-  variants after merging       : 75 in 12 models
+  variants after merging       : 105 in 12 models
   missing required fields      : 227 records (940 cars)
   out of scope (imports etc.)  : 381 versions
   expected models with no data : Feroza

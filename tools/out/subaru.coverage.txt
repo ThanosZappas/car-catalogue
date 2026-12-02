@@ -1,6 +1,6 @@
 Coverage — Subaru
   records (variant-years) kept : 1922
-  variants after merging       : 179 in 16 models
+  variants after merging       : 294 in 16 models
   missing required fields      : 390 records (1374 cars)
   out of scope (imports etc.)  : 855 versions
   expected models with no data : SVX

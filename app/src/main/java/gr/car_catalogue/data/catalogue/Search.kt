@@ -71,7 +71,7 @@ object SearchSql {
         return words.joinToString(" ") { "\"$it*\"" }
     }
 
-    fun rows(text: String, f: SearchFilters, sort: SortOrder): SimpleSQLiteQuery {
+    fun rows(text: String, f: SearchFilters, sort: SortOrder, limit: Int? = null): SimpleSQLiteQuery {
         val (where, args) = where(text, f)
         val order = when (sort) {
             SortOrder.POPULAR -> "v.popularity DESC, v.year_to DESC, v.name"
@@ -81,7 +81,7 @@ object SearchSql {
         }
         return SimpleSQLiteQuery(
             "SELECT $COLUMNS FROM variant v JOIN brand b ON b.id = v.brand_id JOIN model m ON m.id = v.model_id" +
-                " $where ORDER BY $order",
+                " $where ORDER BY $order" + (limit?.let { " LIMIT $it" } ?: ""),
             args.toTypedArray(),
         )
     }

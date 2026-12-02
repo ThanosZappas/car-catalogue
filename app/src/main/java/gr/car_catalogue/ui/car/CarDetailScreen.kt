@@ -16,6 +16,9 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -106,8 +109,10 @@ private fun Detail(d: CarDetail, tax: TaxService, onBack: () -> Unit, actions: @
     val estimate = tax.estimate(v, year)
     val prov = remember(v.provenance) { parseProvenance(v.provenance) }
 
+    val scroll = rememberScrollState()
     Column(Modifier.fillMaxSize()) {
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
+        Box(Modifier.weight(1f)) {
+        Column(Modifier.fillMaxSize().verticalScroll(scroll)) {
             // Hero
             Box(Modifier.fillMaxWidth().heightIn(min = 230.dp)) {
                 CarPlaceholder(Modifier.matchParentSize(), iconSize = 96.dp)
@@ -141,6 +146,11 @@ private fun Detail(d: CarDetail, tax: TaxService, onBack: () -> Unit, actions: @
             Specs(d, prov)
             Sources(d, prov)
             Spacer(Modifier.height(24.dp))
+        }
+            // Once the hero scrolls away, keep the status-bar icons on a solid background.
+            if (scroll.value > 0) {
+                Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(cs.background.copy(alpha = 0.94f)))
+            }
         }
         actions(d)
     }

@@ -1,6 +1,6 @@
 Coverage — Suzuki
   records (variant-years) kept : 3576
-  variants after merging       : 246 in 18 models
+  variants after merging       : 317 in 18 models
   missing required fields      : 394 records (1501 cars)
   out of scope (imports etc.)  : 1252 versions
   expected models with no data : none
